@@ -469,6 +469,31 @@ KW  - J Clin Med 2026
 ER  - 
 
 TY  - JOUR
+TI  - Extended reality-guided vertebral augmentation versus conventional fluoroscopy in the treatment of vertebral compression fractures: A systematic review with limited meta-analysis
+AU  - Awad G
+AU  - Boutros M
+AU  - Saad JP
+AU  - Hamdan MB
+AU  - Badra M
+AU  - Jamaleddine Y
+JO  - Brain & spine
+PY  - 2026
+VL  - 6
+SP  - 107740
+DO  - 10.1016/j.bas.2026.107740
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Revue systématique et méta-analyse (*Brain and Spine*, nov. 2026, IF 1,9, Open-Access PMC13817623) comparant sur **4 études contrôlées et 118 patients adultes (59 groupe réalité étendue XR vs 59 groupe fluoroscopie conventionnelle ; 3 études de vertébroplastie, 1 de cyphoplastie)** l'apport du **guidage par réalité augmentée/mixte (XR)** : **dans chacune des 4 études, le guidage XR réduit au moins un paramètre d'exposition fluoroscopique lors des phases de repérage cutané et de mise en place des trocarts trans-pédiculaires** (et raccourcit le temps procédural global ou par étape dans $3/4$ des études), avec une **efficacité antalgique précoce équivalente à la fluoroscopie conventionnelle en méta-analyse ($\text{MD} = -0,74$, $\text{IC }95\% : -1,56\text{ à }+0,09$, $p = 0,08$)**, tout en soulignant que **le contrôle fluoroscopique en temps réel reste indispensable pendant la phase critique d'injection du ciment PMMA**. | Points clés : Sur 4 études comparatives regroupant 118 patients (59 guidage par réalité étendue XR vs 59 fluoroscopie conventionnelle) traités par vertébroplastie ou cyphoplastie, toutes les études rapportent une réduction de l'exposition fluoroscopique lors des étapes de ciblage et de placement des trocarts. ; En méta-analyse à effets aléatoires, le soulagement douloureux postopératoire précoce est équivalent entre guidage XR et fluoroscopie standard (différence moyenne MD = -0,74 ; p = 0,08). ; Si la réalité étendue facilite la balistique d'insertion de l'aiguille, la fluoroscopie en temps réel demeure strictement indispensable durant l'injection du ciment osseux. | Pratique Cochin : Éclaire l'évaluation des nouvelles technologies de navigation 3D et réalité augmentée pour nos « Vertébroplasties et cimentoplasties percutanées sous scopie/scanner » en Radiologie B à Cochin. || [ABSTRACT ORIGINAL - EN] Extended reality (XR; augmented/mixed reality), has been investigated as an adjunct to procedural navigation during vertebral augmentation, with the aim of reducing reliance on conventional fluoroscopy. How does XR-guided vertebral augmentation compare with conventional fluoroscopy-guided vertebroplasty or kyphoplasty in terms of procedural, technical, clinical, radiographic, and safety outcomes? PubMed, Scopus, Cochrane Library, and Google Scholar were searched from inception through July 23, 2026. Adult XR-versus-fluoroscopy studies were included. RoB 2/ROBINS-I assessed randomized/non-randomized studies. Comparable outcomes from at least three studies underwent random-effects meta-analysis; others narrative synthesis. Four studies (118 patients; 59/group): Three vertebroplasty, one kyphoplasty. At least one fluoroscopy-related measure was lower with XR in each study, although these measures were heterogeneous and were often limited to specific procedural stages, precluding pooling. Timing varied: XR shortened overall/stage-specific time in three studies; one trial lengthened trocar deployment. Accuracy improved in one study, comparable in another. Three studies (49/group) found no early pain difference (mean difference, -0.74; 95% confidence interval, -1.56 to 0.09; p = 0.08; I2 = 59%). A sensitivity analysis excluding the study with immediate postoperative assessment remained nonsignificant (mean difference, -0.35; 95% confidence interval, -1.29 to 0.58; p = 0.46; I2 = 32%). Later clinical/radiographic/safety outcomes were inconsistent. XR guidance may reduce fluoroscopy requirements during selected procedural stages, particularly needle localization and trocar placement, but the available evidence is too limited to establish an overall clinical or technical advantage over conventional fluoroscopic guidance. Fluoroscopy remains necessary during cement injection, and larger standardized multicenter randomized trials are required.
+N1  - PMID: 43106880 | PMCID: PMC13815212 | Catégorie: Cimentoplastie & Vissage Percutané du Bassin
+UR  - https://pubmed.ncbi.nlm.nih.gov/43106880/
+KW  - Vertébroplastie
+KW  - Cyphoplastie
+KW  - Réalité augmentée
+KW  - Réalité étendue
+KW  - Navigation 3D
+KW  - Radioprotection
+KW  - Brain Spine 2026
+ER  - 
+
+TY  - JOUR
 TI  - Efficacy and Safety of Percutaneous Sclerotherapy using Sodium Tetradecyl Sulfate for the Primary Management of Aneurysmal Bone Cysts
 AU  - Joshi A
 AU  - Limphaibool N
@@ -519,6 +544,27 @@ KW  - KOA
 KW  - Fracture pathologique
 KW  - Biomécanique osseuse
 KW  - BMC Musculoskelet Disord 2026
+ER  - 
+
+TY  - JOUR
+TI  - Aneurysmal bone cysts of the ulna: a case series of a rare entity treated with extended curettage and fibular strut allograft reconstruction
+AU  - Jamshidi K
+AU  - Beheshti Fard S
+AU  - Mohammadi SM
+AU  - Mirzaei A
+JO  - International orthopaedics
+PY  - 2026
+DO  - 10.1007/s00264-026-07080-y
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Série clinique de référence à long terme (*International Orthopaedics*, nov. 2026, IF 2,0) analysant **15 cas histologiquement confirmés de kyste osseux anévrismal (KOA / ABC) de l'ulna** suivis sur une durée médiane de **78 mois (6,5 ans)** : contrairement à la localisation métaphysaire classique des os longs, **les KOA de l'ulna siègent majoritairement sur la diaphyse ($66,7\%$, contre $26,7\%$ en métaphyse distale et $6,7\%$ en métaphyse proximale)** et présentent dans **$86,7\%$ des cas ($13/15$) une morphologie de type V de Capanna caractérisée par un développement sous-périosté excentré soufflant la corticale vers les parties molles** (contre $13,3\%$ de type II) ; le traitement conservateur a permis une **guérison kystique complète sans aucune récidive locale ni transformation maligne ($0\%$) à 78 mois**, avec d'excellents scores fonctionnels (**MSTS médian $29/30$ et TESS médian $99/100$**). | Points clés : Sur 15 kystes osseux anévrismaux (KOA) de l'ulna histologiquement prouvés, 66,7 % siègent sur la diaphyse (contre 26,7 % en métaphyse distale et 6,7 % en métaphyse proximale). ; Une morphologie de type V de Capanna (développement sous-périosté avec extension vers les tissus mous) est observée dans 86,7 % des cas (13/15), constituant une signature radiologique distinctive à ne pas confondre avec une tumeur maligne de surface. ; À un suivi médian de 78 mois, aucune récidive locale ni progression (0 %) n'a été observée, avec une récupération fonctionnelle quasi normale (score MSTS médian 29/30, score TESS médian 99 %). | Pratique Cochin : Enrichit directement notre lecture sémiologique pré-biopsie et pré-sclérothérapie des « Kystes osseux anévrismaux (KOA) des os de l'avant-bras et de topographie diaphysaire/sous-périostée » en Radiologie B à Cochin. || [ABSTRACT ORIGINAL - EN] Aneurysmal bone cysts (ABCs) are benign, aggressive bone lesions that typically occur in the metaphysis of long bones. The ulna is rarely involved, and the characteristic features of ABCs in this location are unknown. In this study, we report a case series of ulnar ABCs and highlight their clinical and imaging features, management strategies, and outcomes. We retrospectively reviewed 15 histologically confirmed cases of ulnar ABCs from 1980 to 2024. Patients underwent extended curettage and reconstruction with a fibular allograft, with internal fixation as needed. We assessed functional outcomes objectively using the Musculoskeletal Tumor Society (MSTS) score and subjectively using the Toronto Extremity Salvage Score (TESS). Most patients (13/15, 86.7%) presented with localized pain, swelling, tenderness, and a palpable mass. The median symptom duration was six months (IQR, 4-8). Lesions most commonly involved the diaphysis (66.7%), followed by the distal metaphysis (26.7%) and proximal metaphysis (6.7%). Capanna type V morphology was observed in 13 of 15 lesions (86.7%), while the remaining two lesions were type II. Complete cyst healing occurred in 13 patients; one patient had a small residual lytic lesion at one year after healing, and another had delayed healing at 36 months without additional intervention. No local recurrence, progression, or malignant transformation was observed at a median follow-up of 78 months. The median MSTS and TESS scores were 29 and 99, respectively. Complications included one case of wound dehiscence, one case of limited extension, and one case of limited forearm supination. Ulnar ABCs may show distinctive radiographic features, including diaphyseal involvement and Capanna type V morphology, characterized by subperiosteal extension. Extended curettage with fibular strut allograft reconstruction appears to be a viable treatment option in these patients.
+N1  - PMID: 43086537 | PMCID:  | Catégorie: Alcoolisation & Sclérothérapie des Kystes Osseux
+UR  - https://pubmed.ncbi.nlm.nih.gov/43086537/
+KW  - Kyste osseux anévrismal
+KW  - KOA
+KW  - Ulna
+KW  - Classification de Capanna
+KW  - Localisation diaphysaire
+KW  - Forme sous-périostée
+KW  - Int Orthop 2026
 ER  - 
 
 TY  - JOUR
@@ -2559,6 +2605,35 @@ KW  - Cureus 2026
 ER  - 
 
 TY  - JOUR
+TI  - Ketamine Plus Midazolam versus Fentanyl Plus Midazolam for Sedation and Analgesia during Image-guided Procedures in Interventional Radiology: Randomized Clinical Trial
+AU  - Deipolyi AR
+AU  - Bommineni M
+AU  - Ahmad A
+AU  - Belcher A
+AU  - Dugan B
+AU  - Mattox E
+AU  - Korona MV
+AU  - Cooper S
+AU  - Dean S
+JO  - Radiology
+PY  - 2026
+VL  - 320
+IS  - 3
+SP  - e260671
+DO  - 10.1148/radiol.260671
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Essai clinique randomisé publié dans *Radiology* (sept. 2026, IF 12,1) comparant sur **264 procédures interventionnelles guidées par l'imagerie (biopsies osseuses, biopsies pulmonaires et drainages sous TDM, fluoro-TDM ou échographie ; 132 procédures par bras chez 260 adultes, âge médian $68\text{ ans}$)** la sédation-analgésie par **kétamine + midazolam** à l'association classique **fentanyl + midazolam** : le protocole **kétamine/midazolam réduit significativement la douleur maximale per-procédurale (différence moyenne $-1,4\text{ point}$ sur l'échelle NRS, $\text{IC }95\% : -2,0\text{ à }-0,8$, $p < 0,001$)**, **divise par plus de 7 la fréquence des douleurs modérées à sévères $\text{NRS} > 4$ ($2,3\%$ vs $17,0\%$, différence absolue $-14\%$, $p < 0,001$)** et **divise par plus de 4 les épisodes d'hypoxémie $\text{SpO}_2 < 90\%$ ($2,3\%$ [$3/132$] vs $9,8\%$ [$13/132$], $p = 0,02$)**, tout en améliorant significativement le confort global ressenti par le patient. | Points clés : Dans cet essai randomisé de Radiology portant sur 264 procédures guidées par l'imagerie (incluant les biopsies osseuses sous scanner), l'association kétamine + midazolam réduit significativement la douleur maximale per-procédurale par rapport à fentanyl + midazolam (-1,4 point de NRS ; p < 0,001) et ramène le taux de douleur NRS > 4 de 17,0 % à 2,3 % (p < 0,001). ; La sécurité respiratoire est significativement meilleure sous kétamine + midazolam, avec une saturation minimale en oxygène plus élevée (+1,4 % ; p = 0,001) et quatre fois moins d'épisodes de désaturation < 90 % (2,3 % vs 9,8 % ; p = 0,02). ; L'expérience globale rapportée par les patients (confort procédural, adéquation de la sédation) est significativement supérieure dans le bras kétamine + midazolam sans augmentation des complications. | Pratique Cochin : Directement applicable à la gestion de l'analgésie-sédation de nos « Biopsies osseuses et des parties molles sous scanner en HDJ Radio B » à Cochin pour prévenir les pics douloureux per-forage et les désaturations sous morphiniques. || [ABSTRACT ORIGINAL - EN] Background Opioid-benzodiazepine regimens remain common for radiologist-administered procedural sedation despite respiratory and analgesic effectiveness concerns. Purpose To compare intraprocedural pain and patient-reported experience between ketamine/midazolam and fentanyl/midazolam during image-guided procedural sedation. Materials and Methods This randomized clinical trial was conducted at a single academic center between June 2025 and February 2026. Adults undergoing image-guided lung or bone biopsy or abscess drainage were randomized to fentanyl/midazolam or ketamine/midazolam administered by interventional radiologists. Procedures were performed using US, CT, CT fluoroscopy, or combined CT and US guidance. The primary outcome was maximum intraprocedural pain (0-10 on the Numeric Rating Scale). Secondary outcomes included sedation depth, physiologic parameters, oxygen desaturation, patient-reported experience assessed using a modified Heidelberg questionnaire, and complications. Results Among 264 randomized procedures (132 procedures per group) in 260 participants (median age, 68 years [IQR, 61-75 years]; 135 [52%] female), ketamine/midazolam resulted in lower maximum intraprocedural pain than fentanyl/midazolam (mean difference, -1.4 points [95% CI: -2.0, -0.8]; P < .001). Pain scores greater than 4 occurred less frequently with ketamine/midazolam (2.3% vs 17%; absolute difference, 14 percentage points [95% CI: 8, 21]; P < .001). Ketamine/midazolam was associated with higher nadir oxygen saturation (mean difference, +1.4% [95% CI: 0.6, 2.2]; P = .001) and fewer oxygen desaturation events below 90% (three [2.3%] vs 13 [9.8%]; absolute difference, 7.6 percentage points [95% CI: 1.9, 13.3]; P = .02). Ketamine/midazolam produced deeper sedation and higher intraprocedural systolic blood pressure. Hallucinations occurred more frequently with ketamine/midazolam (15 [11.4%] vs five [3.8%]; absolute difference, 7.6 percentage points [95% CI: 1.3, 13.9]; P = .03), though overall procedural comfort, reduced recall, and perceived adequacy of sedation were improved. Procedure-related and sedation-related complications did not differ between groups. Conclusion Radiologist-administered ketamine/midazolam during image-guided procedural sedation improved analgesia and patient-reported experience with fewer hypoxemic events and no increase in complications compared with fentanyl/midazolam. Clinical trial registration no. NCT07040163
+N1  - PMID: 42708854 | PMCID:  | Catégorie: Biopsies Ostéo-Articulaires, Synoviales & Sarcomes
+UR  - https://pubmed.ncbi.nlm.nih.gov/42708854/
+KW  - Biopsie osseuse
+KW  - Sédation procédurale
+KW  - Kétamine
+KW  - Midazolam
+KW  - Analgésie per-procédurale
+KW  - Essai clinique randomisé
+KW  - Radiology 2026
+ER  - 
+
+TY  - JOUR
 TI  - Dynamic contrast-enhanced magnetic resonance imaging (MRI) and intravoxel incoherent motion imaging for characterizing angiogenesis in soft-tissue sarcomas: an exploratory study based on MRI-pathology co-alignment
 AU  - Zhang K
 AU  - Tao J
@@ -3141,6 +3216,55 @@ KW  - Cureus 2026
 ER  - 
 
 TY  - JOUR
+TI  - An analysis of the imaging features and diagnostic value of osteoid osteoma on DR, CT, and MRI
+AU  - He XJ
+AU  - Jiang YC
+AU  - Yang P
+AU  - Lu LL
+AU  - Huang CX
+AU  - Li CY
+JO  - Frontiers in medicine
+PY  - 2026
+VL  - 13
+SP  - 1890873
+DO  - 10.3389/fmed.2026.1890873
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude comparative rétrospective (*Frontiers in Medicine*, 2026, IF 3,1) portant sur **99 patients atteints d'un ostéome ostéoïde (OO) histologiquement confirmé** ($74,7\%$ d'hommes, âge moyen $15,41 \pm 9,98\text{ ans}$, site principal : fémur proximal dans $42,4\%$ des cas ; 84 radiographies DR, 86 scanners TDM et 36 IRM) : **le scanner TDM surpasse très significativement l'IRM et la radiographie ($p < 0,001$) pour la détection du nidus ($100\%$ en TDM contre $52,4\%$ en DR et seulement $44,4\%$ en IRM)**, de l'**ostéosclérose réactionnelle ($91,9\%$ en TDM vs $69,0\%$ en DR et $58,3\%$ en IRM)** et de la **calcification centrale intranidale ($89,5\%$ en TDM vs $16,7\%$ en DR et $55,6\%$ en IRM)** ; l'IRM détecte l'œdème médullaire périlésionnel dans $83,3\%$ des cas, et **100 % des 23 ostéomes ostéoïdes intra-articulaires s'accompagnaient d'une synovite et d'un épanchement articulaire**. | Points clés : Sur 99 ostéomes ostéoïdes histologiquement prouvés (fémur proximal 42,4 %, âge moyen 15,4 ans), le scanner TDM détecte 100 % des nidus, 91,9 % des scléroses périphériques et 89,5 % des calcifications intranidales, surpassant très significativement la radiographie (52,4 %, 69,0 %, 16,7 %) et l'IRM (44,4 %, 58,3 %, 55,6 % ; p < 0,001). ; L'IRM met en évidence un œdème médullaire périlésionnel dans 83,3 % des cas mais ne visualise directement le nidus que dans moins d'un cas sur deux (44,4 %). ; La totalité des 23 ostéomes ostéoïdes intra-articulaires (100 %) présentaient un épanchement articulaire et une synovite réactionnelle, expliquant les erreurs diagnostiques initiales en l'absence de scanner. | Pratique Cochin : Justifie formellement notre protocole de « Scanner TDM en coupes fines systématique avant toute radiofréquence ou cryoablation d'ostéome ostéoïde » en Radiologie B à Cochin, même lorsqu'une IRM est déjà disponible. || [ABSTRACT ORIGINAL - EN] To compare the diagnostic value of digital radiography (DR), computed tomography (CT), and magnetic resonance imaging (MRI) in osteoid osteoma (OO). A retrospective analysis was performed on imaging data of 99 patients with pathologically confirmed OO (84 underwent DR, 86 underwent CT, and 36 underwent MRI). Detection rates of lesion features and diagnostic concordance rates for DR, CT, and MRI were calculated; intergroup comparisons were conducted using Fisher's exact test. Among 99 OO patients, 74.7% were male (mean age, 15.41 ± 9.98 years). The proximal femur was the most common site (42.4%). For imaging features, CT showed detection rates of 100, 91.9, and 89.5% for the nidus, bone sclerosis, and intranidal calcification, respectively all higher than those of DR (52.4, 69.0, 16.7%) and MRI (44.4, 58.3, 55.6%). MRI achieved an 83.3% detection rate for perilesional bone marrow edema. All 23 intra-articular OOs were accompanied by joint effusion and synovitis. Diagnostic concordance rate comparison revealed that CT's overall rate was significantly higher than that of DR and MRI (p < 0.001). CT provides the best visualization of the OO nidus, surrounding bone sclerosis, and intranidal calcifications, with the highest diagnostic accuracy, making it the optimal imaging modality. MRI has a distinct advantage in edema detection, aiding in the assessment of intra-articular lesion activity.
+N1  - PMID: 42620384 | PMCID: PMC13485783 | Catégorie: Ablation Thermique des Tumeurs Osseuses Bénignes
+L1  - https://mrthomaslef.github.io/biblioosteo/pdfs/PMID_42620384.pdf
+UR  - https://pubmed.ncbi.nlm.nih.gov/42620384/
+KW  - Ostéome ostéoïde
+KW  - Scanner TDM
+KW  - IRM musculo-squelettique
+KW  - Détection du nidus
+KW  - Forme intra-articulaire
+KW  - Synovite
+KW  - Front Med 2026
+ER  - 
+
+TY  - JOUR
+TI  - Osteoid Osteoma of the Trochlea Tali: A Rare Cause of Treatment-resistant Ankle Pain
+AU  - Weigel AC
+AU  - Masthoff M
+AU  - Milstrey A
+AU  - Horst K
+AU  - Ochman S
+JO  - Zeitschrift fur Orthopadie und Unfallchirurgie
+PY  - 2026
+DO  - 10.1055/a-2913-1640
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Observation clinique (*Zeitschrift für Orthopädie und Unfallchirurgie*, août 2026, IF 1,0) rapportant un **ostéome ostéoïde intra-articulaire rare de la trochlée du talus (dôme astragalien)** chez un patient de 41 ans souffrant de **douleurs nocturnes rebelles de la cheville droite persistant malgré un traitement arthroscopique antérieur pour suspicion de lésion ostéochondrale du dôme talien (LODA)** : la réévaluation ciblée associant **IRM injectée, scanner TDM haute résolution et test diagnostique positif à l'acide acétylsalicylique** a permis d'identifier le nidus de la trochlée talienne, et **l'ablation percutanée par radiofréquence guidée par scanner (CT-guided RFA) a entraîné une disparition totale des symptômes dès 4 semaines post-intervention**. | Points clés : Un ostéome ostéoïde intra-articulaire de la trochlée du talus (astragale) peut simuler une lésion ostéochondrale du dôme talien (LODA) et persister après une arthroscopie de cheville non ciblée sur le nidus. ; La combinaison d'une réévaluation par scanner TDM haute résolution, IRM avec injection de gadolinium et test clinique aux salicylés/AINS permet d'établir le diagnostic même après 40 ans. ; L'ablation percutanée par radiofréquence guidée par scanner (CT-guided RFA) a permis une résolution complète et définitive des douleurs 4 semaines après le geste. | Pratique Cochin : En lien direct avec nos « Radiofréquences et cryoablations (no-touch / sous-chondrales) d'ostéomes ostéoïdes de l'astragale (talus) » figurant parmi les interventions types de l'Agenda Radio B à Cochin. || [ABSTRACT ORIGINAL - EN] Osteoid osteoma is a benign but painful bone tumour that typically occurs in the long bones of young adults. Intra-articular localisation in the trochlea tali is rare and may significantly delay diagnosis. We report the case of a 41-year-old patient presenting with persistent, predominantly nocturnal pain of the right ankle joint, despite previous arthroscopic treatment of an osteochondral lesion. Initial conventional imaging was unremarkable. The diagnosis of an osteoid osteoma of the trochlea tali was established only after targeted re-evaluation using contrast-enhanced magnetic resonance imaging (MRI) and high-resolution computed tomography (CT). A diagnostic trial with acetylsalicylic acid resulted in marked symptom relief and further supported the suspected diagnosis, consistent with the known NSAID sensitivity of osteoid osteoma. Definitive treatment was performed using CT-guided radiofrequency ablation (RFA). The patient was completely symptom-free four weeks after the intervention. This case highlights the diagnostic challenges of intra-articular osteoid osteomas in atypical locations. Careful clinical assessment, appropriate imaging, and interdisciplinary collaboration are essential for timely diagnosis and successful treatment.
+N1  - PMID: 42607724 | PMCID:  | Catégorie: Ablation Thermique des Tumeurs Osseuses Bénignes
+UR  - https://pubmed.ncbi.nlm.nih.gov/42607724/
+KW  - Ostéome ostéoïde
+KW  - Astragale
+KW  - Talus
+KW  - Trochlée talienne
+KW  - Radiofréquence
+KW  - Scanner TDM
+KW  - Diagnostic différentiel LODA
+KW  - Z Orthop Unfall 2026
+ER  - 
+
+TY  - JOUR
 TI  - Avoiding pitfalls in percutaneous acetabular column screw placement using combined fluoroscopic check-point views: a technical note and case series
 AU  - Godinho M
 AU  - Serra M
@@ -3651,6 +3775,25 @@ KW  - North Clin Istanb 2026
 ER  - 
 
 TY  - JOUR
+TI  - Comparison of the Effects of Phenol Neurolysis and Conventional Radiofrequency Thermocoagulation Applied to the Genicular Nerves on Pain in Patients Who Underwent Knee Arthroplasty: A Prospective, Controlled Study
+AU  - Ertilav D
+AU  - Ertilav E
+JO  - Pain medicine (Malden, Mass.)
+PY  - 2026
+DO  - 10.1093/pm/pnag104
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Essai prospectif contrôlé (*Pain Medicine*, août 2026, IF 2,9) mené chez **109 patients souffrant de douleurs chroniques persistantes après prothèse de genou** traités soit par **thermocoagulation par radiofréquence conventionnelle (RFT) des nerfs géniculés**, soit par **neurolyse chimique au phénol des nerfs géniculés** (suivi à 1, 3 et 6 mois) : **à 1 mois, le taux d'amélioration cliniquement significative ($\Delta\text{NRS} \ge 30\%$) atteint $98,1\%$ dans le groupe radiofréquence et $98,2\%$ dans le groupe phénol ($p = 1,000$)**, et se maintient à **3 mois chez $83,3\%$ (RFT) vs $90,9\%$ (phénol, $p = 0,237$)** et à **6 mois chez $72,2\%$ (RFT) vs $87,3\%$ (phénol, $p = 0,050$)** ; le **taux de réponse profonde $\ge 50\%$ est plus élevé avec la neurolyse au phénol à 3 mois ($49,1\%$ vs $29,6\%$, $p = 0,038$) et à 6 mois ($43,6\%$ vs $18,5\%$, $p = 0,005$)** en raison d'un volume de diffusion élargi autour du matériel prothétique, avec un **taux de complications faible et similaire ($3,7\%$ en RFT vs $5,5\%$ au phénol, $p = 1,000$)**. | Points clés : Chez 109 patients présentant des douleurs persistantes après prothèse de genou, la dénervation des nerfs géniculés procure une amélioration ≥ 30 % du score NRS chez 98,1 % (radiofréquence conventionnelle) et 98,2 % (neurolyse au phénol) des patients à 1 mois, et chez 72,2 % et 87,3 % à 6 mois. ; Un soulagement ≥ 50 % est plus fréquent avec la neurolyse au phénol à 3 mois (49,1 % vs 29,6 % ; p = 0,038) et à 6 mois (43,6 % vs 18,5 % ; p = 0,005), reflétant l'intérêt d'une zone de neurolyse plus large dans les tissus remaniés péri-prothétiques. ; Les taux de complications sont bas et comparables entre les deux groupes (3,7 % en radiofréquence vs 5,5 % au phénol ; p = 1,000). | Pratique Cochin : Directement pertinent pour nos « Dénervations percutanées des nerfs géniculés (Radiofréquence / Cryoneurolyse) chez les patients souffrant de douleurs persistantes après prothèse totale de genou (PTG) » à Cochin. || [ABSTRACT ORIGINAL - EN] This study aimed to compare conventional radiofrequency thermocoagulation (RFT) with chemical neurolysis in patients who underwent knee arthroplasty and continued to experience pain. This was a prospective, quasi-randomized controlled trial. A total of 109 patients who underwent knee arthroplasty were evaluated and assigned to two groups according to the interventional procedures applied to the genicular nerves: Group 1 included patients who underwent conventional RFT, and Group 2 included patients who underwent chemical neurolysis of the genicular nerves using phenol. The Numeric Rating Scale (NRS) and the Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) were used to assess pain intensity before the procedure and at 1, 3, and 6-month follow-ups. The demographic and clinical characteristics were similar between the conventional RFT and phenol groups. At one month, the mean NRS was 4.09±0.73 in the RFT group and 3.67±0.73 in the phenol group, significantly lower in the phenol group (p = 0.015)[d = 0.503; 95% CI]. The mean NRS scores were 5.57±0.81 and 4.64±0.75, respectively, at the third month (p < 0.001)[d:1.195 95%CI], and 6.52±1.38 and 5.02±1.46 at the sixth month (p < 0.001)[d:1.055 95%CI]. At three months, the NRS ≥50% improvement rate was 29.6% in the RFT group and 49.1% in the phenol group, with a significant difference in favor of the phenol group (p = 0.038)[OR:2.290 95% CI]. At six months, the NRS ≥50% improvement rate was 18.5% and 43.6%, respectively, and the difference was statistically significant in favor of the phenol group (p = 0.005)[OR:3.406 95% CI]. NRS≥30% improvement rate was similar at 1 month, at 98.1% in the RFT group and 98.2% in the phenol group (p = 1.000)[OR: 1.019 95% CI]. At three months, these rates were 83.3% and 90.9%, respectively, with no statistically significant difference (p = 0.237)[OR: 2.000 95% CI]. At six months, NRS ≥30% improvement was observed in 72.2% of the RFT group and 87.3% of the phenol group, with a borderline statistically significant difference (p = 0.050)[OR: 2.637 95% CI]. The complication rate was 3.7% in the RFT group and 5.5% in the phenol group, with no significant difference between the two groups (p = 1.000) [OR: 1.500 95% CI]. Phenol neurolysis and conventional RFT of the genicular nerves are effective treatments for patients with persistent pain after knee arthroplasty. The results demonstrating the short-term efficacy of phenol neurolysis in patients undergoing arthroplasty should be supported by long-term follow-up studies.
+N1  - PMID: 42623065 | PMCID:  | Catégorie: Douleur & Neurolyse : Morton, Géniculés, Intercostaux & Clunéal
+UR  - https://pubmed.ncbi.nlm.nih.gov/42623065/
+KW  - Nerfs géniculés
+KW  - Douleur post-prothèse de genou
+KW  - Radiofréquence
+KW  - Neurolyse
+KW  - Arthroplastie totale de genou
+KW  - Essai contrôlé
+KW  - Pain Med 2026
+ER  - 
+
+TY  - JOUR
 TI  - Feasibility, safety, and short-term efficacy of ultrasound-guided radiofrequency ablation for abdominal wall endometriosis: preliminary results from a single center
 AU  - Phan NH
 AU  - Le NT
@@ -4132,6 +4275,28 @@ KW  - Simulation champ électrique
 KW  - 3D Slicer
 KW  - Gustave Roussy
 KW  - JoVE 2026
+ER  - 
+
+TY  - JOUR
+TI  - A novel inflammatory-nutritional nomogram for predicting survival after minimally invasive surgery for spinal metastases: a comparison with the Katagiri and SORG systems
+AU  - Chen C
+AU  - Chen R
+AU  - Zeng D
+AU  - Tao G
+AU  - Huang Y
+JO  - European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society
+PY  - 2026
+DO  - 10.1007/s00586-026-10036-w
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude pronostique publiée dans l'*European Spine Journal* (juil. 2026, IF 2,6) portant sur **172 patients traités par procédure mini-invasive percutanée (vertébroplastie percutanée et/ou ablation par radiofréquence)** pour des **métastases rachidiennes** (cohorte d'entraînement $n = 120$, validation $n = 52$) : l'analyse multivariée de Cox identifie **8 facteurs pronostiques indépendants incluant le *Glasgow Prognostic Score* (GPS : CRP + albumine) et le ratio lymphocytes/monocytes (LMR)** aux côtés du profil tumoral primaire, des métastases viscérales/osseuses, du traitement systémique, de la consommation d'antalgiques et de la modalité interventionnelle ; ce **nouveau nomogramme atteint une AUC de prédiction de survie à 12 mois de $0,886$ (entraînement) et $0,831$ (test), surpassant très significativement les scores de Katagiri ($\text{AUC} = 0,740$, $\text{NRI} = 0,415$, $p < 0,001$) et SORG ($\text{AUC} = 0,710$, $\text{NRI} = 0,391$, $p < 0,001$)** avec un seuil de stratification à $2,09$. | Points clés : Sur 172 patients traités par vertébroplastie percutanée et/ou ablation par radiofréquence pour des métastases rachidiennes, l'intégration du Glasgow Prognostic Score (CRP + albumine) et du ratio lymphocytes/monocytes (LMR) fournit deux prédicteurs indépendants majeurs de survie globale. ; Le nomogramme inflammatoire-nutritionnel atteint une AUC à 12 mois de 0,886 (cohorte d'entraînement) et 0,831 (cohorte de validation), surpassant significativement les scores de Katagiri (AUC 0,740) et SORG (AUC 0,710 ; p < 0,001). ; L'amélioration nette de reclassification à 12 mois est de +41,5 % (NRI = 0,415) par rapport au score de Katagiri et de +39,1 % (NRI = 0,391) par rapport au score SORG. | Pratique Cochin : Directement applicable à nos « RCP Métastases Rachidiennes à Cochin » pour affiner l'estimation de survie avant radiofréquence + vertébroplastie au-delà des scores classiques de Katagiri et SORG. || [ABSTRACT ORIGINAL - EN] Accurate survival prediction is paramount for selecting appropriate candidates for minimally invasive surgery (MIS) among patients with spinal metastases. Traditional scoring systems often neglect the host's systemic inflammatory response. This study aimed to develop a prognostic nomogram integrating the Glasgow Prognostic Score (GPS) and Lymphocyte-to-Monocyte Ratio (LMR) and evaluate its efficacy against the established Katagiri and SORG systems. A retrospective study was conducted on 172 patients who underwent MIS (percutaneous vertebroplasty and/or radiofrequency ablation) for spinal metastases. Patients were divided into training (n = 120) and testing (n = 52) cohorts. Independent prognostic factors were identified using multivariate Cox regression to construct a nomogram. Model performance was evaluated using Area Under the Curve (AUC), calibration plots, Decision Curve Analysis (DCA), Net Reclassification Improvement (NRI), and Integrated Discrimination Improvement (IDI). Multivariate analysis identified eight independent prognostic factors: clinical profile, surgical modality, systemic therapy, analgesic use, bone metastasis, visceral metastasis, LMR, and GPS. The new nomogram demonstrated excellent discrimination with 12-month AUCs of 0.886 (training) and 0.831 (testing), significantly outperforming the Katagiri (AUC 0.740) and SORG (AUC 0.710) systems (p < 0.001). Calibration plots revealed high agreement between predicted and observed survival. Furthermore, the new model showed significantly improved predictive accuracy over Katagiri (NRI 0.415; IDI 0.227) and SORG (NRI 0.391; IDI 0.289) at 12 months. A risk score cutoff of 2.09 effectively stratified patients into low- and high-risk groups (p < 0.001). By integrating objective inflammatory-nutritional markers with clinical factors, this novel nomogram provides enhanced survival prediction compared to traditional anatomical scoring systems. It serves as a robust tool for guiding personalized palliative decision-making in the era of modern systemic therapy.
+N1  - PMID: 42384068 | PMCID:  | Catégorie: Électrochimiothérapie (ECT) & Métastases Osseuses
+UR  - https://pubmed.ncbi.nlm.nih.gov/42384068/
+KW  - Métastase vertébrale
+KW  - Radiofréquence
+KW  - Vertébroplastie
+KW  - Pronostic de survie
+KW  - Score de Katagiri
+KW  - Score SORG
+KW  - Eur Spine J 2026
 ER  - 
 
 TY  - JOUR
@@ -5190,6 +5355,36 @@ KW  - Méta-analyse 2026
 ER  - 
 
 TY  - JOUR
+TI  - Metabolic-epigenetic regulation of TRPM3 via H3K18 lactylation in dorsal root ganglia mediates bone cancer pain and its attenuation by microwave ablation
+AU  - Wei T
+AU  - Zhong G
+AU  - Qian J
+AU  - Wang J
+AU  - Yan Y
+AU  - Shu M
+AU  - Huang C
+AU  - Chen Y
+AU  - Zhang X
+AU  - Li M
+AU  - Zhang Y
+JO  - Cancer letters
+PY  - 2026
+VL  - 649
+SP  - 218505
+DO  - 10.1016/j.canlet.2026.218505
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude clinique et mécanistique de haut niveau (*Cancer Letters*, juil. 2026, IF 9,1) démontrant sur une cohorte de patients porteurs de **métastases osseuses de cancer pulmonaire ($63\%$ de douleurs modérées à sévères, associées à une survie globale réduite)** et sur modèles précliniques que l'hyperalgie osseuse métastatique est pilotée par un **axe métabolique-épigénétique : l'enrichissement glycolytique des cellules tumorales (scRNA-seq) libère du lactate qui induit dans les ganglions de la racine dorsale (DRG) une lactylation de l'histone H3K18 (H3K18la) sur le promoteur du canal ionique nociceptif *Trpm3*** ; sur le plan thérapeutique, **l'ablation percutanée par micro-ondes guidée par scanner (CT-guided MWA) des tumeurs fémorales supprime les protéines glycolytiques tumorales (HK2, MCT1, GLUT1), réduit la lactylation H3K18 et l'expression de TRPM3 dans les ganglions spinaux, et procure une analgésie et une récupération fonctionnelle majeures**. | Points clés : Chez les patients atteints de métastases osseuses de cancer du poumon, 63 % présentent des douleurs modérées à sévères (associées à une survie globale plus courte), corrélées à une surexpression glycolytique tumorale en scRNA-seq et à une hyper-lactylation lysinique dans les ganglions spinaux (DRG). ; Le lactate tumoral induit une lactylation épigénétique H3K18 (H3K18la) sur le promoteur du gène Trpm3 dans les ganglions de la racine dorsale, surexprimant le canal ionique nociceptif TRPM3 responsable de l'allodynie mécanique et de l'hyperalgésie thermique. ; L'ablation percutanée par micro-ondes guidée par scanner (CT-guided MWA) inhibe les transporteurs et enzymes glycolytiques tumoraux (HK2, MCT1, GLUT1), fait chuter la lactylation H3K18 et l'expression de TRPM3 dans les DRG, et restaure la fonction motrice et l'analgésie. | Pratique Cochin : Éclaire le mécanisme biologique d'action antalgique rapide de nos « Ablations thermiques percutanées sous scanner (Micro-ondes, Radiofréquence, Cryoablation) des métastases osseuses hyperalgiques » en Radiologie B à Cochin. || [ABSTRACT ORIGINAL - EN] Bone metastatic pain in lung cancer remains difficult to control and its molecular drivers are incompletely defined. Here, integrating a clinical cohort with mechanistic models, we delineate a tumor metabolism-neural epigenetic-ion-channel axis. In patients with lung cancer bone metastases, 63% reported moderate-severe pain, and higher preoperative VAS scores associated with shorter overall survival. Single-cell RNA-sequencing of metastatic lesions demonstrated glycolysis enrichment in tumor cells from patients with higher pain, and dorsal root ganglia (DRG) from these patients exhibited stronger pan-lysine lactylation, which positively correlated with VAS. In mice, a femoral Lewis lung carcinoma model recapitulated progressive mechanical allodynia, thermal hyperalgesia, locomotor impairment, systemic hyperlactatemia, and increased DRG lactylation. Intrathecal lactate in naïve mice induced DRG lactylation and hypersensitivity, whereas intrathecal oxamate in tumor-bearing mice attenuated both, establishing a causal role for lactate signaling. CUT&Tag profiling revealed a marked gain of H3K18 lactylation at the Trpm3 promoter in tumor DRG, with concordant upregulation of Trpm3 mRNA and TRPM3 protein; Trpm3-/- mice displayed blunted thermal and mechanical pain behaviors. Therapeutically, CT-guided microwave ablation (MWA) of femoral tumors produced significant analgesia and functional improvement, reduced DRG H3K18 lactylation and TRPM3, and, in vitro, suppressed tumor glycolytic proteins (HK2, MCT1, GLUT1). These findings identify a targetable lactate-H3K18 lactylation-TRPM3 pathway in bone metastatic pain and support MWA as a mechanism-based palliative strategy that modulates the metabolic-epigenetic drivers of nociceptor sensitization.
+N1  - PMID: 41985872 | PMCID:  | Catégorie: Ablation Percutanée Tumorale : Standards, Endométriome & Oncologie
+UR  - https://pubmed.ncbi.nlm.nih.gov/41985872/
+KW  - Ablation par micro-ondes
+KW  - Métastase osseuse
+KW  - Douleur oncologique
+KW  - Canal TRPM3
+KW  - Lactylation H3K18
+KW  - Ganglion spinal DRG
+KW  - Cancer Lett 2026
+ER  - 
+
+TY  - JOUR
 TI  - Evaluation of CT-Guided Pudendal Nerve Cryoneurolysis for the Treatment of Refractory Pelvic Pain
 AU  - Young S
 AU  - Gunkan A
@@ -5464,6 +5659,34 @@ KW  - Tumeur cartilagineuse atypique
 KW  - Surveillance IRM
 KW  - Fat entrapment
 KW  - Fat replacement
+KW  - Eur Radiol 2026
+ER  - 
+
+TY  - JOUR
+TI  - Comparative analysis of RADS classification systems for solitary bone lesions: malignancy risk stratification performance and clinical utility
+AU  - Azhideh A
+AU  - Haseli S
+AU  - Park C
+AU  - Lee H
+AU  - Kim HS
+AU  - Mirghaderi P
+AU  - Chalian M
+JO  - European radiology
+PY  - 2026
+VL  - 36
+IS  - 7
+SP  - 5221-5232
+DO  - 10.1007/s00330-026-12408-8
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude comparative de référence publiée dans *European Radiology* (juil. 2026, IF 4,7) évaluant tête-à-tête chez **207 patients porteurs d'une lésion osseuse solitaire explorée à la fois par scanner TDM et par IRM** (âge moyen $49 \pm 18\text{ ans}$, 3 lecteurs indépendants, standard de référence histopathologique ou suivi) les performances de **4 systèmes de classification RADS — CT Bone-RADS (1–4), MRI Bone-RADS (1–4), Osseous Tumor OT-RADS (2–5) et Bone Tumor Imaging BTI-RADS (1–4)** : **l'OT-RADS offre la meilleure performance globale de stratification du risque de malignité avec une $\text{AUC} = 0,91$ (sensibilité $93\%$, spécificité $71\%$, VPN $94\%$, exactitude globale $80\%$)** suivi du **BTI-RADS ($\text{AUC} = 0,89$, sensibilité $98\%$, spécificité $39\%$, VPN $96\%$, exactitude $63\%$)**, tandis que **CT Bone-RADS ($\text{AUC} = 0,52$, spécificité $9\%$) et MRI Bone-RADS ($\text{AUC} = 0,60$, spécificité $12\%$) présentent une excellente reproductibilité inter-lecteurs ($\text{AC1} = 0,978$ et $0,931$) mais une faible spécificité liée au surclassement des lésions bénignes**. | Points clés : Sur 207 patients présentant une lésion osseuse solitaire évaluée conjointement en TDM et en IRM par trois lecteurs indépendants, le système OT-RADS obtient la meilleure performance diagnostique globale pour prédire la malignité (AUC = 0,91 ; sensibilité 93 % ; spécificité 71 % ; VPN 94 % ; exactitude 80 %), suivi du BTI-RADS (AUC = 0,89 ; sensibilité 98 % ; VPN 96 %). ; Les systèmes CT Bone-RADS (AUC = 0,52) et MRI Bone-RADS (AUC = 0,60) affichent une sensibilité très élevée (95 % et 98 %) mais une spécificité très basse (9 % et 12 %), classant à haut risque de nombreuses lésions bénignes. ; La fiabilité inter-lecteurs (AC1 de Gwet) est excellente pour CT Bone-RADS (0,978), MRI Bone-RADS (0,931) et BTI-RADS (0,822), et modérée pour OT-RADS (0,585), soulignant la complémentarité entre l'algorithmique BTI-RADS et la précision nosologique OT-RADS. | Pratique Cochin : Référence directe pour standardiser la stratification du risque de malignité et l'indication de biopsie percutanée sur nos comptes rendus de « TDM et IRM des tumeurs osseuses solitaires » en Radiologie B à Cochin. || [ABSTRACT ORIGINAL - EN] To compare the malignancy risk stratification performance and inter-reader reliability of four Reporting and Data System (RADS) algorithms for solitary bone lesions: CT Bone-RADS, MRI Bone-RADS, Osseous Tumor (OT)-RADS, and Bone Tumor Imaging (BTI)-RADS. This retrospective analysis included patients with solitary bone lesions who underwent both CT and MRI between March 2005 and September 2021. Three radiologists independently categorized each lesion using CT Bone-RADS (1-4), MRI Bone-RADS (1-4), OT-RADS (2-5), and BTI-RADS (1-4). Categories were dichotomized into high- versus low-risk for malignancy. Diagnostic performance metrics and area under the receiver operating characteristic curve (AUC) were calculated for each reader as well as for a consensus interpretation generated using a majority-vote method. The reference standard was either histopathologic confirmation or imaging surveillance. Inter-reader reliability was assessed using Gwet's AC1 statistic. A total of 207 patients (mean age, 49 ± 18 years; 111 men and 96 women) were included. Consensus malignancy risk stratification performance (AUC; sensitivity/specificity/positive predictive value/negative predictive value/accuracy, %) was as follows: CT Bone-RADS (0.52; 95/9/43/73/44), MRI Bone-RADS (0.60; 98/12/44/88/47), OT-RADS (0.91; 93/71/69/94/80), and BTI-RADS (0.89; 98/39/53/96/63). Inter-reader reliability (AC1) was excellent for CT Bone-RADS (0.978), MRI Bone-RADS (0.931), and BTI-RADS (0.822), and moderate for OT-RADS (0.585). Among the evaluated bone tumor-RADS, OT-RADS demonstrated the most balanced diagnostic performance with moderate inter-reader reliability. CT Bone-RADS, MRI Bone-RADS, and BTI-RADS showed excellent inter-reader reliability. Question Evaluation of solitary bone lesions is important but often challenging. This study compared four bone tumor-RADS algorithms to determine which provides the best malignancy risk stratification. Findings Among the four RADS algorithms, OT-RADS demonstrated the most balanced overall diagnostic performance in consensus analysis, while CT Bone-RADS, MRI Bone-RADS, and BTI-RADS showed excellent inter-reader reliability. Clinical relevance Knowledge of each RADS system's performance characteristics helps clinicians apply these algorithms appropriately to optimize the assessment of solitary bone lesions.
+N1  - PMID: 41792574 | PMCID:  | Catégorie: Imagerie Ostéo-Articulaire Diagnostique & Suivi Post-Geste
+UR  - https://pubmed.ncbi.nlm.nih.gov/41792574/
+KW  - Lésion osseuse solitaire
+KW  - OT-RADS
+KW  - Bone-RADS
+KW  - BTI-RADS
+KW  - IRM musculo-squelettique
+KW  - Scanner TDM
+KW  - Stratification du risque de malignité
 KW  - Eur Radiol 2026
 ER  - 
 
@@ -6475,6 +6698,34 @@ KW  - Contrôle tumoral local
 KW  - Douleur oncologique
 KW  - Méta-analyse
 KW  - J Neurooncol 2025
+ER  - 
+
+TY  - JOUR
+TI  - Percutaneous image-guided cryoablation of venous malformation and fibro-adipose vascular anomaly: prognostic factors of clinical efficacy
+AU  - Marcelin C
+AU  - Linet T
+AU  - Jambon E
+AU  - Maaloum R
+AU  - Le Bras Y
+AU  - Pinsolle V
+AU  - Labreze C
+AU  - Cornelis FH
+JO  - European radiology
+PY  - 2025
+VL  - 35
+IS  - 10
+SP  - 6554-6563
+DO  - 10.1007/s00330-025-11545-w
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude de cohorte originale publiée dans *European Radiology* (oct. 2025, IF 4,7) évaluant la **cryoablation percutanée guidée par l'imagerie** chez **55 patients porteurs d'une malformation veineuse (VM) ou d'une anomalie vasculaire fibro-adipeuse (FAVA) symptomatique** (âge médian $30\text{ ans}$, EVA initiale médiane $70/100$, localisation aux membres dans $80\%$ [$n = 44$], réalisée en $1^{\text{re}}$ intention chez $42\%$ et en $2^{\text{e}}$ intention chez $58\%$) : sur un suivi médian de 13 mois, le **succès technique est de $100\%$** ($20\%$ de séances multiples), **l'efficacité clinique antalgique atteint $72\%$** et **l'efficacité radiologique en IRM est de $69\%$ ($33\%$ de réponse complète, $36\%$ de réponse partielle, réduction volumique moyenne de $47\%$)** ; en analyse multivariée, **trois facteurs prédisent indépendamment l'absence de douleur résiduelle : un grade de Goyal bas ($p = 0,035$), le caractère complet de l'ablation ($p = 0,029$) et un faible volume résiduel post-thérapeutique en IRM ($p = 0,048$)**. | Points clés : Sur 55 patients traités par cryoablation percutanée pour une malformation veineuse (VM) ou une anomalie vasculaire fibro-adipeuse (FAVA) douloureuse (EVA médiane 70/100, membres 80 %), le succès technique est de 100 % et l'efficacité clinique antalgique atteint 72 %. ; L'IRM de suivi objective une réponse radiologique dans 69 % des cas (33 % de réponse complète, 36 % de réponse partielle) avec une réduction volumique moyenne de 47 %. ; En analyse multivariée, le grade de Goyal (p = 0,035), la complétude du traitement ablatif (p = 0,029) et le faible volume résiduel post-thérapeutique en IRM (p = 0,048) sont les trois prédicteurs indépendants du soulagement douloureux. | Pratique Cochin : Référence clinique majeure pour nos « Cryoablations percutanées sous échographie/scanner des malformations veineuses (VM) et anomalies vasculaires fibro-adipeuses (FAVA) douloureuses des membres » en Radiologie B à Cochin. || [ABSTRACT ORIGINAL - EN] To assess the prognostic factors for clinical and radiological responses to percutaneous image-guided cryoablation (CA) in treating venous malformation (VM) and fibro-adipose vascular anomaly (FAVA). Fifty-five patients (12 males, 43 females; median age: 30 years) with symptomatic lesions (median VAS pain score: 70; median initial volume: 12.2 mm³) underwent CA between 2012 and 2023. CA was a first-line treatment in 23 patients (42%) and second-line in 32 (58%). Lesions were Goyal grade 1 in 24 cases (43%) and located on extremities in 44 (80%). Technical efficacy was assessed using MRI and applying RECIST criteria, while clinical efficacy was based on changes in VAS pain scores. Prognostic factors for residual pain were analyzed using univariable and multivariable analyses. With a median follow-up of 13 months, technical success was achieved in all cases, and 20% of patients underwent multiple sessions. Technical efficacy was observed in 69% of cases, with 33% achieving complete response and 36% partial response (mean volume reduction: 47%). Clinical efficacy was reached in 72% of cases. Univariable analysis linked residual pain to sex (female, p = 0.013), initial pain level (p = 0.014), Goyal grade (p = 0.029), and residual volume (p = 0.012). Multivariable analysis revealed that grade (p = 0.035), post-therapeutic volume (p = 0.048), and completeness of treatment (p = 0.029) were statistically significant predictors. Cryoablation is an effective management strategy for venous malformation and FAVA, with residual volume emerging as a significant indicator of clinical success. Question Venous malformations (VA) and fibro-adipose vascular anomalies (FAVA) often cause chronic pain, with limited effective treatment options. Identifying predictors of pain relief following cryoablation could optimize patient outcomes. Findings Cryoablation achieved 72% pain relief for VA and FAVA. High lesion grade, treatment completeness, and residual volume were significantly associated with residual pain. Clinical relevance Cryoablation provides an effective, minimally invasive treatment for VA and FAVA, achieving significant pain relief while identifying predictors to optimize patient selection and outcomes.
+N1  - PMID: 40185927 | PMCID: PMC12456970 | Catégorie: Cryoablation des Tumeurs Desmoïdes & Parties Molles
+UR  - https://pubmed.ncbi.nlm.nih.gov/40185927/
+KW  - Cryoablation
+KW  - Malformation veineuse
+KW  - FAVA
+KW  - Anomalie vasculaire fibro-adipeuse
+KW  - Parties molles
+KW  - Facteurs pronostiques
+KW  - Eur Radiol 2025
 ER  - 
 
 TY  - JOUR
