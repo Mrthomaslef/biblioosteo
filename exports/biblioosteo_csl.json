@@ -1032,6 +1032,37 @@
     "abstract": "[SYNTHÈSE FR] Étude appariée par score de propension publiée dans *Journal of Pain Research* (2026, IF 2,5, Open Access PMC) comparant **103 paires de patients** (cohorte initiale de 294 patients) opérés d'une maladie de Kümmell thoraco-lombaire par cyphoplastie percutanée (PKP) robot-assistée vs fluoroscopie conventionnelle : la PKP robot-assistée réduit le nombre de ponctions et d'expositions scopiques, améliore significativement le **support spatial du ciment** (comblement traversant la fente, contact avec les deux plateaux vertébraux, symétrie), abaisse l'EVA à J1 et M1 et offre un **gain d'ODI supérieur à 6 mois (38,4 ± 6,2 vs 32,7 ± 6,8 points ; différence +5,7 points, p < 0,001)** avec moins de perte de correction cyphotique et moins de fuites de ciment.\n\n[ABSTRACT EN] Purpose Painful thoracolumbar Kümmell disease is marked by intravertebral cleft-related instability, persistent back pain and disability. Percutaneous kyphoplasty (PKP) can relieve pain, but cement confined to the cleft may provide limited vertebral support. This study compared robot-assisted and fluoroscopy-guided PKP and examined whether favorable cement spatial support was related to pain-related recovery. Materials and methods We reviewed patients with painful single-level thoracolumbar Kümmell disease who underwent PKP at a single center between March 2019 and March 2025. One-to-one propensity score matching was performed using clinically relevant baseline variables. The primary outcome was improvement in the Oswestry Disability Index (ODI) at 6 months. Key pain outcomes were visual analog scale (VAS) scores on postoperative day 1, at 1 month and at 6 months. Cement spatial support was assessed using cleft-crossing filling, endplate contact, distribution symmetry and vertebral-body zone coverage. Results The unmatched cohort included 294 patients. After matching, 103 pairs were analyzed. Robot-assisted PKP required fewer puncture attempts and fewer fluoroscopic exposures, with slightly greater cement volume and slightly longer operation time. It was associated with more frequent cleft-crossing filling, both-endplate contact, broader cement coverage and favorable cement spatial support. VAS scores were lower after robot-assisted PKP on postoperative day 1 and at 1 month, but not at 6 months. ODI improvement at 6 months was greater in the robot-assisted group (38.4 ± 6.2 vs 32.7 ± 6.8 points; paired mean difference 5.7 points, 95% CI 4.0 to 7.3; P Conclusion In painful single-level thoracolumbar Kümmell disease, robot-assisted PKP was associated with better cement spatial support, lower puncture-related procedural burden, lower early pain scores and greater 6-month ODI improvement. Favorable cement spatial support was associated with greater functional improvement, although causal pathways cannot be inferred from this retrospective study."
   },
   {
+    "id": "pmid-43098537",
+    "type": "article-journal",
+    "title": "Vertebral augmentation for painful vertebral compression fractures in cancer patients: a narrative review",
+    "container-title": "Annals of palliative medicine",
+    "volume": "",
+    "issue": "",
+    "page": "apm-2026-0044",
+    "DOI": "10.21037/apm-2026-0044",
+    "PMID": "43098537",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43098537/",
+    "author": [
+      {
+        "family": "Silva-Ortiz",
+        "given": "VM"
+      },
+      {
+        "family": "Velazquez-Castillo",
+        "given": "A"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Revue clinique publiée dans *Annals of Palliative Medicine* (nov. 2026, IF 2,0) couvrant 26 années de données (2000–2026) sur la **vertébroplastie, la cyphoplastie et la sacroplastie dans les fractures vertébrales pathologiques du patient cancéreux** : l'augmentation vertébrale assure un **soulagement antalgique rapide et cliniquement majeur**, une amélioration fonctionnelle et une remobilisation précoce avec un faible taux de complications (majoritairement mineures et résolutives). L'article souligne que le principal verrou actuel est la **sous-utilisation et l'orientation trop tardive** des patients oncologiques présentant un phénotype de **douleur mécanique**.\n\n[ABSTRACT EN] Background and objective Painful vertebral compression fractures (VCFs) are a major source of morbidity in patients with cancer, leading to severe pain, functional decline, and reduced quality of life (QoL). Despite advances in systemic therapies, cancer-related bone pain remains frequently undertreated, and interventional strategies are often introduced late in the disease course, after significant disability has already occurred. This narrative review provides a practical, clinically oriented overview of vertebral augmentation techniques in the management of painful VCFs in patients with cancer. Methods A literature search was performed using PubMed/MEDLINE, Embase, and Cochrane Library databases to identify studies evaluating vertebral augmentation techniques, including vertebroplasty, kyphoplasty, and sacroplasty, in cancer-related VCFs. Relevant randomized controlled trials, observational studies, systematic reviews, meta-analyses, and clinical guidelines published in English between January 2000 and March 2026 were reviewed. Additional references were identified through manual review of bibliographies from selected articles. Key content and findings Vertebral augmentation provides rapid and clinically meaningful pain relief, improves functional status, and facilitates early mobilization. Evidence from randomized trials, meta-analyses, and clinical guidelines supports its use in both osteoporotic and cancer-related VCFs. Optimal outcomes depend on appropriate patient selection, particularly the identification of a mechanical pain phenotype. Complication rates are low, with most adverse events being minor and self-limited. However, despite this evidence, vertebral augmentation remains underutilized in oncologic populations, often due to delayed referral and limited integration into standard care pathways. Conclusions Vertebral augmentation represents an effective, safe, and underutilized intervention that should be considered early within a multimodal, multidisciplinary framework for cancer pain management. Early identification of appropriate candidates and integration of interventional strategies may improve pain control, preserve function, and reduce reliance on systemic therapies."
+  },
+  {
     "id": "pmid-43078390",
     "type": "article-journal",
     "title": "Efficacy and Safety of Percutaneous Sclerotherapy using Sodium Tetradecyl Sulfate for the Primary Management of Aneurysmal Bone Cysts",
@@ -1815,6 +1846,211 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Revue critique publiée dans *Insights into Imaging* (nov. 2026, IF 4,1, Open Access PMC) recensant **19 entités tumorales osseuses distinctes** présentant un **phénomène de wash-out en IRM dynamique de perfusion (DCE-MRI)** (rehaussement précoce intense suivi d'une décroissance du signal) : loin d'être spécifique de la tumeur à cellules géantes (TCG), le wash-out s'observe dans des lésions tant bénignes (hémangiome épithélioïde, maladie d'Erdheim-Chester, ostéome ostéoïde, chondroblastome) que malignes (ostéosarcome, myélome multiple, métastases hypervasculaires). S'il ne permet pas à lui seul de trancher bénin vs malin, il représente un **marqueur majeur pour affiner le diagnostic différentiel, évaluer la réponse thérapeutique et détecter les récidives locales dans les remaniements post-opératoires complexes**.\n\n[ABSTRACT EN] Dynamic contrast-enhanced (DCE) MRI is a well-known technique to characterise perfusion in bone tumours, yet the diagnostic value of the wash-out phenomenon-rapid peak enhancement followed by a decline in signal intensity-remains underappreciated in musculoskeletal imaging. Wash-out is characteristic of giant cell tumours of bone, and this enhancement pattern may aid both diagnosis and treatment response assessment. This critical review summarises current applications of DCE-MRI in bone tumours, explains its principles, and highlights key findings from recent literature. We based our results on a systematic literature search in PubMed performed in March 2025, using these keywords: (1) magnetic resonance imaging, (2) bone tumour, (3) perfusion/wash-out, and added relevant MeSH terms and synonyms. We identified nineteen different bone tumour entities for which time-intensity curves were shown. Tumours with wash-out were either benign or malignant, including osteosarcoma, multiple myeloma, bone metastases of several primary tumours, and rare neoplasms such as epithelioid haemangioma or Erdheim-Chester disease. Notably, wash-out does not reliably distinguish benign from malignant lesions due to overlapping perfusion characteristics. We highlighted the clinical utility of DCE-MRI in narrowing differential diagnoses, monitoring treatment response, and detecting recurrence, particularly in complex postoperative scenarios. We observed significant heterogeneity in time-intensity curve classification and interpretation between different studies. In summary, wash-out is an advanced MRI feature that occurs across a diverse spectrum of primary and metastatic bone tumours. Greater awareness of wash-out patterns beyond giant cell tumour of bone may serve to enhance diagnostic confidence, especially in challenging cases. KEY POINTS: Question We critically reviewed the literature on wash-out (dynamic contrast-enhanced (DCE) variable) in bone tumours to give an overview of entities demonstrating this perfusion characteristic. Findings Wash-out is not exclusive to giant cell tumour of bone and occurs in both benign and malignant primary bone tumours and in metastases. Critical relevance statement Wash-out on DCE-MRI is a valuable diagnostic feature present in a diverse spectrum of primary bone tumours and bone metastases. Greater awareness of wash-out patterns can enhance diagnostic confidence and help assess treatment response or tumour recurrence in challenging cases."
+  },
+  {
+    "id": "pmid-43086523",
+    "type": "article-journal",
+    "title": "Dual-energy CT for appendicular fractures: a systematic review and meta-analysis vs conventional CT",
+    "container-title": "European radiology",
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "DOI": "10.1007/s00330-026-13110-5",
+    "PMID": "43086523",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43086523/",
+    "author": [
+      {
+        "family": "Picasso",
+        "given": "R"
+      },
+      {
+        "family": "Susi",
+        "given": "ME"
+      },
+      {
+        "family": "Zaottini",
+        "given": "F"
+      },
+      {
+        "family": "Pistoia",
+        "given": "F"
+      },
+      {
+        "family": "Macciò",
+        "given": "M"
+      },
+      {
+        "family": "Marcenaro",
+        "given": "G"
+      },
+      {
+        "family": "Tagliafico",
+        "given": "A"
+      },
+      {
+        "family": "Martinoli",
+        "given": "C"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Méta-analyse publiée dans *European Radiology* (nov. 2026, IF 4,7) incluant **7 études et 444 patients** comparant le **TDM double énergie (DECT)** au TDM conventionnel pour les fractures appendiculaires (référence IRM ou suivi) : la sensibilité poolée est de **93,5 % pour le DECT vs 89,3 % pour le TDM conventionnel** (spécificité 93,7 % vs 94,6 % ; p = 0,075). En excluant les systèmes à commutation rapide de kV (en ne conservant que **bi-source et bi-couche**), les performances du DECT grimpent à **96,5 % de sensibilité et 96,0 % de spécificité**, avec le gain le plus net dans les **fractures de stress (93,7 % vs 88,3 %)** et les **fractures non déplacées (93,5 % vs 87,7 %)**.\n\n[ABSTRACT EN] Objectives Computed tomography (CT) performs well in appendicular fracture detection, yet false-negative and false-positive results remain possible. This meta-analysis compares the performance of dual-energy computed tomography (DECT) and CT in diagnosing appendicular fractures. Materials and methods Included studies compared DECT and CT for appendicular fractures, with magnetic resonance or follow-up as reference. Two reviewers performed data extraction and assessed risk of bias. Pooled sensitivity and specificity were estimated using binomial generalized linear mixed models, while subgroup analyses investigated technical and reader-related heterogeneity. Results Seven studies including 444 patients were analyzed. Pooled sensitivity was 93.5% (95% CI: 85.5-97.2) for DECT and 89.3% (95% CI: 80.2-94.5) for CT, while pooled specificity was 93.7% (95% CI: 79.8-98.2) and 94.6% (95% CI: 86.2-98.0). No statistically significant differences were found between DECT and CT in either sensitivity (p = 0.075) or specificity (p = 0.639). After excluding fast kV switching systems, DECT sensitivity and specificity increased to 96.5% (95% CI: 90.6-98.7%) and 96.0% (95% CI: 69.6-99.6%). In stress and non-displaced fractures, DECT sensitivity was 93.7% (95% CI: 89.2-95.4) and 93.5% (95% CI: 88.1-97.8), compared to 88.3% (95% CI: 82.8-92.6) and 87.7% of CT (95% CI: 80.2-92.5) CONCLUSION: DECT and CT demonstrated excellent accuracy for appendicular fractures, with overlapping confidence intervals for both pooled sensitivity and specificity. Exploratory subgroup analyses suggested numerically higher sensitivity for dual-source and dual-layer systems and in stress and non-displaced fractures. Key points Question Does DECT provide superior diagnostic accuracy compared to conventional CT in detecting appendicular fractures across different anatomical sites? Findings DECT showed higher sensitivity than CT for appendicular fractures, with performance improving when excluding fast kV switching systems and demonstrating the greatest advantage in stress and in non-displaced fractures. Clinical relevance DECT offers potential diagnostic advantages compared to convention CT in the evaluation of specific subgroups of patients with appendicular fractures."
+  },
+  {
+    "id": "pmid-43084062",
+    "type": "article-journal",
+    "title": "Multicenter prospective study comparing ultra-low-dose CT, conventional radiography, and standard-dose CT for fracture detection in traumatology",
+    "container-title": "European radiology",
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "DOI": "10.1007/s00330-026-13061-x",
+    "PMID": "43084062",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43084062/",
+    "author": [
+      {
+        "family": "Pastor",
+        "given": "M"
+      },
+      {
+        "family": "Serrand",
+        "given": "C"
+      },
+      {
+        "family": "Nabi",
+        "given": "W"
+      },
+      {
+        "family": "Ben Said",
+        "given": "O"
+      },
+      {
+        "family": "Dabli",
+        "given": "D"
+      },
+      {
+        "family": "Omoumi",
+        "given": "P"
+      },
+      {
+        "family": "Beregi",
+        "given": "JP"
+      },
+      {
+        "family": "Greffier",
+        "given": "J"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude prospective multicentrique publiée dans *European Radiology* (nov. 2026, IF 4,7) évaluant **533 patients adultes** (282 porteurs de fractures : membres, bassin/hanche ou rachis thoraco-lombaire) ayant tous bénéficié lors de la même visite d'une radiographie standard (CR), d'un **TDM ultra-basse dose (ULD-CT)** et d'un TDM standard de référence : l'**ULD-CT atteint une sensibilité de 95 % contre 71 % pour la radiographie (p < 0,01)** (seulement 5 % vs 29 % de faux négatifs, spécificité 98 % vs 96 %), tout en améliorant massivement la détection des **atteintes articulaires (90 % vs 54 %, p < 0,001)** et des **anomalies des parties molles (91 % vs 58 %, p < 0,001)**, à une dose équivalente à la radiographie pour les extrémités distales.\n\n[ABSTRACT EN] Objectives To compare the diagnostic performance of ultra-low-dose CT (ULD-CT) and conventional radiography (CR) for fracture detection in trauma patients, using standard-dose CT (STD-CT) as the reference. Materials and methods This prospective study on diagnostic accuracy was conducted at five centers from October 2019 to September 2023 and included adult participants with suspected fractures of the extremities, pelvis/hip, or thoracolumbar spine. All participants underwent CR, ULD-CT, and STD-CT during the same visit. Blinded radiologists independently assessed fractures and associated abnormalities. Sensitivity, specificity, accuracy, radiation dose, image quality, and interpretation time were evaluated. Results Five hundred and thirty-three participants (mean age, 52 ± 22 years; 283 women) were evaluated, including 282 (53%) with fractures. For fracture detection, CR yielded 201 out of 282 true positives (sensitivity: 71% [65-76%]) and 81 out of 282 false negatives (29%), compared with 269 out of 282 true positives (sensitivity: 95% [92-98%]) and 13 out of 282 false negatives (5%) with ULD-CT (p Conclusion ULD-CT demonstrated higher sensitivity than CR for fracture detection, with similar specificity, using standard-dose CT as the reference. Key points Question Can ultra-low-dose CT (ULD-CT) improve detection of fractures and associated traumatic abnormalities compared with conventional radiography (CR) while maintaining high diagnostic confidence? Findings ULD-CT showed significantly higher sensitivity than CR for fractures, articular injuries, and soft-tissue abnormalities, with similar specificity. Clinical relevance ULD-CT increased diagnostic confidence and improved detection of fractures and associated traumatic abnormalities compared with CR, potentially reducing missed injuries and the need for additional imaging examinations despite slightly longer interpretation times."
+  },
+  {
+    "id": "pmid-43073385",
+    "type": "article-journal",
+    "title": "SSR AI committee position statement: top 10 high-impact AI applications and value propositions for musculoskeletal radiologists",
+    "container-title": "Skeletal radiology",
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "DOI": "10.1007/s00256-026-05441-7",
+    "PMID": "43073385",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43073385/",
+    "author": [
+      {
+        "family": "Fritz",
+        "given": "J"
+      },
+      {
+        "family": "Ashikyan",
+        "given": "O"
+      },
+      {
+        "family": "Beaulieu",
+        "given": "CF"
+      },
+      {
+        "family": "Chiang",
+        "given": "AL"
+      },
+      {
+        "family": "Crues",
+        "given": "JV"
+      },
+      {
+        "family": "Ellermann",
+        "given": "JM"
+      },
+      {
+        "family": "Fayad",
+        "given": "LM"
+      },
+      {
+        "family": "Jonisch",
+        "given": "AI"
+      },
+      {
+        "family": "Lenchik",
+        "given": "L"
+      },
+      {
+        "family": "Moran",
+        "given": "EK"
+      },
+      {
+        "family": "Recht",
+        "given": "MP"
+      },
+      {
+        "family": "Rubin",
+        "given": "DA"
+      },
+      {
+        "family": "Torriani",
+        "given": "M"
+      },
+      {
+        "family": "Trivedi",
+        "given": "HM"
+      },
+      {
+        "family": "Tsai",
+        "given": "A"
+      },
+      {
+        "family": "White",
+        "given": "GM"
+      },
+      {
+        "family": "Buckwalter",
+        "given": "KA"
+      },
+      {
+        "family": "Garner",
+        "given": "HW"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Prise de position officielle de la *Society of Skeletal Radiology (SSR)* publiée dans *Skeletal Radiology* (nov. 2026, IF 1,9) fondée sur une enquête structurée auprès de **103 radiologues ostéo-articulaires experts** (138 applications IA et 56 propositions de valeur évaluées sur le cycle de valeur en 12 étapes) : les radiologues MSK priorisent nettement les **outils de workflow, de dictée/compte rendu (5 items dans le top 10) et de suivi comparatif** — avec en numéro 1 l'**extraction/affichage automatisé par IA des examens comparatifs pertinents (3,17/4,0)** et le **gain d'efficacité rédactionnelle (3,30/4,0)** — devant les algorithmes isolés de détection pathologique.\n\n[ABSTRACT EN] Objectives Effective application of artificial intelligence (AI) in musculoskeletal (MSK) radiology depends on targeting unmet clinical needs rather than technical feasibility. This Society of Skeletal Radiology (SSR) position statement identifies and prioritizes the most impactful AI applications and value propositions for MSK radiologists. Methods The SSR AI Committee (n = 18) used structured brainstorming to compile lists of AI-based applications and value propositions. After deduplication, standardization, and categorization using a 12-component MSK radiology value cycle, refined lists were distributed as electronic surveys to 122 SSR committee members; 103 (84.4%) and 102 (83.6%) completed the applications and value propositions surveys, respectively, scoring each item on a 5-point Likert scale. Top 10 lists were generated from summed scores. Results Brainstorming generated 208 AI application and 126 value proposition ideas, condensed to 138 and 56 unique items, respectively. Fourteen AI applications and 13 value propositions shared the top 10 ranks (tied scores). Top-ranked AI applications were within dictation and reporting (5 items), archiving and presentation (2), diagnostic imaging (1), follow-up imaging (2), quality/safety (2), and protocoling (2). Top-ranked value propositions were within dictation and reporting (4), diagnostic imaging (3), ordering (3), protocoling (2), and quality/safety (1). The highest-ranked application was AI-assisted comparison study retrieval (mean 3.17/4.0) and the highest-ranked value proposition was increased reporting efficiency (mean 3.30/4.0). Conclusions This position statement provides a demand-driven roadmap for AI development in MSK radiology. Workflow and reporting tools were prioritized over disease detection algorithms, highlighting a gap between clinical needs and current commercial AI offerings."
   },
   {
     "id": "pmid-42977533",
@@ -2750,6 +2986,61 @@
     "abstract": "[SYNTHÈSE FR] Mise au point de référence sur les techniques percutanées et mini-invasives de fixation de l'**anneau pelvien postérieur et antérieur ainsi que de l'acétabulum** (*Orthopedic Clinics of North America*, oct. 2026, IF 1,6) : détaille l'exploitation des **corridors intra-osseux sécurisés** (vis ilio-sacrées S1/S2, vis trans-sacrées trans-iliaques, vis rétrogrades/antérogrades de la branche pubienne supérieure, corridor supra-acétabulaire LC-2 et colonne postérieure) couplée à l'**imagerie per-opératoire 3D et aux plateformes robotisées**, démontrant une réduction drastique des complications pariétales et infectieuses et une **remise en charge accélérée chez les populations à haut risque (patients oncologiques, gériatriques fragiles et obèses)**.\n\n[ABSTRACT EN] This review examines the evolving landscape of minimally invasive surgery (MIS) for pelvic and acetabular fractures, traditionally managed through extensile open approaches. MIS aims to optimize fracture reduction and stable fixation through limited exposures, leveraging safe intraosseous corridors and advanced intraoperative imaging. The article details contemporary percutaneous techniques for posterior and anterior pelvic ring injuries, as well as acetabular fixation methods. It highlights significant technological advancements, including endoscopic-assisted procedures, robotic platforms, and novel implants. Special focus is given to high-risk populations, including obese, geriatric, and oncology patients, who benefit from reduced wound morbidity and faster recovery."
   },
   {
+    "id": "pmid-43081491",
+    "type": "article-journal",
+    "title": "Pulmonary Cement Embolism Following Vertebroplasty: A Case Series from Incidental Detection to Fatal Outcome",
+    "container-title": "Reports (MDPI)",
+    "volume": "9",
+    "issue": "4",
+    "page": "372",
+    "DOI": "10.3390/reports9040372",
+    "PMID": "43081491",
+    "PMCID": "PMC13797478",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43081491/",
+    "author": [
+      {
+        "family": "Telang",
+        "given": "M"
+      },
+      {
+        "family": "Georgiev",
+        "given": "GP"
+      },
+      {
+        "family": "Gaydarski",
+        "given": "L"
+      },
+      {
+        "family": "Groudeva",
+        "given": "V"
+      },
+      {
+        "family": "Simeonov",
+        "given": "P"
+      },
+      {
+        "family": "Valcheva",
+        "given": "M"
+      },
+      {
+        "family": "Landzhov",
+        "given": "B"
+      },
+      {
+        "family": "Dimitrova",
+        "given": "IN"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Série clinique publiée dans *Reports (MDPI)* (oct. 2026, IF 0,9, Open Access PMC) décrivant **3 patientes atteintes d'embolie pulmonaire de ciment (PCE) après vertébroplastie** (ostéoporotique ou métastatique) couvrant tout le spectre de gravité : (1) emboles périphériques découverts fortuitement à 5 ans (abstention thérapeutique), (2) embolie étendue symptomatique à J15 mais hémodynamiquement stable (anticoagulation par apixaban), et (3) **détresse cardio-pulmonaire fatale à J20** par obstruction subtotale de l'artère pulmonaire droite et ciment intracardiaque malgré héparinothérapie et réanimation. Dans les deux cas symptomatiques, une **fuite veineuse paravertébrale** était visible en TDM.\n\n[ABSTRACT EN] Background and Clinical Significance: Pulmonary cement embolism (PCE) is a recognized complication of vertebral augmentation, with presentations ranging from incidental radiological findings to severe cardiopulmonary compromise. This case series illustrates the clinical importance of assessing embolus distribution together with symptoms and hemodynamic status; Case Presentation: Three women aged 65, 84, and 55 years were diagnosed with PCE following vertebroplasty for osteoporotic or metastatic vertebral compression fractures. In the first patient, predominantly peripheral cement emboli were detected incidentally five years after vertebroplasty, and no PCE-specific treatment was undertaken. The second patient developed chest pain, dyspnea, and cough 15 days after vertebroplasty. Despite extensive pulmonary cement deposition, she remained hemodynamically stable and received apixaban. The third patient presented with severe cardiopulmonary deterioration 20 days after a second vertebroplasty procedure. CT demonstrated subtotal right pulmonary artery obstruction and intracardiac cement. Despite intensive supportive treatment and unfractionated heparin, she died before mechanical removal could be performed. Paravertebral venous cement leakage was identified on CT in both symptomatic patients; Conclusions: These cases illustrate the variable clinical consequences of PCE and the importance of integrating clinical assessment with imaging findings. The intervals to presentation or detection do not establish the timing of embolization. Previous vertebral augmentation should remain relevant when investigating unexplained cardiopulmonary symptoms, even when the procedure was not recent."
+  },
+  {
     "id": "pmid-42852010",
     "type": "article-journal",
     "title": "Clinicopathological Spectrum and Management of Aneurysmal Bone Cysts in Atypical Anatomical Location: A Comprehensive Review of Demographics, Presentation, Diagnosis, and Treatment Outcomes",
@@ -3120,6 +3411,53 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Étude clinique (*Journal of Vascular and Interventional Radiology - JVIR*, oct. 2026, IF 2,6) évaluant la faisabilité, la sécurité et l'efficacité de l'électrosclérothérapie à la bléomycine (BEST — couplage d'une injection de bléomycine et d'impulsions d'électroporation réversible) dans les lésions vasculaires géantes à flux lent : succès technique de 100 %, réduction volumétrique et clinique hautement significative et absence de toxicité systémique ou pulmonaire liée à la bléomycine grâce à la potentialisation cellulaire par le champ électrique.\n\n[ABSTRACT EN] This retrospective study evaluated the feasibility, safety, and effectiveness of bleomycin electrosclerotherapy (BEST) in nine patients with symptomatic, size-progressive \"giant hepatic hemangiomas\" unsuitable for surgery. BEST was performed under general anesthesia using six CT-guided needle electrodes. Bleomycin was administered intravenously in three patients and intralesionally in six (3,000-16,430 IU). Follow-up MRI was recommended three months after treatment. Median volume reduction at first follow-up was 18.3% (IQR, 2.7%-36.2%; P = .020) at a median of 77 days (IQR, 44-117 days). Extended follow-up in eight patients demonstrated a median volume reduction of 47.0% (IQR, 17.5%-73.2%; P = .016) at 299 days (IQR, 256-739 days). Six of nine patients reported symptom improvement during follow-up. No major complications occurred; adverse events included three asymptomatic perihepatic hematomas and one intercostal neuralgia requiring prolonged analgesic treatment. BEST was feasible and associated with lesion volume reduction and symptom improvement in this cohort. LEVEL OF EVIDENCE: Level 4, Case Series."
+  },
+  {
+    "id": "pmid-43030543",
+    "type": "article-journal",
+    "title": "Perioperative Dynamics of Tumor Cells into the Circulatory System During Vertebral Cement Augmentation in Metastatic Spinal Disease-A Prospective Pilot Study",
+    "container-title": "Journal of clinical medicine",
+    "volume": "15",
+    "issue": "21",
+    "page": "8400",
+    "DOI": "10.3390/jcm15218400",
+    "PMID": "43030543",
+    "PMCID": "PMC13764639",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43030543/",
+    "author": [
+      {
+        "family": "Deml",
+        "given": "MC"
+      },
+      {
+        "family": "Schaible",
+        "given": "SF"
+      },
+      {
+        "family": "Largiadèr",
+        "given": "CR"
+      },
+      {
+        "family": "Schärer",
+        "given": "D"
+      },
+      {
+        "family": "Benneker",
+        "given": "LM"
+      },
+      {
+        "family": "Mengolian",
+        "given": "H"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude pilote prospective publiée dans *Journal of Clinical Medicine* (oct. 2026, IF 3,0, Open Access) mesurant les marqueurs ARNm de **cellules tumorales circulantes (CTC, AdnaTest®)** avant puis à **1, 5, 10 et 20 min** après injection de ciment acrylique chez **11 patients traités par vertébroplastie ou cyphoplastie pour métastases vertébrales** (sein n = 7, prostate n = 3, côlon n = 1) : une détection d'ARNm tumoral concorde avec la biopsie vertébrale positive chez **9/10 patients (90 %)** (0 % chez le patient à biopsie négative), avec une **élévation transitoire de 3,8 fois du marqueur GA733-2 à 5 min** (p = 0,026, non maintenue à 10–20 min) sans corrélation au volume de ciment ni au niveau rachidien.\n\n[ABSTRACT EN] Background/Objectives : Vertebroplasty (VP) and balloon kyphoplasty (KP) are well-established surgical interventions used to stabilize pathological fractures and severe spinal instability resulting from osteolytic spinal metastases. Both procedures increase intravertebral pressure, which may elevate the risk of hematogenous dissemination of tumor cells. However, data on circulating tumor cells (CTCs) in the perioperative setting remain limited. Methods : This prospective, single-center exploratory pilot study included 11 patients undergoing VP or KP for spinal metastases (breast cancer, n = 7; prostate cancer, n = 3; colon cancer, n = 1). Peripheral blood samples were collected preoperatively and at 1, 5, 10, and 20 min after cement injection and analyzed for CTC-associated, tumor-specific mRNA markers (AdnaTest ® ) using marker panels corresponding to each patient's primary cancer type. Vertebral biopsies obtained prior to cement injection confirmed tumor infiltration of the treated levels. Results : In all patients with histopathologically confirmed tumor presence (9/10; 90%), one or more CTC-associated mRNA markers were detectable at one or more time points, most consistently at 5 and 10 min after cement injection, whereas the biopsy-negative patient showed no marker signal. In an exploratory analysis of the four patients with baseline GA733-2 positivity (three breast cancer and one colon cancer case), a 3.8-fold increase in marker levels was observed 5 min post-injection (nominal p = 0.026, 95% CI: 1.4-10.4; not adjusted for multiple comparisons); this effect was not sustained at 10 or 20 min. No significant correlation was found between cement volume, baseline marker levels, or vertebral location (thoracic vs. lumbar). Conclusions : In this pilot study, CTC-associated mRNA markers were detectable in peripheral blood during VP and KP, and marker positivity was concordant with the histopathological findings of the treated vertebra in this small cohort. The transient increase of a single marker in a small subgroup is hypothesis-generating and does not demonstrate the release of viable tumor cells. Whether perioperative strategies to limit tumor cell release are warranted needs to be evaluated in larger, controlled studies."
   },
   {
     "id": "pmid-42874309",
@@ -4684,6 +5022,37 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Étude comparative rétrospective sur **50 patients** présentant une fracture instable de l'anneau pelvien (types Young-Burgess APC II–III et LC II–III, *International Orthopaedics*, sept. 2026, IF 2,0) comparant le **vissage percutané symphysaire ($n = 25$)** au fixateur interne sous-cutané antérieur INFIX ($n = 25$) avec 12 mois de suivi : le vissage percutané obtient une **consolidation osseuse plus rapide ($43,7 \\pm 1,2\\text{ jours}$ vs $44,9 \\pm 1,8\\text{ jours}$, $p = 0,008$)**, des **pertes sanguines et une longueur d'incision significativement inférieures ($p < 0,001$)** et **11 fois moins de complications post-opératoires (4 % vs 44 %, $p = 0,001$)**, tout en offrant un résultat fonctionnel de Majeed et une réduction de l'EVA ($p < 0,001$) équivalents.\n\n[ABSTRACT EN] Introduction Stabilization of the anterior pelvic ring is crucial in the management of unstable pelvic ring fractures. Minimally invasive internal fixation (INFIX) has been proposed as an alternative to conventional symphyseal plate fixation; however, comparative clinical evidence remains limited. Objective To compare INFIX and percutaneous symphyseal screws fixation for unstable pelvic ring fractures in terms of perioperative parameters, complications, radiological outcomes, and functional results. Methods This retrospective comparative study included 50 patients with unstable pelvic ring fractures (APC II-III and LC II-III). Patients were allocated into two groups: INFIX fixation (n = 25) and symphyseal screw fixation (n = 25). Outcomes assessed included union time, operative details, blood loss, fluoroscopic exposure, postoperative complications, pain (Visual Analogue Scale), and functional outcome (Majeed score). Patients were followed for up to 12 months. Results Union time was slightly shorter in the screws group (43.7 ± 1.2 vs. 44.9 ± 1.8 days; p = 0.008). Intra-operative blood loss and incision length were significantly higher in the INFIX group (p Conclusion Both fixation techniques effectively achieved fracture union and pain relief. percutaneous symphyseal screws fixation was associated with lower perioperative morbidity and fewer complications, while INFIX required less fluoroscopic guidance. Fixation choice should be individualized based on patient and fracture characteristics."
+  },
+  {
+    "id": "pmid-43111476",
+    "type": "article-journal",
+    "title": "Comparison of efficacy of percutaneous vertebroplasty via unilaterally extrapedicular versus transpedicular approach for osteoporotic thoracolumbar compression fractures",
+    "container-title": "Langenbeck's archives of surgery",
+    "volume": "412",
+    "issue": "1",
+    "page": "37",
+    "DOI": "10.1007/s00423-026-04257-2",
+    "PMID": "43111476",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43111476/",
+    "author": [
+      {
+        "family": "Xie",
+        "given": "SM"
+      },
+      {
+        "family": "Cai",
+        "given": "J"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude comparative publiée dans *Langenbeck's Archives of Surgery* (sept. 2026, IF 2,2, Open Access PMC) incluant **138 patients** traités par vertébroplastie percutanée unilatérale pour fracture-tassement ostéoporotique thoraco-lombaire (suivi moyen **16,0 mois**) : les voies **unilatérale extrapédiculaire** et **transpédiculaire** obtiennent une **amélioration identique de l'EVA, de l'ODI et de la hauteur vertébrale** à tous les temps de suivi (p > 0,05), avec des durées opératoires et taux de fuites de ciment comparables. L'augmentation statistique du volume de ciment par voie extrapédiculaire (+0,14 mL : 4,45 vs 4,31 mL ; p = 0,002) est cliniquement négligeable (3,2 %).\n\n[ABSTRACT EN] Objectives This investigation aimed to conduct an objective comparison of operative efficacy and cement-related complications between the unilateral extrapedicular approach and the conventional transpedicular approach in percutaneous vertebroplasty (PVP) for osteoporotic vertebral compression fractures (OVCFs). Although prior randomized and retrospective studies have compared these approaches, most have focused on lumbar fractures or used small samples. This study adds to the existing evidence by providing a mixed thoracolumbar cohort with detailed subgroup analysis and rigorous multivariable adjustment, with particular emphasis on whether the statistically significant difference in cement volume is clinically meaningful. Materials and methods A retrospective analysis was performed on clinical records of patients undergoing PVP for osteoporotic thoracolumbar compression fractures at our institution between January 2022 and January 2023. Fracture morphology (Genant grade, height loss, kyphotic angle, posterior wall status, fracture acuity) was systematically recorded. Patients were allocated to group A (transpedicular approach) or group B (unilateral extrapedicular approach). The choice of approach was based on temporal clustering and surgeon preference, not on fracture characteristics. Demographic characteristics, perioperative metrics, visual analogue scale (VAS) scores, and Oswestry disability index (ODI) scores were evaluated and compared across the two cohorts. Results The study enrolled 138 patients (mean follow‑up 16.0 months). No significant intergroup differences were observed in operative duration or cement leakage incidence (p > 0.05). The volume of cement injected was significantly greater in group B (4.45 ± 0.24 mL) compared with group A (4.31 ± 0.30 mL) (p = 0.002; absolute difference 0.14 mL). Both groups exhibited marked postoperative improvement in VAS and ODI scores (p 0.05). Subgroup analysis by thoracic/lumbar level and by Genant grade showed consistent findings. Vertebral height restoration was comparable between groups. Conclusion Both unilateral PVP approaches effectively relieved pain and restored vertebral height. The extrapedicular approach yielded a statistically significant but not clinically meaningful increase in cement volume (0.14 mL, representing only 3.2% of the mean injected volume) without higher leakage. The two approaches were clinically equivalent in pain relief, functional recovery, and safety. Approach selection should be guided by surgeon preference and patient anatomy, not by anticipated cement volume differences. Formal equivalence testing was not performed, and the temporal clustering of approach assignment introduces potential confounding that should be addressed in future prospective studies."
   },
   {
     "id": "pmid-42731622",
@@ -8591,6 +8960,41 @@
     "abstract": "[SYNTHÈSE FR] Étude pronostique publiée dans l'*European Spine Journal* (juil. 2026, IF 2,6) portant sur **172 patients traités par procédure mini-invasive percutanée (vertébroplastie percutanée et/ou ablation par radiofréquence)** pour des **métastases rachidiennes** (cohorte d'entraînement $n = 120$, validation $n = 52$) : l'analyse multivariée de Cox identifie **8 facteurs pronostiques indépendants incluant le *Glasgow Prognostic Score* (GPS : CRP + albumine) et le ratio lymphocytes/monocytes (LMR)** aux côtés du profil tumoral primaire, des métastases viscérales/osseuses, du traitement systémique, de la consommation d'antalgiques et de la modalité interventionnelle ; ce **nouveau nomogramme atteint une AUC de prédiction de survie à 12 mois de $0,886$ (entraînement) et $0,831$ (test), surpassant très significativement les scores de Katagiri ($\\text{AUC} = 0,740$, $\\text{NRI} = 0,415$, $p < 0,001$) et SORG ($\\text{AUC} = 0,710$, $\\text{NRI} = 0,391$, $p < 0,001$)** avec un seuil de stratification à $2,09$.\n\n[ABSTRACT EN] Accurate survival prediction is paramount for selecting appropriate candidates for minimally invasive surgery (MIS) among patients with spinal metastases. Traditional scoring systems often neglect the host's systemic inflammatory response. This study aimed to develop a prognostic nomogram integrating the Glasgow Prognostic Score (GPS) and Lymphocyte-to-Monocyte Ratio (LMR) and evaluate its efficacy against the established Katagiri and SORG systems. A retrospective study was conducted on 172 patients who underwent MIS (percutaneous vertebroplasty and/or radiofrequency ablation) for spinal metastases. Patients were divided into training (n = 120) and testing (n = 52) cohorts. Independent prognostic factors were identified using multivariate Cox regression to construct a nomogram. Model performance was evaluated using Area Under the Curve (AUC), calibration plots, Decision Curve Analysis (DCA), Net Reclassification Improvement (NRI), and Integrated Discrimination Improvement (IDI). Multivariate analysis identified eight independent prognostic factors: clinical profile, surgical modality, systemic therapy, analgesic use, bone metastasis, visceral metastasis, LMR, and GPS. The new nomogram demonstrated excellent discrimination with 12-month AUCs of 0.886 (training) and 0.831 (testing), significantly outperforming the Katagiri (AUC 0.740) and SORG (AUC 0.710) systems (p < 0.001). Calibration plots revealed high agreement between predicted and observed survival. Furthermore, the new model showed significantly improved predictive accuracy over Katagiri (NRI 0.415; IDI 0.227) and SORG (NRI 0.391; IDI 0.289) at 12 months. A risk score cutoff of 2.09 effectively stratified patients into low- and high-risk groups (p < 0.001). By integrating objective inflammatory-nutritional markers with clinical factors, this novel nomogram provides enhanced survival prediction compared to traditional anatomical scoring systems. It serves as a robust tool for guiding personalized palliative decision-making in the era of modern systemic therapy."
   },
   {
+    "id": "pmid-42502891",
+    "type": "article-journal",
+    "title": "Bleomycin and Reversible Electroporation for the Treatment of Vascular Malformations: A New Zealand Tertiary Centre Experience",
+    "container-title": "Journal of medical imaging and radiation oncology",
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "DOI": "10.1111/1754-9485.70153",
+    "PMID": "42502891",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42502891/",
+    "author": [
+      {
+        "family": "Krauss",
+        "given": "M"
+      },
+      {
+        "family": "Marais",
+        "given": "M"
+      },
+      {
+        "family": "Amin",
+        "given": "MM"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Cohorte tertiaire publiée dans *Journal of Medical Imaging and Radiation Oncology* (juil. 2026, IF 1,8) incluant **27 patients (40 séances)** traités par **électrosclérothérapie ou électroperfusion à la bléomycine (BEST / BEPT, générateur IGEA Cliniporator VITAE)** pour malformations veineuses (40,7 %), lymphatiques (18,5 %), glomoveineuses (11,1 %), MAV (11,1 %), FAVA ou syndrome de Klippel-Trenaunay : **amélioration clinique globale (GAIS 1–3) chez 24/27 patients (88,9 %)** dont 37,0 % d'amélioration exceptionnelle/résolution, après seulement **1,48 séance en moyenne**, avec chute de l'EVA de **6,3 à 2,4 (p < 0,001 ; d de Cohen = 1,68)** et **0 % de toxicité systémique**.\n\n[ABSTRACT EN] Background Vascular malformations (VMs) are congenital anomalies that often cause pain, swelling, disfigurement, and functional impairment. Conventional sclerotherapy, though widely used, typically requires multiple sessions and may yield incomplete resolution. Bleomycin-Electrosclerotherapy (BEST) and Bleomycin-Electroperfusiontherapy (BEPT) combine bleomycin with reversible electroporation to enhance endothelial uptake, potentially improving outcomes. Methods We conducted a retrospective cohort study (January 2024-August 2025) at Christchurch Hospital of 27 patients (40 procedures) with clinically and radiologically confirmed vascular malformations, where bleomycin had been administered percutaneously, intra-arterially or intravenously, followed by electroporation using the IGEA Cliniporator VITAE. Primary outcome was clinical improvement assessed by GAIS. Secondary outcomes included VAS pain scores, number of treatments, complication rates and subgroup analyses. This study is reported in accordance with the STROBE statement for observational studies. Results The cohort included venous (40.7%), lymphatic (18.5%), venolymphatic (7.4%) and glomovenous malformations (11.1%), intramuscular fast-flow vascular anomaly (3.7%), Klippel-Trenaunay spectrum (3.7%), FAVA (3.7%) and arteriovenous malformations (11.1%). Clinical improvement (GAIS 1-3) was observed in 24/27 patients (88.9%; 95% CI 71.9%-96.1%). Exceptional improvement or resolution (GAIS 1) was achieved in 37.0% and partial improvement (GAIS 2-3) in 51.9%, after a mean of 1.48 sessions. Mean VAS score improved from 6.3 to 2.4 (p Conclusion BEST and BEPT are effective adjuncts for vascular malformations, reducing treatment burden compared to conventional sclerotherapy and showing particular promise in microcystic lymphatic malformations and selected high-flow AVMs. Larger multicentre studies with extended follow-up are warranted to confirm safety, efficacy, refine patient selection and optimise dosing."
+  },
+  {
     "id": "pmid-42570570",
     "type": "article-journal",
     "title": "Diagnostic yield of 8G versus 11G transpedicular vertebral biopsy needles in suspected tuberculous spondylitis: a prospective randomized controlled study",
@@ -11627,6 +12031,41 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Étude comparative de référence publiée dans *European Radiology* (juil. 2026, IF 4,7) évaluant tête-à-tête chez **207 patients porteurs d'une lésion osseuse solitaire explorée à la fois par scanner TDM et par IRM** (âge moyen $49 \\pm 18\\text{ ans}$, 3 lecteurs indépendants, standard de référence histopathologique ou suivi) les performances de **4 systèmes de classification RADS — CT Bone-RADS (1–4), MRI Bone-RADS (1–4), Osseous Tumor OT-RADS (2–5) et Bone Tumor Imaging BTI-RADS (1–4)** : **l'OT-RADS offre la meilleure performance globale de stratification du risque de malignité avec une $\\text{AUC} = 0,91$ (sensibilité $93\\%$, spécificité $71\\%$, VPN $94\\%$, exactitude globale $80\\%$)** suivi du **BTI-RADS ($\\text{AUC} = 0,89$, sensibilité $98\\%$, spécificité $39\\%$, VPN $96\\%$, exactitude $63\\%$)**, tandis que **CT Bone-RADS ($\\text{AUC} = 0,52$, spécificité $9\\%$) et MRI Bone-RADS ($\\text{AUC} = 0,60$, spécificité $12\\%$) présentent une excellente reproductibilité inter-lecteurs ($\\text{AC1} = 0,978$ et $0,931$) mais une faible spécificité liée au surclassement des lésions bénignes**.\n\n[ABSTRACT EN] To compare the malignancy risk stratification performance and inter-reader reliability of four Reporting and Data System (RADS) algorithms for solitary bone lesions: CT Bone-RADS, MRI Bone-RADS, Osseous Tumor (OT)-RADS, and Bone Tumor Imaging (BTI)-RADS. This retrospective analysis included patients with solitary bone lesions who underwent both CT and MRI between March 2005 and September 2021. Three radiologists independently categorized each lesion using CT Bone-RADS (1-4), MRI Bone-RADS (1-4), OT-RADS (2-5), and BTI-RADS (1-4). Categories were dichotomized into high- versus low-risk for malignancy. Diagnostic performance metrics and area under the receiver operating characteristic curve (AUC) were calculated for each reader as well as for a consensus interpretation generated using a majority-vote method. The reference standard was either histopathologic confirmation or imaging surveillance. Inter-reader reliability was assessed using Gwet's AC1 statistic. A total of 207 patients (mean age, 49 ± 18 years; 111 men and 96 women) were included. Consensus malignancy risk stratification performance (AUC; sensitivity/specificity/positive predictive value/negative predictive value/accuracy, %) was as follows: CT Bone-RADS (0.52; 95/9/43/73/44), MRI Bone-RADS (0.60; 98/12/44/88/47), OT-RADS (0.91; 93/71/69/94/80), and BTI-RADS (0.89; 98/39/53/96/63). Inter-reader reliability (AC1) was excellent for CT Bone-RADS (0.978), MRI Bone-RADS (0.931), and BTI-RADS (0.822), and moderate for OT-RADS (0.585). Among the evaluated bone tumor-RADS, OT-RADS demonstrated the most balanced diagnostic performance with moderate inter-reader reliability. CT Bone-RADS, MRI Bone-RADS, and BTI-RADS showed excellent inter-reader reliability. Question Evaluation of solitary bone lesions is important but often challenging. This study compared four bone tumor-RADS algorithms to determine which provides the best malignancy risk stratification. Findings Among the four RADS algorithms, OT-RADS demonstrated the most balanced overall diagnostic performance in consensus analysis, while CT Bone-RADS, MRI Bone-RADS, and BTI-RADS showed excellent inter-reader reliability. Clinical relevance Knowledge of each RADS system's performance characteristics helps clinicians apply these algorithms appropriately to optimize the assessment of solitary bone lesions."
+  },
+  {
+    "id": "pmid-42920940",
+    "type": "article-journal",
+    "title": "Ultrasound-guided intervention techniques in the ankle and foot: a comprehensive guide",
+    "container-title": "Journal of ultrasonography",
+    "volume": "26",
+    "issue": "104",
+    "page": "20260009",
+    "DOI": "10.15557/jou.2026.0009",
+    "PMID": "42920940",
+    "PMCID": "PMC13691650",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42920940/",
+    "author": [
+      {
+        "family": "Drakonaki",
+        "given": "E"
+      },
+      {
+        "family": "Allen",
+        "given": "G"
+      },
+      {
+        "family": "Pesquer",
+        "given": "L"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Guide pratique publié dans *Journal of Ultrasonography* (avr. 2026, IF 1,6, Open Access PMC) couvrant l'ensemble des **techniques interventionnelles échoguidées ambulatoires du pied et de la cheville** avec sondes linéaires haute fréquence : aspirations de bourses/kystes, infiltrations articulaires et péritendineuses, **blocs nerveux sélectifs, prises en charge du névrome de Morton**, dry needling d'aponévrosite plantaire, stripping/injections haut volume achilléennes, thérapies régénératives (PRP) et **techniques avancées de neurolyse thermique (radiofréquence et cryoablation)**.\n\n[ABSTRACT EN] Ultrasound-guided interventions in the ankle and foot are safe, accurate, and effective procedures for both diagnostic and therapeutic management of soft-tissue and joint diseases. They are increasingly popular due to advances in ultrasound technology and the increasing availability of ultrasound scanners. These procedures can be performed in an outpatient setting using high-resolution scanners with high-frequency linear probes under sterile conditions, using sterile equipment, supported by standardized pre- and post-treatment protocols. Interventions include simple aspirations of bursae and ganglia; intra-articular, peritendinous, intratendinous, and ligament injections; nerve blocks; injections for Morton's neuroma; and techniques such as dry needling for plantar fasciitis and stripping or high-volume injections for non-insertional Achilles tendinopathy. While corticosteroids, anesthetics, and hyaluronic acid remain the mainstay, interest is growing in the use of platelet-rich plasma for regenerative therapy to treat ankle and foot tendinopathies, as well as in more sophisticated techniques including radiofrequency ablation and cryoablation. In this comprehensive overview, we present the latest evidence regarding possible injectates and ultrasound-guided techniques for the ankle and foot. Physicians should be aware of the full spectrum of options and supporting data to be able to provide personalized advice and targeted treatment to patients as part of a clinical radiology service."
   },
   {
     "id": "pmid-41798415",
