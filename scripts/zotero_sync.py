@@ -187,14 +187,25 @@ def get_or_create_collection(user_id: int, api_key: str, name: str) -> str:
 def get_existing_pmids(user_id: int, api_key: str, collection_key: str) -> set:
     existing = set()
     try:
-        _, _, items = zotero_request(
-            f"/users/{user_id}/collections/{collection_key}/items/top?limit=100", api_key
-        )
-        for it in items or []:
-            extra = it.get("data", {}).get("extra", "")
-            for line in extra.splitlines():
-                if line.upper().startswith("PMID:"):
-                    existing.add(line.split(":", 1)[1].strip())
+        start = 0
+        while True:
+            _, headers, items = zotero_request(
+                f"/users/{user_id}/collections/{collection_key}/items/top?limit=100&start={start}",
+                api_key,
+            )
+            if not items:
+                break
+            for it in items:
+                extra = it.get("data", {}).get("extra", "")
+                for line in extra.splitlines():
+                    if line.upper().startswith("PMID:"):
+                        existing.add(line.split(":", 1)[1].strip())
+            start += len(items)
+            total = int(headers.get("Total-Results", headers.get("total-results", "0")) or 0)
+            if total and start >= total:
+                break
+            if len(items) < 100:
+                break
     except Exception:
         pass
     return existing

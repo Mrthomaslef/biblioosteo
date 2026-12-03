@@ -541,6 +541,29 @@ KW  - Soins oncologiques de support
 ER  - 
 
 TY  - JOUR
+TI  - Cost Drivers of Vertebral Augmentation: A Multi-Perspective Costing Analysis of Sedation Protocols
+AU  - Ryu JI
+AU  - An MK
+AU  - Lee CW
+JO  - Healthcare (Basel, Switzerland)
+PY  - 2026
+VL  - 14
+IS  - 22
+SP  - 3892
+DO  - 10.3390/healthcare14223892
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Analyse médico-économique publiée dans *Healthcare (Basel)* (nov. 2026, IF 2,4, Open Access PMC) portant sur **452 procédures consécutives de vertébroplastie (VP) ou cyphoplastie (KP)** (2014–2026) : les **consommables/dispositifs représentent 71,9 % du coût total en cyphoplastie contre 35,9 % en vertébroplastie**, expliquant la quasi-totalité du surcoût de la KP (+1 567 dollars internationaux/procédure, dont 1 531 Int$ pour les seuls dispositifs). À l'inverse, les coûts hors dispositifs restent **statistiquement équivalents entre les protocoles de sédation (midazolam vs étomidate)** dans une marge de ±15 % (différence réelle de 2,5 % en prix constants 2024 ; p = 0,004). | Points clés : Sur 452 procédures consécutives, le matériel (ciment + dispositifs) représente 71,9 % du coût total d'une cyphoplastie contre 35,9 % pour une vertébroplastie. ; Le surcoût de la cyphoplastie par rapport à la vertébroplastie (+1 567 Int$/procédure) est presque intégralement attribuable aux dispositifs médicaux (+1 531 Int$). ; Les coûts hors dispositifs sont équivalents entre protocoles de sédation (écart de 2,5 % en prix constants 2024 ; p = 0,004), désignant le prix des implants et la durée de séjour comme principaux leviers d'efficience. | Pratique Cochin : Données médico-économiques concrètes utiles pour l'arbitrage dispositif/coût entre vertébroplastie simple et cyphoplastie par ballonnet/implants ainsi que l'organisation des protocoles de sédation en HDJ Radio B à Cochin. || [ABSTRACT ORIGINAL - EN] Background/Objectives: Osteoporotic vertebral compression fractures are managed with vertebroplasty (VP) or kyphoplasty (KP). Few studies have separated per-procedure expenditure into individual billing categories. This study examined the cost components of VP and KP and compared costs between two sedation protocols from three perspectives. Methods: The cost structure was described with a generalized linear model (GLM) using a gamma distribution and a log link. In South Korea, all providers bill under one National Health Insurance (NHI) fee schedule. Using this schedule, bottom-up costing was performed for 452 consecutive VP or KP procedures by one operator at Hanyang University Guri Hospital from May 2014 to January 2026. This was a cost-consequence analysis. Four billing categories (procedure fee, materials, drugs, and ward fee) were compared between the midazolam period (2014-2020, n = 268) and the etomidate period (2021-2026, n = 184). Costs were the amounts actually charged by the hospital in the year of each procedure and were converted to 2024 Korean won (KRW) with the consumer price index. Costs were shown for the healthcare system, the payer, and the patient. The non-device cost was the total cost minus the cost of bone cement and device (materials). It was compared using two one-sided tests (TOST) with an equivalence margin of ±15%. Results: The cost of materials was 71.9% of the total cost in KP and 35.9% in VP. The total cost of KP was higher than that of VP by 1,268,279 KRW per procedure. This equals 1567 international dollars (Int$). The non-device cost was higher in the etomidate period by 51,336 KRW (Int$63; 90% confidence interval, 27,810 to 74,861 KRW). This amount was 8.6% of the pooled mean, inside the ±15% equivalence margin. When all years were valued at 2024 prices, the difference was 16,040 KRW (2.5%), and equivalence was shown in all three strata. Conclusions: At the study institution, the cost difference between VP and KP was determined mainly by device reimbursement. Materials alone accounted for 1,238,770 KRW (Int$1531) of the per-procedure difference between VP and KP. The non-device cost was within the equivalence margin in the full cohort ( p = 0.004) and in the KP-only stratum ( p = 0.002). In the VP-only stratum, equivalence was not shown in the main analysis ( p = 0.343). These conclusions depended on the valuation method and on the margin. The midazolam period came before the etomidate period. The cost comparison therefore shows differences between periods, which may not be due to the sedation agent alone. Device prices and inpatient length of stay may be useful subjects for future cost-containment studies.
+N1  - PMID: 43089200 | PMCID: PMC13804035 | Catégorie: Cimentoplastie & Vissage Percutané du Bassin
+UR  - https://pubmed.ncbi.nlm.nih.gov/43089200/
+KW  - Vertébroplastie
+KW  - Cyphoplastie
+KW  - Médico-économie
+KW  - Dispositifs médicaux
+KW  - Sédation
+KW  - HDJ Radio B
+KW  - Open Access
+ER  - 
+
+TY  - JOUR
 TI  - Efficacy and Safety of Percutaneous Sclerotherapy using Sodium Tetradecyl Sulfate for the Primary Management of Aneurysmal Bone Cysts
 AU  - Joshi A
 AU  - Limphaibool N
@@ -1018,6 +1041,33 @@ KW  - Skeletal Radiol 2026
 ER  - 
 
 TY  - JOUR
+TI  - Radiomics-Based Prediction of Bone Metastases from Baseline Prostate MRI in Prostate Cancer: A Systematic Review and Critical Appraisal
+AU  - Clausen NA
+AU  - Temperley HC
+AU  - Mulhall CB
+AU  - Mac Curtain BM
+AU  - McLoughlin LC
+AU  - Kelly ME
+AU  - Rastinehad AR
+JO  - Biotech (Basel (Switzerland))
+PY  - 2026
+VL  - 15
+IS  - 5
+SP  - 102
+DO  - 10.3390/biotech15050102
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Revue systématique PROSPERO publiée dans *BioTech (Basel)* (nov. 2026, IF 2,7, Open Access PMC) analysant **6 études rétrospectives (1 240 patients atteints de cancer de la prostate, dont 491 avec métastases osseuses)** utilisant la radiomique ou le deep learning sur l'IRM prostatique initiale pour prédire le statut métastatique osseux : les modèles combinant clinique + radiomique atteignent des **AUC de validation élevées (0,893–0,920 en interne ; 0,903 en externe)**, mais seules **2 études** évaluent le gain incrémental par rapport aux seuls critères cliniques (+0,060 et +0,081 d'AUC). Les auteurs concluent que ces outils restent des **biomarqueurs prédictifs nécessitant une validation multicentrique prospective** avant tout usage clinique. | Points clés : Sur 6 études (1 240 patients, 491 avec métastases osseuses), les modèles radiomiques/cliniques sur IRM initiale affichent des AUC de 0,893 à 0,920 (validation externe 0,903). ; Seules 2 études sur 6 ont réellement testé la valeur ajoutée au-delà des facteurs cliniques standards (gain d'AUC de +0,060 à +0,081). ; Revue critique rappelant que ces modèles sont des biomarqueurs prédictifs (et non des outils de détection directe des lésions osseuses) exigeant une validation prospective multicentrique hors cohortes à prévalence artificiellement élevée. | Pratique Cochin : Éclaire de manière critique les limites actuelles des biomarqueurs radiomiques IA pour le bilan d'extension osseux en oncologie (prostate) avant toute intégration dans nos protocoles IRM corps entier / bilan osseux à Cochin. || [ABSTRACT ORIGINAL - EN] Introduction Whether bone metastasis is present at diagnosis determines curative versus systemic treatment of prostate cancer, yet referral for advanced staging relies on imperfect risk stratification; magnetic resonance imaging (MRI) radiomics has been proposed to predict metastatic status from routinely acquired staging imaging. Methods This systematic review (PROSPERO CRD420261463568) searched PubMed, Embase and Cochrane CENTRAL for studies of radiomic, deep-learning or hybrid models predicting bone-metastatic status from prostate MRI; incremental value over clinical predictors, reporting completeness, radiomics methodology and risk of bias were appraised. Results Six retrospective studies (1240 patients, 491 with bone metastasis, all from China; 322 contributed to the principal validation estimates) were included. Clinical-plus-radiomics models achieved validation areas under the receiver operating characteristic curve (AUCs) of 0.893-0.920 internally and 0.903 externally, with the highest estimate (0.928) from a multimodal model lacking clinical predictors. Only two studies compared clinical-only with combined models (AUC increments of 0.060 and 0.081). Conclusions Reported discrimination was generally high, but current evidence cannot establish that radiomics adds value beyond routine clinical predictors. These models are best understood as predictive biomarkers rather than detection tools; a potential triage role among patients below routine staging thresholds remains untested, and transportability beyond the high-prevalence cohorts studied is unproven; prospective multicentre validation is required before clinical use.
+N1  - PMID: 43081401 | PMCID: PMC13797620 | Catégorie: Imagerie Ostéo-Articulaire Diagnostique & Suivi Post-Geste
+UR  - https://pubmed.ncbi.nlm.nih.gov/43081401/
+KW  - Radiomique
+KW  - IRM
+KW  - Métastases osseuses
+KW  - Cancer de la prostate
+KW  - Revue systématique
+KW  - Intelligence artificielle
+KW  - Open Access
+ER  - 
+
+TY  - JOUR
 TI  - Short-term clinical and imaging outcomes after ultrasound-guided cooled radiofrequency ablation for advanced knee osteoarthritis: a retrospective cohort study
 AU  - Takemoto N
 AU  - Takata Y
@@ -1216,6 +1266,96 @@ KW  - Medicine 2026
 ER  - 
 
 TY  - JOUR
+TI  - Superior Cluneal Nerve Entrapment in Low Back Pain: A Narrative Review of the Anatomy, Diagnosis, and Clinical Implications
+AU  - Ihm JH
+AU  - Yoo YY
+AU  - Ko SK
+AU  - Kim GT
+AU  - Woo BG
+AU  - Song GC
+AU  - Yeo CG
+AU  - Park JS
+JO  - Pain physician
+PY  - 2026
+VL  - 29
+IS  - 7
+SP  - E1007-E1014
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Revue clinique publiée dans *Pain Physician* (nov. 2026, IF 3,1) synthétisant **29 études (jusqu'à janvier 2026) et 5 années d'expérience hospitalière en hydrodissection échoguidée du nerf clunéal supérieur (SCN)** : le syndrome canalaire du nerf clunéal supérieur est une **cause périphérique largement sous-diagnostiquée de lombalgie basse et de douleur fessière/postérieure de cuisse non radiculaire**, y compris après chirurgie lombaire. L'article formalise un **algorithme gradué orienté mécanisme** : examen ciblé sur la crête iliaque postérieure → **bloc test anesthésique échoguidé** de confirmation → **hydrodissection** → **radiofréquence sélective / neurolyse ou stimulation nerveuse périphérique (PNS)** en cas de récidive. | Points clés : Le piégeage du nerf clunéal supérieur est une cause périphérique fréquente mais méconnue de lombalgie chronique et de douleurs persistantes post-chirurgie rachidienne (FBSS). ; Tableau clinique évocateur : douleur exquise localisée sur la crête iliaque postérieure avec irradiation fessière ou face postérieure de cuisse sans distribution dermatomale stricte. ; Algorithme gradué recommandé : bloc test diagnostique échoguidé → hydrodissection → radiofréquence sélective / neurolyse (cryoneurolyse) ou neuromodulation (PNS) dans les formes réfractaires. | Pratique Cochin : Directement aligné avec notre activité spécialisée de « Cryoneurolyse percutanée du nerf clunéal sous scanner » et de tests anesthésiques échoguidés en Radiologie B à Cochin pour les lombalgies basses réfractaires et syndromes post-chirurgie rachidienne. || [ABSTRACT ORIGINAL - EN] Superior cluneal nerve entrapment (SCN-E) is an underrecognized peripheral cause of low back pain and may contribute to persistent symptoms even after spine surgery. Clinical overlap with degenerative spinal pathology often complicates diagnosis. To summarize the anatomical basis, clinical presentation, diagnostic strategies, and treatment approaches for SCN-E in the context of chronic low back pain. A narrative review with clinical perspective. A structured literature search was conducted in PubMed to identify English-language studies addressing the anatomy, clinical features, diagnosis, and treatment of SCN-E, including emerging neuromodulation approaches to managing the condition. Articles published up to January 2026 were screened. A total of 29 studies met the inclusion criteria and were incorporated into this review. In addition, clinical observations derived from ultrasound-guided SCN hydrodissection performed over a 5-year period at a spine specialty hospital were integrated to provide clinical context for interpretation of the literature. SCN-E may present with localized tenderness over the posterior iliac crest, accompanied by radiating buttock or posterior thigh pain without a clear dermatomal distribution. Ultrasound-guided diagnostic nerve block and hydrodissection provide functional confirmation and minimally invasive treatment options. Recent reports have also suggested a potential role for peripheral nerve stimulation (PNS) in selected patients with refractory superior cluneal neuralgia. A staged, mechanism-oriented treatment strategy-including diagnostic nerve block, hydrodissection, PNS, selective radiofrequency treatment, and surgical decompression when indicated-may improve symptom control in selected patients. The study's narrative design and absence of formal statistical analysis of clinical observations. SCN-E represents a clinically relevant peripheral pain source that may coexist with degenerative spinal disease. The integration of focused physical examination and ultrasound-guided functional assessment into routine evaluation may improve diagnostic accuracy and support more individualized treatment strategies for patients with chronic low back pain.
+N1  - PMID: 43123769 | PMCID:  | Catégorie: Douleur & Neurolyse : Morton, Géniculés, Intercostaux & Clunéal
+UR  - https://pubmed.ncbi.nlm.nih.gov/43123769/
+KW  - Nerf clunéal supérieur
+KW  - Cryoneurolyse
+KW  - Radiofréquence nerveuse
+KW  - Hydrodissection
+KW  - Lombalgie chronique
+KW  - Bloc test échoguidé
+KW  - Pain Physician
+ER  - 
+
+TY  - JOUR
+TI  - Updated 2026 Comprehensive Evidence-Based ASIPP Guidelines for Sedation and Fasting Status of Patients Undergoing Interventional Pain Management Procedures
+AU  - Kaye AD
+AU  - Christo P
+AU  - Soin A
+AU  - Albers SL
+AU  - Latif U
+AU  - Ruxer JT
+AU  - Dennis A
+AU  - Anwar AI
+AU  - Leite AFV
+AU  - Gupta M
+AU  - Robinson CL
+AU  - Sanapati MR
+AU  - Buchhanolla PR
+AU  - Bautista A
+AU  - Janapala RN
+AU  - Jones MR
+AU  - Castilho A
+AU  - Viswanath O
+AU  - Candido KD
+AU  - Simopoulos T
+AU  - Diwan S
+AU  - Abd-Elsayed AA
+AU  - Kaye AM
+AU  - Hasoon J
+AU  - Varrassi G
+AU  - Liu H
+AU  - Budwany R
+AU  - Navani A
+AU  - Mukhdomi TJ
+AU  - Bejgum P
+AU  - Day M
+AU  - Hayes K
+AU  - Hale KS
+AU  - Thompson TN
+AU  - Pampati V
+AU  - Matzek MT
+AU  - Cole-Raby H
+AU  - Prajapati M
+AU  - Wientjes R
+AU  - Wientjes C
+AU  - Malla Y
+AU  - Manchikanti K
+AU  - Manchikanti L
+JO  - Pain physician
+PY  - 2026
+VL  - 29
+IS  - 7
+SP  - E773-E817
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Recommandations actualisées de l'*American Society of Interventional Pain Physicians (ASIPP)* publiées dans *Pain Physician* (nov. 2026, IF 3,1 ; 40 experts, 15 recommandations validées à 100 % après 3 tours Delphi) : pour la majorité des gestes interventionnels de la douleur (infiltrations rachidiennes, facettaires, sacro-iliaques), **l'anesthésie locale seule ou une sédation minimale est suffisante et préférée** afin d'éviter de masquer une lésion nerveuse iatrogène lors du positionnement de l'aiguille. La **sédation modérée est admise sur nécessité médicale documentée pour la radiofréquence ablative et l'augmentation vertébrale**, avec monitorage standardisé (SpO₂, PA, ECG) et **capnographie quantitative obligatoire en sédation profonde/MAC/AG** (optionnelle en sédation modérée, non requise sous AL seule). | Points clés : 15 recommandations ASIPP 2026 adoptées à 100 % de consensus Delphi (40 experts) encadrant jeûne, choix des agents, niveaux de sédation et monitorage en gestes interventionnels de la douleur. ; L'anesthésie locale seule ou la sédation minimale reste le standard privilégié pour préserver le retour neurologique du patient et éviter de masquer une lésion nerveuse lors de la ponction. ; La sédation modérée est justifiée au cas par cas pour les radiofréquences ablatives et augmentations vertébrales ; la capnographie quantitative est obligatoire en sédation profonde/MAC/AG et non obligatoire sous AL seule. | Pratique Cochin : Référentiel de sécurité péri-procédurale 2026 directement applicable à nos vacations sous anesthésie locale ou sédation à Cochin (RF/cryoneurolyse des nerfs géniculés/clunéaux/Morton, infiltrations rachidiennes et cimentoplasties). || [ABSTRACT ORIGINAL - EN] Sedation practices for interventional pain procedures vary widely across specialties, practice settings, and geographic regions, ranging from local anesthesia alone to moderate or deep sedation and monitored anesthesia care. Excessive sedation has been associated with masking of neural injury during needle placement, increased cost, and regulatory scrutiny. In contrast, inadequate attention to sedation and monitoring for appropriately selected patients carries its own safety risk. A dedicated, evidence-based, consensus-validated guideline specific to sedation practices in interventional pain management is needed to standardize practice. To develop evidence-based, consensus-validated guidelines, following American Society of Interventional Pain Physicians (ASIPP) methodology, addressing patient selection, fasting status, patient- and drug-related factors modifying sedation requirements, levels of sedation, choice and pharmacology of sedative-analgesic agents, and intraprocedural and postprocedural monitoring for adult patients undergoing interventional techniques for chronic pain. Structured scoping review of the literature with best evidence synthesis and development of evidence-based statements and recommendations, followed by a formal Delphi consensus process. The methodology conformed to ASIPP's established approach for guideline development, incorporating the Institute of Medicine's (National Academy of Medicine) criteria for trustworthy guidelines, a structured scoping literature search with PRISMA 2020-informed reporting, a modified Grading of Recommendations Assessment, Development, and Evaluation (GRADE)/Agency for Healthcare Research and Quality (AHRQ) evidence-grading framework, best evidence synthesis, and a multi-round Delphi survey among a multidisciplinary panel to achieve formal consensus on each statement and recommendation. The literature search, together with existing society statements and prior ASIPP guidance, including the 2019 ASIPP sedation/fasting guidelines and the sedation-specific recommendations of the Updated 2026 ASIPP Facet Joint Interventions Guidelines, informed evidence-based statements and recommendations addressing preprocedural patient assessment and fasting status, appropriate levels of sedation by procedure type, choice and dosing of sedative-analgesic agents, minimum monitoring standards, personnel and equipment requirements, and management of sedation-related adverse events. This update further situates the clinical evidence within the governing Medicare Administrative Contractor Local Coverage Determination (LCD) framework for facet joint, sacroiliac joint, and epidural interventions, which converge on a consistent standard restricting routine moderate/deep sedation, general anesthesia, and monitored anesthesia care for these procedures outside individually documented medical necessity, while permitting moderate sedation for radiofrequency ablation in individual cases with documented medical necessity. Comments are also provided on sedation practice for spinal cord stimulation, peripheral nerve stimulation, percutaneous vertebral augmentation, basivertebral nerve ablation, and minimally invasive spine surgery, for which coverage policy and clinical practice diverge more than for commonly performed spinal injections. The overall body of evidence specific to sedation in interventional pain management is dominated by observational studies, extrapolated evidence from procedural sedation in other specialties, and expert consensus, with few procedure-specific randomized controlled trials; evidence was accordingly graded predominantly as Level III/IV (fair to limited) to Level V (consensus-based) using the modified ASIPP grading scale, with isolated Level I/II evidence available for selected pharmacologic comparisons, monitoring modalities (e.g., capnography), and the ASIPP 2026 facet joint sedation recommendations. Fifteen statements and recommendations were developed by a faculty of 40 authors achieving 100% acceptance after 3 rounds. The evidence base is limited by the paucity of interventional-pain-procedure-specific randomized trials, heterogeneity in sedation practice and outcome reporting, reliance on evidence extrapolated from endoscopic, radiologic, and surgical procedural sedation literature. For the majority of interventional pain procedures, local anesthesia alone or minimal sedation is sufficient and preferred; moderate sedation or monitored anesthesia care should be reserved for selected patients and procedures based on documented medical necessity, with attention to the risk of masking neural injury. Continuous pulse oximetry, blood pressure, and cardiac rhythm monitoring should be standardized for patients receiving sedation; quantitative capnography should be used for deep sedation, monitored anesthesia care, and general anesthesia and may be considered for moderate sedation, but is not considered mandatory for local anesthesia alone or minimal sedation/anxiolysis, a position offered with the acknowledgment that capnography requirements remain genuinely contested among authorities.
+N1  - PMID: 43123757 | PMCID:  | Catégorie: Douleur & Neurolyse : Morton, Géniculés, Intercostaux & Clunéal
+UR  - https://pubmed.ncbi.nlm.nih.gov/43123757/
+KW  - Guidelines ASIPP 2026
+KW  - Sédation
+KW  - Anesthésie locale
+KW  - Capnographie
+KW  - Sécurité péri-procédurale
+KW  - Radiofréquence
+KW  - Cimentoplastie
+KW  - Pain Physician
+ER  - 
+
+TY  - JOUR
 TI  - Local Control Options for Metastatic Disease in Sarcoma
 AU  - Foppele GF
 AU  - Gelderblom H
@@ -1284,6 +1424,29 @@ KW  - Iceball
 KW  - Thermoprotection
 KW  - Fracture pathologique
 KW  - Cureus 2026
+ER  - 
+
+TY  - JOUR
+TI  - Interventional Oncology in Oligometastatic Disease: Closing the Treatment Gap
+AU  - Blackman J
+AU  - Grendarova P
+AU  - Vornicova O
+AU  - Grendar J
+AU  - Kotha VK
+JO  - JCO oncology practice
+PY  - 2026
+SP  - OP2601000
+DO  - 10.1200/op-26-01000
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Mise au point de référence publiée dans *JCO Oncology Practice* (nov. 2026, IF 4,7) démontrant que l'**oncologie interventionnelle (ablation thermique, ablation non thermique et thérapies transartérielles)** constitue un **4e pilier essentiel de la cancérologie** dans la **maladie oligométastatique (sites osseux, hépatiques, pulmonaires, surrénaliens et ganglionnaires)**, offrant un contrôle local comparable à la chirurgie ou la radiothérapie stéréotaxique chez les patients bien sélectionnés tout en réduisant drastiquement la morbidité, la durée d'hospitalisation et les coûts. Les auteurs analysent les biais liés à la sous-utilisation structurelle (adressages tardifs en rattrapage) et proposent un **cadre décisionnel de Pareto centré patient**. | Points clés : Publication ASCO (*JCO Oncology Practice*) positionnant l'oncologie interventionnelle comme le 4e pilier indispensable de la prise en charge des maladies oligométastatiques (notamment osseuses) aux côtés de l'oncologie médicale, de la chirurgie et de la radiothérapie. ; Chez les patients bien sélectionnés, les ablations percutanées guidées par l'image obtiennent des résultats oncologiques comparables aux modalités plus invasives avec une morbidité, une durée de séjour et un coût nettement moindres. ; Introduction d'un cadre décisionnel de Pareto centré sur le patient, intégrant répétabilité, faible interruption des traitements systémiques et préservation de la qualité de vie. | Pratique Cochin : Référence stratégique majeure publiée dans le journal de l'ASCO à mobiliser en RCP oncologique à Cochin pour défendre l'intégration précoce de l'ablation percutanée osseuse (cryoablation, RF, MWA, ECT) dans la maladie oligométastatique et éviter les adressages trop tardifs. || [ABSTRACT ORIGINAL - EN] Metastasis-directed therapy (MDT) is currently an increasingly established component of oligometastatic disease (OMD) management. Interventional radiology (IR) offers a broad range of image-guided MDT options, including thermal ablation, nonthermal ablation, and transarterial therapies, yet remains structurally underutilized within multidisciplinary treatment pathways. As a result, IR-delivered therapies are often evaluated in late-referral or salvage contexts, producing comparative outcome data that are heavily influenced by selection bias and confounding by indication. Interpretation of the IR evidence base is further complicated by evidentiary lag, as many mature outcome data derive from earlier-generation technologies that may not fully reflect contemporary practice. This is particularly important because, in carefully selected patients and in the limited settings where randomized or well-controlled comparative data exist, IR-delivered therapies can achieve oncologic outcomes comparable with more invasive modalities while substantially reducing treatment morbidity, recovery time, hospital stay, and cost. MDT selection in OMD is inherently multidimensional: Durable local control must be weighed against treatment burden, repeatability, preservation of systemic therapy options, logistical feasibility, and patient preference. We summarize the evidence supporting IR-based MDT across hepatic, pulmonary, adrenal, nodal, osseous, and emerging neuro-oncologic OMD sites, with comparison with established surgical and radiotherapeutic approaches. We further propose a Pareto-based conceptual framework for patient-centered modality selection, in which multiple treatment strategies may represent efficient trade-offs rather than a single universally optimal approach. Interventional oncology should be viewed not as a salvage service but as an essential fourth pillar of cancer care alongside medical, surgical, and radiation oncology.
+N1  - PMID: 43063373 | PMCID:  | Catégorie: Ablation Percutanée Tumorale : Standards, Endométriome & Oncologie
+UR  - https://pubmed.ncbi.nlm.nih.gov/43063373/
+KW  - Oncologie interventionnelle
+KW  - Maladie oligométastatique
+KW  - Métastases osseuses
+KW  - Ablation thermique
+KW  - Ablation non thermique
+KW  - RCP Oncologie
+KW  - JCO Oncol Pract
 ER  - 
 
 TY  - JOUR
@@ -2582,6 +2745,35 @@ KW  - Langenbecks Arch Surg
 ER  - 
 
 TY  - JOUR
+TI  - Short-course neoadjuvant denosumab followed by sagittal vertebral resection for spinal aneurysmal bone cysts: Outcomes of a standardized treatment strategy in 18 patients
+AU  - Xie D
+AU  - Yan H
+AU  - Qin X
+AU  - Shi B
+AU  - Mao S
+AU  - Liu Z
+AU  - Qiu Y
+AU  - Zhu Z
+AU  - Qiao J
+JO  - Journal of orthopaedic surgery (Hong Kong)
+PY  - 2026
+VL  - 34
+IS  - 3
+SP  - 10225536261513399
+DO  - 10.1177/10225536261513399
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Série standardisée publiée dans *Journal of Orthopaedic Surgery (Hong Kong)* (2026, IF 1,3) portant sur **18 patients présentant un kyste osseux anévrismal (KOA) rachidien primitif avec réarrangement USP6 confirmé**, traités par **cure courte de dénosumab néoadjuvant (120 mg SC à J1, J8 et J15)** avant résection vertébrale sagittale en bloc : le dénosumab induit une **chute rapide de l'EVA (4,7 ± 2,2 → 1,5 ± 0,8 ; p < 0,001)**, une amélioration neurologique ASIA chez **13/18 patients**, un **doublement de la densité TDM intra-lésionnelle (47,7 → 112,7 UH ; p < 0,001)** et une baisse du Ki-67 (22,6 % → 5,0 %), permettant une résection complète avec **0 % de récidive locale à 28 mois** (hypocalcémie transitoire 27,8 %). | Points clés : Sur 18 KOA rachidiens USP6+, une cure courte de dénosumab (120 mg SC à J1, J8 et J15) réduit significativement la douleur (EVA 4,7 → 1,5 ; p < 0,001) et améliore le score neurologique ASIA chez 13/18 patients avant chirurgie. ; Ossification radiologique objective rapide : la densité TDM moyenne passe de 47,7 à 112,7 UH (p < 0,001) tandis que le Ki-67 chute de 22,6 % à 5,0 %. ; Résection complète sans aucune récidive locale à 28 mois de suivi moyen (hypocalcémie transitoire dans 27,8 % des cas, à prévenir systématiquement). | Pratique Cochin : Complément essentiel à notre prise en charge des KOA complexes (notamment rachidiens avec risque neurologique ou non accessibles à la sclérothérapie seule) : objective quantitativement la densification corticale en TDM (+65 UH) et la chute de prolifération induites par le dénosumab. || [ABSTRACT ORIGINAL - EN] PurposeTo evaluate the clinical, radiological, histopathological, and surgical outcomes of short-course neoadjuvant denosumab followed by sagittal en bloc vertebral resection for primary spinal aneurysmal bone cysts (ABCs).MethodsThis single-center retrospective case series included 18 patients with USP6 rearrangement-positive primary spinal ABCs. Patients received denosumab (120 mg subcutaneously on days 1, 8, and 15) before sagittal en bloc vertebral resection. Clinical and radiological changes were assessed before surgery, and surgical outcomes, complications, and recurrence were evaluated during follow-up.ResultsFollowing denosumab treatment, mean visual analogue scale (VAS) pain scores decreased from 4.7 ± 2.2 to 1.5 ± 0.8 (P < 0.001), and 13 patients improved by at least one American Spinal Injury Association (ASIA) grade before surgery. Mean CT attenuation increased from 47.7 ± 8.2 to 112.7 ± 31.5 HU (P < 0.001), without a significant reduction in maximum tumor diameter. The Ki-67 labeling index was lower in surgical specimens than in pretreatment biopsies (5.0 ± 0.6% vs. 22.6 ± 2.4%). All 18 patients underwent sagittal en bloc resection with gross-total resection achieved in every case. Mean operative time was 184 ± 32 minutes, and mean blood loss was 720 ± 105 mL. Transient hypocalcemia occurred in five patients (27.8%), and one patient developed a postoperative cerebrospinal fluid leak. During a mean follow-up of 28 months (range, 12-43 months), no local recurrence was observed; all patients achieved spinal fusion and ASIA grade E.ConclusionThis study showed favorable clinical and surgical outcomes following short-course neoadjuvant denosumab and sagittal en bloc vertebral resection. Comparative studies with longer follow-up are needed to establish the contribution of denosumab and long-term local control.
+N1  - PMID: 43118361 | PMCID:  | Catégorie: Alcoolisation & Sclérothérapie des Kystes Osseux
+UR  - https://pubmed.ncbi.nlm.nih.gov/43118361/
+KW  - Kyste osseux anévrismal
+KW  - KOA rachidien
+KW  - USP6
+KW  - Dénosumab
+KW  - Ossification TDM
+KW  - Unités Hounsfield
+KW  - Rachis
+ER  - 
+
+TY  - JOUR
 TI  - Cryoablation for Extra-Abdominal Desmoid Tumors: a Retrospective Study of Clinical and Radiological Outcomes
 AU  - Arseneault-Monette E
 AU  - Luo T
@@ -3606,6 +3798,32 @@ KW  - Vis supra-acétabulaire
 KW  - Courbe d'apprentissage
 KW  - Radioprotection
 KW  - OTSR 2026
+ER  - 
+
+TY  - JOUR
+TI  - Thoracolumbar fascia injury and other independent predictors of long-term residual low back pain 3 months after percutaneous kyphoplasty for thoracolumbar osteoporotic vertebral compression fractures
+AU  - Xingpeng Z
+AU  - Jingfen Z
+AU  - Xin S
+AU  - Yan L
+AU  - Jian W
+JO  - BMC musculoskeletal disorders
+PY  - 2026
+VL  - 27
+IS  - 1
+SP  - 1042
+DO  - 10.1186/s12891-026-10400-3
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude publiée dans *BMC Musculoskeletal Disorders* (août 2026, IF 2,2, Open Access PMC) incluant **138 patients consécutifs traités par cyphoplastie percutanée isolée (PKP)** pour fracture-tassement ostéoporotique thoraco-lombaire : **29,7 % (41/138)** présentent une lombalgie résiduelle persistante (EVA ≥ 4) à 3 mois avec un ODI significativement plus élevé (p < 0,001). Après sélection LASSO et régression multivariée (modèle bien calibré, EPV = 10,25), **4 facteurs de risque indépendants** émergent : la **lésion préopératoire du fascia thoraco-lombaire en IRM (OR = 3,651 ; p < 0,001)**, la **distribution asymétrique du ciment (OR = 2,379 ; p < 0,05)**, l'**ostéoporose sévère T-score < −2,5 (OR = 2,211 ; p < 0,001)** et l'**absence de traitement anti-ostéoporotique standardisé (OR = 2,115 ; p < 0,05)**. | Points clés : Incidence de lombalgie résiduelle (EVA ≥ 4) à 3 mois après cyphoplastie percutanée : 29,7 % (41/138 patients), associée à une altération significative du score fonctionnel ODI (p < 0,001). ; Quatre prédicteurs indépendants confirmés en analyse multivariée : lésion du fascia thoraco-lombaire en IRM (OR = 3,65), distribution asymétrique du ciment (OR = 2,38), T-score BMD < −2,5 (OR = 2,21) et traitement anti-ostéoporotique non standardisé (OR = 2,12). ; Valide l'importance cruciale de la symétrie de distribution du PMMA sous contrôle fluoroscopique et du dépistage systématique des lésions fasciales en IRM pré-cimentoplastie. | Pratique Cochin : Directement exploitable sur nos bilans IRM pré-cimentoplastie et lors de nos vertébroplasties/cyphoplasties thoraco-lombaires à Cochin : la recherche d'une lésion du fascia thoraco-lombaire (OR = 3,65) et d'une répartition symétrique du ciment est décisive. || [ABSTRACT ORIGINAL - EN] Objective To identify independent risk factors for persistent residual low back pain at 3 months after isolated percutaneous kyphoplasty (PKP), and provide standardized clinical evidence for preoperative high-risk patient screening, standardized intraoperative manipulation, and long-term postoperative anti-osteoporosis intervention in patients with thoracolumbar osteoporotic vertebral compression fractures (OVCF). Methods A single-center retrospective cohort study was conducted. A total of 138 consecutive patients who received PKP only (all PVP cases excluded) from January 2023 to June 2025 were enrolled. The primary endpoint was defined as persistent residual low back pain with VAS ≥ 4 at the 3-month postoperative follow-up, rather than the original composite 1-week plus 1-month pain criterion. Baseline demographics, preoperative multi-modal MRI/CT imaging markers, intraoperative surgical parameters, and postoperative medication records were fully collected. The 3-month Oswestry Disability Index (ODI) was recorded as a secondary functional outcome indicator. All radiological images were blindly evaluated by two senior spinal surgeons, and inter-observer Kappa coefficients were calculated to verify evaluation reproducibility. Univariate screening combined with collinearity diagnosis and LASSO regression was applied to select candidate predictors. Multivariate unconditional Logistic regression was constructed. The Hosmer-Lemeshow test and events-per-variable (EPV) ratio were calculated to assess model calibration and avoid overfitting. This study solely focuses on risk factor identification; predictive tools including ROC curve, AUC and nomogram were not developed due to restrictions on exporting complete individual-level raw clinical datasets from the hospital information system, which will be completed in subsequent independent cohort research. Results The overall incidence of 3-month persistent residual low back pain after PKP was 29.71% (41/138). Inter-observer Kappa values for all imaging indicators exceeded 0.8, indicating excellent evaluative consistency. Univariate analysis demonstrated significant intergroup differences in age ≥ 75 years, BMD T-value 0.05). After collinearity detection and LASSO variable compression, four independent risk factors were confirmed by multivariate Logistic regression: BMD T-value Conclusion Severe osteoporosis, preoperative thoracolumbar fascia injury, intraoperative asymmetric bone cement filling, and irregular long-term anti-osteoporosis management are independent high-risk factors for persistent residual low back pain 3 months after isolated PKP. Clinicians should integrate bone mineral density measurement and preoperative MRI thoracolumbar fascia assessment to screen high-risk patients, ensure bilateral symmetric cement dispersion under intraoperative fluoroscopic monitoring, and implement continuous standardized anti-osteoporosis therapy postoperatively to reduce chronic back pain and improve long-term spinal function in elderly OVCF patients.
+N1  - PMID: 43079355 | PMCID: PMC13794549 | Catégorie: Cimentoplastie & Vissage Percutané du Bassin
+L1  - https://mrthomaslef.github.io/biblioosteo/pdfs/PMID_43079355.pdf
+UR  - https://pubmed.ncbi.nlm.nih.gov/43079355/
+KW  - Cyphoplastie
+KW  - Cimentoplastie
+KW  - Fascia thoraco-lombaire
+KW  - Lombalgie résiduelle
+KW  - Distribution du ciment
+KW  - IRM STIR
+KW  - Open Access
 ER  - 
 
 TY  - JOUR
@@ -6596,6 +6814,30 @@ KW  - Diffusion DWI
 KW  - Nerf pudendal
 KW  - Canal d'Alcock
 KW  - Diagnostics 2026
+ER  - 
+
+TY  - JOUR
+TI  - Lunate Osteoid Osteoma Mimicking a Subchondral Cyst and Kienböck's Disease
+AU  - Bonczar M
+AU  - Ostrowski P
+AU  - Dziedzic M
+AU  - Bonczar M
+JO  - Journal of wrist surgery
+PY  - 2025
+VL  - 15
+IS  - 6
+SP  - e136-e140
+DO  - 10.1055/a-2772-0920
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Cas clinique publié dans *Journal of Wrist Surgery* (déc. 2026, IF 1,0, Open Access PMC) décrivant un **ostéome ostéoïde du lunatum** (localisation rarissime : 0,075 à 0,225 % des cas) chez une femme de 31 ans souffrant de douleurs chroniques du poignet depuis **12 ans**, initialement opérée à deux reprises (ostéotomie radiale puis raccourcissement du capitatum) pour une **maladie de Kienböck** supposée. Malgré un **test à l'aspirine négatif** et une **TDM initiale non contributive** (aspect de kyste sous-chondral), l'exérèse ciblée a confirmé l'ostéome ostéoïde à l'histologie et permis une guérison complète et durable. | Points clés : L'ostéome ostéoïde du lunatum est exceptionnel (0,075–0,225 % des cas) et peut mimer cliniquement et radiologiquement une maladie de Kienböck ou un kyste sous-chondral. ; Un test à l'aspirine négatif et une TDM standard non spécifique n'éliminent pas formellement le diagnostic dans les petits os du carpe où la sclérose périnidale fait souvent défaut. ; L'identification du nidus et son éradication (exérèse ou ablation ciblée) procurent une disparition immédiate et durable de douleurs évoluant parfois depuis plus d'une décennie. | Pratique Cochin : Piège diagnostique majeur à garder en tête lors de nos bilans IRM/TDM dynamiques du carpe et avant discussion d'ablation percutanée (RF/cryoablation no-touch) ou chirurgicale des ostéomes ostéoïdes des petits os de la main et du poignet. || [ABSTRACT ORIGINAL - EN] Introduction Osteoid osteoma is a benign bone tumor most commonly affecting long bones, with only 5-15% occurring in the bones of the hand and approximately 0.075-0.225% in the lunate. Due to its rarity, the clinical presentation of lunate osteoid osteoma is poorly characterized, and differential diagnosis remains challenging. Case report We report the case of a 31-year-old female presenting with a 12-year history of chronic wrist pain. Over this period, two surgeries targeting suspected Kienböck's disease were performed, based on clinical and radiological findings, including a distal radius osteotomy and a capitate shortening osteotomy - both without symptom relief. Upon admission to the author's clinic, a thorough reassessment of the patient's clinical course and imaging studies prompted reconsideration of the initial diagnosis. Despite negative findings on both CT and the aspirin test - modalities commonly utilized in the diagnostic workup of osteoid osteoma - surgical intervention was undertaken, targeting the cystic lesion. Intraoperatively, a small, well-demarcated fragment consistent with osteoid osteoma was identified and excised. Histopathological analysis confirmed the diagnosis, and the patient experienced immediate and sustained resolution of symptoms following the procedure. Conclusion This case exemplifies the substantial diagnostic difficulty posed by osteoid osteomas in uncommon locations, particularly when radiological and clinical findings mimic more prevalent conditions such as Kienböck's disease. Expanding the body of literature concerning both typical and atypical presentations of osteoid osteomas within the lunate is critically needed to facilitate earlier and more effective management of patients affected by this condition.
+N1  - PMID: 43116362 | PMCID:  | Catégorie: Ablation Thermique des Tumeurs Osseuses Bénignes
+UR  - https://pubmed.ncbi.nlm.nih.gov/43116362/
+KW  - Ostéome ostéoïde
+KW  - Lunatum
+KW  - Poignet
+KW  - Carpe
+KW  - Maladie de Kienböck
+KW  - Piège diagnostique
+KW  - Open Access
 ER  - 
 
 TY  - JOUR

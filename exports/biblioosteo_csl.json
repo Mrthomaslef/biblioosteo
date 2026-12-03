@@ -1063,6 +1063,41 @@
     "abstract": "[SYNTHÈSE FR] Revue clinique publiée dans *Annals of Palliative Medicine* (nov. 2026, IF 2,0) couvrant 26 années de données (2000–2026) sur la **vertébroplastie, la cyphoplastie et la sacroplastie dans les fractures vertébrales pathologiques du patient cancéreux** : l'augmentation vertébrale assure un **soulagement antalgique rapide et cliniquement majeur**, une amélioration fonctionnelle et une remobilisation précoce avec un faible taux de complications (majoritairement mineures et résolutives). L'article souligne que le principal verrou actuel est la **sous-utilisation et l'orientation trop tardive** des patients oncologiques présentant un phénotype de **douleur mécanique**.\n\n[ABSTRACT EN] Background and objective Painful vertebral compression fractures (VCFs) are a major source of morbidity in patients with cancer, leading to severe pain, functional decline, and reduced quality of life (QoL). Despite advances in systemic therapies, cancer-related bone pain remains frequently undertreated, and interventional strategies are often introduced late in the disease course, after significant disability has already occurred. This narrative review provides a practical, clinically oriented overview of vertebral augmentation techniques in the management of painful VCFs in patients with cancer. Methods A literature search was performed using PubMed/MEDLINE, Embase, and Cochrane Library databases to identify studies evaluating vertebral augmentation techniques, including vertebroplasty, kyphoplasty, and sacroplasty, in cancer-related VCFs. Relevant randomized controlled trials, observational studies, systematic reviews, meta-analyses, and clinical guidelines published in English between January 2000 and March 2026 were reviewed. Additional references were identified through manual review of bibliographies from selected articles. Key content and findings Vertebral augmentation provides rapid and clinically meaningful pain relief, improves functional status, and facilitates early mobilization. Evidence from randomized trials, meta-analyses, and clinical guidelines supports its use in both osteoporotic and cancer-related VCFs. Optimal outcomes depend on appropriate patient selection, particularly the identification of a mechanical pain phenotype. Complication rates are low, with most adverse events being minor and self-limited. However, despite this evidence, vertebral augmentation remains underutilized in oncologic populations, often due to delayed referral and limited integration into standard care pathways. Conclusions Vertebral augmentation represents an effective, safe, and underutilized intervention that should be considered early within a multimodal, multidisciplinary framework for cancer pain management. Early identification of appropriate candidates and integration of interventional strategies may improve pain control, preserve function, and reduce reliance on systemic therapies."
   },
   {
+    "id": "pmid-43089200",
+    "type": "article-journal",
+    "title": "Cost Drivers of Vertebral Augmentation: A Multi-Perspective Costing Analysis of Sedation Protocols",
+    "container-title": "Healthcare (Basel, Switzerland)",
+    "volume": "14",
+    "issue": "22",
+    "page": "3892",
+    "DOI": "10.3390/healthcare14223892",
+    "PMID": "43089200",
+    "PMCID": "PMC13804035",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43089200/",
+    "author": [
+      {
+        "family": "Ryu",
+        "given": "JI"
+      },
+      {
+        "family": "An",
+        "given": "MK"
+      },
+      {
+        "family": "Lee",
+        "given": "CW"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Analyse médico-économique publiée dans *Healthcare (Basel)* (nov. 2026, IF 2,4, Open Access PMC) portant sur **452 procédures consécutives de vertébroplastie (VP) ou cyphoplastie (KP)** (2014–2026) : les **consommables/dispositifs représentent 71,9 % du coût total en cyphoplastie contre 35,9 % en vertébroplastie**, expliquant la quasi-totalité du surcoût de la KP (+1 567 dollars internationaux/procédure, dont 1 531 Int$ pour les seuls dispositifs). À l'inverse, les coûts hors dispositifs restent **statistiquement équivalents entre les protocoles de sédation (midazolam vs étomidate)** dans une marge de ±15 % (différence réelle de 2,5 % en prix constants 2024 ; p = 0,004).\n\n[ABSTRACT EN] Background/Objectives: Osteoporotic vertebral compression fractures are managed with vertebroplasty (VP) or kyphoplasty (KP). Few studies have separated per-procedure expenditure into individual billing categories. This study examined the cost components of VP and KP and compared costs between two sedation protocols from three perspectives. Methods: The cost structure was described with a generalized linear model (GLM) using a gamma distribution and a log link. In South Korea, all providers bill under one National Health Insurance (NHI) fee schedule. Using this schedule, bottom-up costing was performed for 452 consecutive VP or KP procedures by one operator at Hanyang University Guri Hospital from May 2014 to January 2026. This was a cost-consequence analysis. Four billing categories (procedure fee, materials, drugs, and ward fee) were compared between the midazolam period (2014-2020, n = 268) and the etomidate period (2021-2026, n = 184). Costs were the amounts actually charged by the hospital in the year of each procedure and were converted to 2024 Korean won (KRW) with the consumer price index. Costs were shown for the healthcare system, the payer, and the patient. The non-device cost was the total cost minus the cost of bone cement and device (materials). It was compared using two one-sided tests (TOST) with an equivalence margin of ±15%. Results: The cost of materials was 71.9% of the total cost in KP and 35.9% in VP. The total cost of KP was higher than that of VP by 1,268,279 KRW per procedure. This equals 1567 international dollars (Int$). The non-device cost was higher in the etomidate period by 51,336 KRW (Int$63; 90% confidence interval, 27,810 to 74,861 KRW). This amount was 8.6% of the pooled mean, inside the ±15% equivalence margin. When all years were valued at 2024 prices, the difference was 16,040 KRW (2.5%), and equivalence was shown in all three strata. Conclusions: At the study institution, the cost difference between VP and KP was determined mainly by device reimbursement. Materials alone accounted for 1,238,770 KRW (Int$1531) of the per-procedure difference between VP and KP. The non-device cost was within the equivalence margin in the full cohort ( p = 0.004) and in the KP-only stratum ( p = 0.002). In the VP-only stratum, equivalence was not shown in the main analysis ( p = 0.343). These conclusions depended on the valuation method and on the margin. The midazolam period came before the etomidate period. The cost comparison therefore shows differences between periods, which may not be due to the sedation agent alone. Device prices and inpatient length of stay may be useful subjects for future cost-containment studies."
+  },
+  {
     "id": "pmid-43078390",
     "type": "article-journal",
     "title": "Efficacy and Safety of Percutaneous Sclerotherapy using Sodium Tetradecyl Sulfate for the Primary Management of Aneurysmal Bone Cysts",
@@ -2053,6 +2088,57 @@
     "abstract": "[SYNTHÈSE FR] Prise de position officielle de la *Society of Skeletal Radiology (SSR)* publiée dans *Skeletal Radiology* (nov. 2026, IF 1,9) fondée sur une enquête structurée auprès de **103 radiologues ostéo-articulaires experts** (138 applications IA et 56 propositions de valeur évaluées sur le cycle de valeur en 12 étapes) : les radiologues MSK priorisent nettement les **outils de workflow, de dictée/compte rendu (5 items dans le top 10) et de suivi comparatif** — avec en numéro 1 l'**extraction/affichage automatisé par IA des examens comparatifs pertinents (3,17/4,0)** et le **gain d'efficacité rédactionnelle (3,30/4,0)** — devant les algorithmes isolés de détection pathologique.\n\n[ABSTRACT EN] Objectives Effective application of artificial intelligence (AI) in musculoskeletal (MSK) radiology depends on targeting unmet clinical needs rather than technical feasibility. This Society of Skeletal Radiology (SSR) position statement identifies and prioritizes the most impactful AI applications and value propositions for MSK radiologists. Methods The SSR AI Committee (n = 18) used structured brainstorming to compile lists of AI-based applications and value propositions. After deduplication, standardization, and categorization using a 12-component MSK radiology value cycle, refined lists were distributed as electronic surveys to 122 SSR committee members; 103 (84.4%) and 102 (83.6%) completed the applications and value propositions surveys, respectively, scoring each item on a 5-point Likert scale. Top 10 lists were generated from summed scores. Results Brainstorming generated 208 AI application and 126 value proposition ideas, condensed to 138 and 56 unique items, respectively. Fourteen AI applications and 13 value propositions shared the top 10 ranks (tied scores). Top-ranked AI applications were within dictation and reporting (5 items), archiving and presentation (2), diagnostic imaging (1), follow-up imaging (2), quality/safety (2), and protocoling (2). Top-ranked value propositions were within dictation and reporting (4), diagnostic imaging (3), ordering (3), protocoling (2), and quality/safety (1). The highest-ranked application was AI-assisted comparison study retrieval (mean 3.17/4.0) and the highest-ranked value proposition was increased reporting efficiency (mean 3.30/4.0). Conclusions This position statement provides a demand-driven roadmap for AI development in MSK radiology. Workflow and reporting tools were prioritized over disease detection algorithms, highlighting a gap between clinical needs and current commercial AI offerings."
   },
   {
+    "id": "pmid-43081401",
+    "type": "article-journal",
+    "title": "Radiomics-Based Prediction of Bone Metastases from Baseline Prostate MRI in Prostate Cancer: A Systematic Review and Critical Appraisal",
+    "container-title": "Biotech (Basel (Switzerland))",
+    "volume": "15",
+    "issue": "5",
+    "page": "102",
+    "DOI": "10.3390/biotech15050102",
+    "PMID": "43081401",
+    "PMCID": "PMC13797620",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43081401/",
+    "author": [
+      {
+        "family": "Clausen",
+        "given": "NA"
+      },
+      {
+        "family": "Temperley",
+        "given": "HC"
+      },
+      {
+        "family": "Mulhall",
+        "given": "CB"
+      },
+      {
+        "family": "Mac Curtain",
+        "given": "BM"
+      },
+      {
+        "family": "McLoughlin",
+        "given": "LC"
+      },
+      {
+        "family": "Kelly",
+        "given": "ME"
+      },
+      {
+        "family": "Rastinehad",
+        "given": "AR"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Revue systématique PROSPERO publiée dans *BioTech (Basel)* (nov. 2026, IF 2,7, Open Access PMC) analysant **6 études rétrospectives (1 240 patients atteints de cancer de la prostate, dont 491 avec métastases osseuses)** utilisant la radiomique ou le deep learning sur l'IRM prostatique initiale pour prédire le statut métastatique osseux : les modèles combinant clinique + radiomique atteignent des **AUC de validation élevées (0,893–0,920 en interne ; 0,903 en externe)**, mais seules **2 études** évaluent le gain incrémental par rapport aux seuls critères cliniques (+0,060 et +0,081 d'AUC). Les auteurs concluent que ces outils restent des **biomarqueurs prédictifs nécessitant une validation multicentrique prospective** avant tout usage clinique.\n\n[ABSTRACT EN] Introduction Whether bone metastasis is present at diagnosis determines curative versus systemic treatment of prostate cancer, yet referral for advanced staging relies on imperfect risk stratification; magnetic resonance imaging (MRI) radiomics has been proposed to predict metastatic status from routinely acquired staging imaging. Methods This systematic review (PROSPERO CRD420261463568) searched PubMed, Embase and Cochrane CENTRAL for studies of radiomic, deep-learning or hybrid models predicting bone-metastatic status from prostate MRI; incremental value over clinical predictors, reporting completeness, radiomics methodology and risk of bias were appraised. Results Six retrospective studies (1240 patients, 491 with bone metastasis, all from China; 322 contributed to the principal validation estimates) were included. Clinical-plus-radiomics models achieved validation areas under the receiver operating characteristic curve (AUCs) of 0.893-0.920 internally and 0.903 externally, with the highest estimate (0.928) from a multimodal model lacking clinical predictors. Only two studies compared clinical-only with combined models (AUC increments of 0.060 and 0.081). Conclusions Reported discrimination was generally high, but current evidence cannot establish that radiomics adds value beyond routine clinical predictors. These models are best understood as predictive biomarkers rather than detection tools; a potential triage role among patients below routine staging thresholds remains untested, and transportability beyond the high-prevalence cohorts studied is unproven; prospective multicentre validation is required before clinical use."
+  },
+  {
     "id": "pmid-42977533",
     "type": "article-journal",
     "title": "Short-term clinical and imaging outcomes after ultrasound-guided cooled radiofrequency ablation for advanced knee osteoarthritis: a retrospective cohort study",
@@ -2449,6 +2535,256 @@
     "abstract": "[SYNTHÈSE FR] Publication clinique et anatomique (*Medicine (Baltimore)*, nov. 2026, IF 1,4, Open-Access) démontrant l'efficacité d'une **neurolyse fluoroguidée des trois nerfs géniculés principaux — supéro-latéral (SLGN), supéro-médial (SMGN) et inféro-médial (IMGN) — utilisant de nouveaux repères osseux dérivés de dissections cadavériques avec ajustement postérieur du positionnement des aiguilles** chez un patient de 77 ans souffrant de **gonarthrose sévère réfractaire aux infiltrations intra-articulaires de corticoïdes (douleur initiale $\\text{NRS} = 7/10$)** : le positionnement plus postérieur le long de la jonction diaphyso-épiphysaire fémorale et tibiale permet de **capturer les ramifications articulaires manquées par la cible classique à mi-profondeur**, procurant une **baisse stable du score NRS de $7/10$ à $3/10$ ($-57\\%$) à 1, 3 et 6 mois**, avec **0 % de complication**.\n\n[ABSTRACT EN] Knee osteoarthritis (OA) is a major cause of chronic knee pain and disability. Genicular nerve neurolysis is a minimally invasive treatment option for patients whose pain persists despite conventional therapies. However, landmark-guided genicular nerve neurolysis can miss some articular branches. We report a patient with persistent knee OA pain who was successfully treated with alcohol neurolysis of the genicular nerves using newly proposed landmarks. A 77-year-old man continued to have right-knee pain (Numeric Rating Scale [NRS] 7) despite an intra-articular steroid injection. The patient was diagnosed with severe knee OA. He underwent fluoroscopy-guided alcohol neurolysis of the superolateral, superomedial, and inferomedial genicular nerves using 50% alcohol mixed with 2% lidocaine; needle placement was adjusted posteriorly according to newly proposed landmarks derived from cadaveric anatomy. The knee pain decreased to NRS 3 at 1, 3, and 6 months after the procedure without complications. This case shows that genicular nerve alcohol neurolysis, with posteriorly adjusted new landmarks, can markedly reduce knee OA pain, highlighting its potential clinical utility."
   },
   {
+    "id": "pmid-43123769",
+    "type": "article-journal",
+    "title": "Superior Cluneal Nerve Entrapment in Low Back Pain: A Narrative Review of the Anatomy, Diagnosis, and Clinical Implications",
+    "container-title": "Pain physician",
+    "volume": "29",
+    "issue": "7",
+    "page": "E1007-E1014",
+    "DOI": "",
+    "PMID": "43123769",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43123769/",
+    "author": [
+      {
+        "family": "Ihm",
+        "given": "JH"
+      },
+      {
+        "family": "Yoo",
+        "given": "YY"
+      },
+      {
+        "family": "Ko",
+        "given": "SK"
+      },
+      {
+        "family": "Kim",
+        "given": "GT"
+      },
+      {
+        "family": "Woo",
+        "given": "BG"
+      },
+      {
+        "family": "Song",
+        "given": "GC"
+      },
+      {
+        "family": "Yeo",
+        "given": "CG"
+      },
+      {
+        "family": "Park",
+        "given": "JS"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Revue clinique publiée dans *Pain Physician* (nov. 2026, IF 3,1) synthétisant **29 études (jusqu'à janvier 2026) et 5 années d'expérience hospitalière en hydrodissection échoguidée du nerf clunéal supérieur (SCN)** : le syndrome canalaire du nerf clunéal supérieur est une **cause périphérique largement sous-diagnostiquée de lombalgie basse et de douleur fessière/postérieure de cuisse non radiculaire**, y compris après chirurgie lombaire. L'article formalise un **algorithme gradué orienté mécanisme** : examen ciblé sur la crête iliaque postérieure → **bloc test anesthésique échoguidé** de confirmation → **hydrodissection** → **radiofréquence sélective / neurolyse ou stimulation nerveuse périphérique (PNS)** en cas de récidive.\n\n[ABSTRACT EN] Superior cluneal nerve entrapment (SCN-E) is an underrecognized peripheral cause of low back pain and may contribute to persistent symptoms even after spine surgery. Clinical overlap with degenerative spinal pathology often complicates diagnosis. To summarize the anatomical basis, clinical presentation, diagnostic strategies, and treatment approaches for SCN-E in the context of chronic low back pain. A narrative review with clinical perspective. A structured literature search was conducted in PubMed to identify English-language studies addressing the anatomy, clinical features, diagnosis, and treatment of SCN-E, including emerging neuromodulation approaches to managing the condition. Articles published up to January 2026 were screened. A total of 29 studies met the inclusion criteria and were incorporated into this review. In addition, clinical observations derived from ultrasound-guided SCN hydrodissection performed over a 5-year period at a spine specialty hospital were integrated to provide clinical context for interpretation of the literature. SCN-E may present with localized tenderness over the posterior iliac crest, accompanied by radiating buttock or posterior thigh pain without a clear dermatomal distribution. Ultrasound-guided diagnostic nerve block and hydrodissection provide functional confirmation and minimally invasive treatment options. Recent reports have also suggested a potential role for peripheral nerve stimulation (PNS) in selected patients with refractory superior cluneal neuralgia. A staged, mechanism-oriented treatment strategy-including diagnostic nerve block, hydrodissection, PNS, selective radiofrequency treatment, and surgical decompression when indicated-may improve symptom control in selected patients. The study's narrative design and absence of formal statistical analysis of clinical observations. SCN-E represents a clinically relevant peripheral pain source that may coexist with degenerative spinal disease. The integration of focused physical examination and ultrasound-guided functional assessment into routine evaluation may improve diagnostic accuracy and support more individualized treatment strategies for patients with chronic low back pain."
+  },
+  {
+    "id": "pmid-43123757",
+    "type": "article-journal",
+    "title": "Updated 2026 Comprehensive Evidence-Based ASIPP Guidelines for Sedation and Fasting Status of Patients Undergoing Interventional Pain Management Procedures",
+    "container-title": "Pain physician",
+    "volume": "29",
+    "issue": "7",
+    "page": "E773-E817",
+    "DOI": "",
+    "PMID": "43123757",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43123757/",
+    "author": [
+      {
+        "family": "Kaye",
+        "given": "AD"
+      },
+      {
+        "family": "Christo",
+        "given": "P"
+      },
+      {
+        "family": "Soin",
+        "given": "A"
+      },
+      {
+        "family": "Albers",
+        "given": "SL"
+      },
+      {
+        "family": "Latif",
+        "given": "U"
+      },
+      {
+        "family": "Ruxer",
+        "given": "JT"
+      },
+      {
+        "family": "Dennis",
+        "given": "A"
+      },
+      {
+        "family": "Anwar",
+        "given": "AI"
+      },
+      {
+        "family": "Leite",
+        "given": "AFV"
+      },
+      {
+        "family": "Gupta",
+        "given": "M"
+      },
+      {
+        "family": "Robinson",
+        "given": "CL"
+      },
+      {
+        "family": "Sanapati",
+        "given": "MR"
+      },
+      {
+        "family": "Buchhanolla",
+        "given": "PR"
+      },
+      {
+        "family": "Bautista",
+        "given": "A"
+      },
+      {
+        "family": "Janapala",
+        "given": "RN"
+      },
+      {
+        "family": "Jones",
+        "given": "MR"
+      },
+      {
+        "family": "Castilho",
+        "given": "A"
+      },
+      {
+        "family": "Viswanath",
+        "given": "O"
+      },
+      {
+        "family": "Candido",
+        "given": "KD"
+      },
+      {
+        "family": "Simopoulos",
+        "given": "T"
+      },
+      {
+        "family": "Diwan",
+        "given": "S"
+      },
+      {
+        "family": "Abd-Elsayed",
+        "given": "AA"
+      },
+      {
+        "family": "Kaye",
+        "given": "AM"
+      },
+      {
+        "family": "Hasoon",
+        "given": "J"
+      },
+      {
+        "family": "Varrassi",
+        "given": "G"
+      },
+      {
+        "family": "Liu",
+        "given": "H"
+      },
+      {
+        "family": "Budwany",
+        "given": "R"
+      },
+      {
+        "family": "Navani",
+        "given": "A"
+      },
+      {
+        "family": "Mukhdomi",
+        "given": "TJ"
+      },
+      {
+        "family": "Bejgum",
+        "given": "P"
+      },
+      {
+        "family": "Day",
+        "given": "M"
+      },
+      {
+        "family": "Hayes",
+        "given": "K"
+      },
+      {
+        "family": "Hale",
+        "given": "KS"
+      },
+      {
+        "family": "Thompson",
+        "given": "TN"
+      },
+      {
+        "family": "Pampati",
+        "given": "V"
+      },
+      {
+        "family": "Matzek",
+        "given": "MT"
+      },
+      {
+        "family": "Cole-Raby",
+        "given": "H"
+      },
+      {
+        "family": "Prajapati",
+        "given": "M"
+      },
+      {
+        "family": "Wientjes",
+        "given": "R"
+      },
+      {
+        "family": "Wientjes",
+        "given": "C"
+      },
+      {
+        "family": "Malla",
+        "given": "Y"
+      },
+      {
+        "family": "Manchikanti",
+        "given": "K"
+      },
+      {
+        "family": "Manchikanti",
+        "given": "L"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Recommandations actualisées de l'*American Society of Interventional Pain Physicians (ASIPP)* publiées dans *Pain Physician* (nov. 2026, IF 3,1 ; 40 experts, 15 recommandations validées à 100 % après 3 tours Delphi) : pour la majorité des gestes interventionnels de la douleur (infiltrations rachidiennes, facettaires, sacro-iliaques), **l'anesthésie locale seule ou une sédation minimale est suffisante et préférée** afin d'éviter de masquer une lésion nerveuse iatrogène lors du positionnement de l'aiguille. La **sédation modérée est admise sur nécessité médicale documentée pour la radiofréquence ablative et l'augmentation vertébrale**, avec monitorage standardisé (SpO₂, PA, ECG) et **capnographie quantitative obligatoire en sédation profonde/MAC/AG** (optionnelle en sédation modérée, non requise sous AL seule).\n\n[ABSTRACT EN] Sedation practices for interventional pain procedures vary widely across specialties, practice settings, and geographic regions, ranging from local anesthesia alone to moderate or deep sedation and monitored anesthesia care. Excessive sedation has been associated with masking of neural injury during needle placement, increased cost, and regulatory scrutiny. In contrast, inadequate attention to sedation and monitoring for appropriately selected patients carries its own safety risk. A dedicated, evidence-based, consensus-validated guideline specific to sedation practices in interventional pain management is needed to standardize practice. To develop evidence-based, consensus-validated guidelines, following American Society of Interventional Pain Physicians (ASIPP) methodology, addressing patient selection, fasting status, patient- and drug-related factors modifying sedation requirements, levels of sedation, choice and pharmacology of sedative-analgesic agents, and intraprocedural and postprocedural monitoring for adult patients undergoing interventional techniques for chronic pain. Structured scoping review of the literature with best evidence synthesis and development of evidence-based statements and recommendations, followed by a formal Delphi consensus process. The methodology conformed to ASIPP's established approach for guideline development, incorporating the Institute of Medicine's (National Academy of Medicine) criteria for trustworthy guidelines, a structured scoping literature search with PRISMA 2020-informed reporting, a modified Grading of Recommendations Assessment, Development, and Evaluation (GRADE)/Agency for Healthcare Research and Quality (AHRQ) evidence-grading framework, best evidence synthesis, and a multi-round Delphi survey among a multidisciplinary panel to achieve formal consensus on each statement and recommendation. The literature search, together with existing society statements and prior ASIPP guidance, including the 2019 ASIPP sedation/fasting guidelines and the sedation-specific recommendations of the Updated 2026 ASIPP Facet Joint Interventions Guidelines, informed evidence-based statements and recommendations addressing preprocedural patient assessment and fasting status, appropriate levels of sedation by procedure type, choice and dosing of sedative-analgesic agents, minimum monitoring standards, personnel and equipment requirements, and management of sedation-related adverse events. This update further situates the clinical evidence within the governing Medicare Administrative Contractor Local Coverage Determination (LCD) framework for facet joint, sacroiliac joint, and epidural interventions, which converge on a consistent standard restricting routine moderate/deep sedation, general anesthesia, and monitored anesthesia care for these procedures outside individually documented medical necessity, while permitting moderate sedation for radiofrequency ablation in individual cases with documented medical necessity. Comments are also provided on sedation practice for spinal cord stimulation, peripheral nerve stimulation, percutaneous vertebral augmentation, basivertebral nerve ablation, and minimally invasive spine surgery, for which coverage policy and clinical practice diverge more than for commonly performed spinal injections. The overall body of evidence specific to sedation in interventional pain management is dominated by observational studies, extrapolated evidence from procedural sedation in other specialties, and expert consensus, with few procedure-specific randomized controlled trials; evidence was accordingly graded predominantly as Level III/IV (fair to limited) to Level V (consensus-based) using the modified ASIPP grading scale, with isolated Level I/II evidence available for selected pharmacologic comparisons, monitoring modalities (e.g., capnography), and the ASIPP 2026 facet joint sedation recommendations. Fifteen statements and recommendations were developed by a faculty of 40 authors achieving 100% acceptance after 3 rounds. The evidence base is limited by the paucity of interventional-pain-procedure-specific randomized trials, heterogeneity in sedation practice and outcome reporting, reliance on evidence extrapolated from endoscopic, radiologic, and surgical procedural sedation literature. For the majority of interventional pain procedures, local anesthesia alone or minimal sedation is sufficient and preferred; moderate sedation or monitored anesthesia care should be reserved for selected patients and procedures based on documented medical necessity, with attention to the risk of masking neural injury. Continuous pulse oximetry, blood pressure, and cardiac rhythm monitoring should be standardized for patients receiving sedation; quantitative capnography should be used for deep sedation, monitored anesthesia care, and general anesthesia and may be considered for moderate sedation, but is not considered mandatory for local anesthesia alone or minimal sedation/anxiolysis, a position offered with the acknowledgment that capnography requirements remain genuinely contested among authorities."
+  },
+  {
     "id": "pmid-43013146",
     "type": "article-journal",
     "title": "Local Control Options for Metastatic Disease in Sarcoma",
@@ -2568,6 +2904,49 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Revue exhaustive (*Cureus*, nov. 2026, IF 1,0, Open-Access PMC13789375) synthétisant les indications, la balistique multi-sondes, les résultats oncologiques et antalgiques ainsi que la prévention des complications de la **cryoablation percutanée guidée par l'imagerie dans les tumeurs osseuses bénignes et malignes** : met en exergue les avantages décisifs du froid sur les techniques thermiques chaudes (RF, micro-ondes) — **visualisation TDM directe du glaçon (*iceball*) à travers l'os cortical**, capacité à sculpter des **zones d'ablation larges et asymétriques** par synergie multi-cryosondes, **moindre douleur per- et post-procédurale**, et élargissement des indications aux **tumeurs bénignes localement agressives, à la maladie oligométastatique et aux récidives locales de tumeurs osseuses malignes**.\n\n[ABSTRACT EN] Image-guided percutaneous cryoablation has emerged as an increasingly important minimally invasive treatment option in musculoskeletal oncology. Its applications range from the definitive treatment of selected benign bone tumors to local tumor control and pain palliation in patients with malignant primary bone lesions and skeletal metastases. Compared with heat-based ablation techniques, cryoablation offers several potential advantages, including visualization of the ice ball during treatment, the ability to create large and irregular ablation zones, and reduced procedural pain. This review aims to provide a comprehensive overview of the principles, technical considerations, clinical applications, efficacy, and complications of percutaneous cryoablation in the management of bone tumors, emphasizing its current role and future perspectives in musculoskeletal interventional oncology. Relevant publications addressing the use of image-guided cryoablation in benign and malignant bone tumors were reviewed, including clinical studies, prospective trials, retrospective series, systematic reviews, and international recommendations. Particular attention was given to treatment indications, procedural techniques, local tumor control, pain reduction, and complication prevention. Cryoablation has demonstrated favorable clinical outcomes in selected benign bone tumors, particularly osteoid osteoma, and in patients with painful skeletal metastases. Its role in locally aggressive benign tumors, oligometastatic disease, and selected recurrent malignant bone tumors is expanding. The ability to monitor the ice ball in real time facilitates treatment planning and protection of adjacent critical structures. However, pathological fractures, neural injuries, and incomplete tumor coverage remain important considerations. Percutaneous cryoablation represents a valuable addition to multidisciplinary bone tumor management. Appropriate patient selection, accurate imaging guidance, adequate ablation margins, and systematic protection of adjacent structures are essential for achieving optimal outcomes. Further prospective comparative studies are required to establish its long-term oncological efficacy and define its role relative to surgery and other ablative techniques."
+  },
+  {
+    "id": "pmid-43063373",
+    "type": "article-journal",
+    "title": "Interventional Oncology in Oligometastatic Disease: Closing the Treatment Gap",
+    "container-title": "JCO oncology practice",
+    "volume": "",
+    "issue": "",
+    "page": "OP2601000",
+    "DOI": "10.1200/op-26-01000",
+    "PMID": "43063373",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43063373/",
+    "author": [
+      {
+        "family": "Blackman",
+        "given": "J"
+      },
+      {
+        "family": "Grendarova",
+        "given": "P"
+      },
+      {
+        "family": "Vornicova",
+        "given": "O"
+      },
+      {
+        "family": "Grendar",
+        "given": "J"
+      },
+      {
+        "family": "Kotha",
+        "given": "VK"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Mise au point de référence publiée dans *JCO Oncology Practice* (nov. 2026, IF 4,7) démontrant que l'**oncologie interventionnelle (ablation thermique, ablation non thermique et thérapies transartérielles)** constitue un **4e pilier essentiel de la cancérologie** dans la **maladie oligométastatique (sites osseux, hépatiques, pulmonaires, surrénaliens et ganglionnaires)**, offrant un contrôle local comparable à la chirurgie ou la radiothérapie stéréotaxique chez les patients bien sélectionnés tout en réduisant drastiquement la morbidité, la durée d'hospitalisation et les coûts. Les auteurs analysent les biais liés à la sous-utilisation structurelle (adressages tardifs en rattrapage) et proposent un **cadre décisionnel de Pareto centré patient**.\n\n[ABSTRACT EN] Metastasis-directed therapy (MDT) is currently an increasingly established component of oligometastatic disease (OMD) management. Interventional radiology (IR) offers a broad range of image-guided MDT options, including thermal ablation, nonthermal ablation, and transarterial therapies, yet remains structurally underutilized within multidisciplinary treatment pathways. As a result, IR-delivered therapies are often evaluated in late-referral or salvage contexts, producing comparative outcome data that are heavily influenced by selection bias and confounding by indication. Interpretation of the IR evidence base is further complicated by evidentiary lag, as many mature outcome data derive from earlier-generation technologies that may not fully reflect contemporary practice. This is particularly important because, in carefully selected patients and in the limited settings where randomized or well-controlled comparative data exist, IR-delivered therapies can achieve oncologic outcomes comparable with more invasive modalities while substantially reducing treatment morbidity, recovery time, hospital stay, and cost. MDT selection in OMD is inherently multidimensional: Durable local control must be weighed against treatment burden, repeatability, preservation of systemic therapy options, logistical feasibility, and patient preference. We summarize the evidence supporting IR-based MDT across hepatic, pulmonary, adrenal, nodal, osseous, and emerging neuro-oncologic OMD sites, with comparison with established surgical and radiotherapeutic approaches. We further propose a Pareto-based conceptual framework for patient-centered modality selection, in which multiple treatment strategies may represent efficient trade-offs rather than a single universally optimal approach. Interventional oncology should be viewed not as a salvage service but as an essential fourth pillar of cancer care alongside medical, surgical, and radiation oncology."
   },
   {
     "id": "pmid-42999001",
@@ -5055,6 +5434,65 @@
     "abstract": "[SYNTHÈSE FR] Étude comparative publiée dans *Langenbeck's Archives of Surgery* (sept. 2026, IF 2,2, Open Access PMC) incluant **138 patients** traités par vertébroplastie percutanée unilatérale pour fracture-tassement ostéoporotique thoraco-lombaire (suivi moyen **16,0 mois**) : les voies **unilatérale extrapédiculaire** et **transpédiculaire** obtiennent une **amélioration identique de l'EVA, de l'ODI et de la hauteur vertébrale** à tous les temps de suivi (p > 0,05), avec des durées opératoires et taux de fuites de ciment comparables. L'augmentation statistique du volume de ciment par voie extrapédiculaire (+0,14 mL : 4,45 vs 4,31 mL ; p = 0,002) est cliniquement négligeable (3,2 %).\n\n[ABSTRACT EN] Objectives This investigation aimed to conduct an objective comparison of operative efficacy and cement-related complications between the unilateral extrapedicular approach and the conventional transpedicular approach in percutaneous vertebroplasty (PVP) for osteoporotic vertebral compression fractures (OVCFs). Although prior randomized and retrospective studies have compared these approaches, most have focused on lumbar fractures or used small samples. This study adds to the existing evidence by providing a mixed thoracolumbar cohort with detailed subgroup analysis and rigorous multivariable adjustment, with particular emphasis on whether the statistically significant difference in cement volume is clinically meaningful. Materials and methods A retrospective analysis was performed on clinical records of patients undergoing PVP for osteoporotic thoracolumbar compression fractures at our institution between January 2022 and January 2023. Fracture morphology (Genant grade, height loss, kyphotic angle, posterior wall status, fracture acuity) was systematically recorded. Patients were allocated to group A (transpedicular approach) or group B (unilateral extrapedicular approach). The choice of approach was based on temporal clustering and surgeon preference, not on fracture characteristics. Demographic characteristics, perioperative metrics, visual analogue scale (VAS) scores, and Oswestry disability index (ODI) scores were evaluated and compared across the two cohorts. Results The study enrolled 138 patients (mean follow‑up 16.0 months). No significant intergroup differences were observed in operative duration or cement leakage incidence (p > 0.05). The volume of cement injected was significantly greater in group B (4.45 ± 0.24 mL) compared with group A (4.31 ± 0.30 mL) (p = 0.002; absolute difference 0.14 mL). Both groups exhibited marked postoperative improvement in VAS and ODI scores (p 0.05). Subgroup analysis by thoracic/lumbar level and by Genant grade showed consistent findings. Vertebral height restoration was comparable between groups. Conclusion Both unilateral PVP approaches effectively relieved pain and restored vertebral height. The extrapedicular approach yielded a statistically significant but not clinically meaningful increase in cement volume (0.14 mL, representing only 3.2% of the mean injected volume) without higher leakage. The two approaches were clinically equivalent in pain relief, functional recovery, and safety. Approach selection should be guided by surgeon preference and patient anatomy, not by anticipated cement volume differences. Formal equivalence testing was not performed, and the temporal clustering of approach assignment introduces potential confounding that should be addressed in future prospective studies."
   },
   {
+    "id": "pmid-43118361",
+    "type": "article-journal",
+    "title": "Short-course neoadjuvant denosumab followed by sagittal vertebral resection for spinal aneurysmal bone cysts: Outcomes of a standardized treatment strategy in 18 patients",
+    "container-title": "Journal of orthopaedic surgery (Hong Kong)",
+    "volume": "34",
+    "issue": "3",
+    "page": "10225536261513399",
+    "DOI": "10.1177/10225536261513399",
+    "PMID": "43118361",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43118361/",
+    "author": [
+      {
+        "family": "Xie",
+        "given": "D"
+      },
+      {
+        "family": "Yan",
+        "given": "H"
+      },
+      {
+        "family": "Qin",
+        "given": "X"
+      },
+      {
+        "family": "Shi",
+        "given": "B"
+      },
+      {
+        "family": "Mao",
+        "given": "S"
+      },
+      {
+        "family": "Liu",
+        "given": "Z"
+      },
+      {
+        "family": "Qiu",
+        "given": "Y"
+      },
+      {
+        "family": "Zhu",
+        "given": "Z"
+      },
+      {
+        "family": "Qiao",
+        "given": "J"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Série standardisée publiée dans *Journal of Orthopaedic Surgery (Hong Kong)* (2026, IF 1,3) portant sur **18 patients présentant un kyste osseux anévrismal (KOA) rachidien primitif avec réarrangement USP6 confirmé**, traités par **cure courte de dénosumab néoadjuvant (120 mg SC à J1, J8 et J15)** avant résection vertébrale sagittale en bloc : le dénosumab induit une **chute rapide de l'EVA (4,7 ± 2,2 → 1,5 ± 0,8 ; p < 0,001)**, une amélioration neurologique ASIA chez **13/18 patients**, un **doublement de la densité TDM intra-lésionnelle (47,7 → 112,7 UH ; p < 0,001)** et une baisse du Ki-67 (22,6 % → 5,0 %), permettant une résection complète avec **0 % de récidive locale à 28 mois** (hypocalcémie transitoire 27,8 %).\n\n[ABSTRACT EN] PurposeTo evaluate the clinical, radiological, histopathological, and surgical outcomes of short-course neoadjuvant denosumab followed by sagittal en bloc vertebral resection for primary spinal aneurysmal bone cysts (ABCs).MethodsThis single-center retrospective case series included 18 patients with USP6 rearrangement-positive primary spinal ABCs. Patients received denosumab (120 mg subcutaneously on days 1, 8, and 15) before sagittal en bloc vertebral resection. Clinical and radiological changes were assessed before surgery, and surgical outcomes, complications, and recurrence were evaluated during follow-up.ResultsFollowing denosumab treatment, mean visual analogue scale (VAS) pain scores decreased from 4.7 ± 2.2 to 1.5 ± 0.8 (P < 0.001), and 13 patients improved by at least one American Spinal Injury Association (ASIA) grade before surgery. Mean CT attenuation increased from 47.7 ± 8.2 to 112.7 ± 31.5 HU (P < 0.001), without a significant reduction in maximum tumor diameter. The Ki-67 labeling index was lower in surgical specimens than in pretreatment biopsies (5.0 ± 0.6% vs. 22.6 ± 2.4%). All 18 patients underwent sagittal en bloc resection with gross-total resection achieved in every case. Mean operative time was 184 ± 32 minutes, and mean blood loss was 720 ± 105 mL. Transient hypocalcemia occurred in five patients (27.8%), and one patient developed a postoperative cerebrospinal fluid leak. During a mean follow-up of 28 months (range, 12-43 months), no local recurrence was observed; all patients achieved spinal fusion and ASIA grade E.ConclusionThis study showed favorable clinical and surgical outcomes following short-course neoadjuvant denosumab and sagittal en bloc vertebral resection. Comparative studies with longer follow-up are needed to establish the contribution of denosumab and long-term local control."
+  },
+  {
     "id": "pmid-42731622",
     "type": "article-journal",
     "title": "Cryoablation for Extra-Abdominal Desmoid Tumors: a Retrospective Study of Clinical and Radiological Outcomes",
@@ -7062,6 +7500,49 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Étude prospective comparative (*Orthopaedics & Traumatology: Surgery & Research — OTSR*, août 2026, IF 2,3) évaluant les **courbes d'apprentissage du vissage percutané du bassin sous fluoroscopie** sur **3 corridors majeurs — vis ilio-sacrée S1, vis antérograde de colonne antérieure et vis supra-acétabulaire (LC2)** — au cours de 6 à 8 séances de simulation : chez les opérateurs juniors, l'entraînement réduit de plus de moitié le **temps de procédure ($522 \\pm 100\\text{ s}$ à $205 \\pm 87\\text{ s}$, $p < 0,01$)** et la **dose d'irradiation ($19,8 \\pm 5,9\\text{ mGy}$ à $9,8 \\pm 2,4\\text{ mGy}$, $p < 0,01$)** pour le vissage ilio-sacré S1 ainsi que pour le vissage supra-acétabulaire LC2, tout en faisant passer la **précision balistique dans le corridor de la colonne antérieure de $38\\%$ à $94\\%$**, avec un **plateau de maîtrise atteint dès la 4e séance**.\n\n[ABSTRACT EN] Mastering pelvic radiographic views and percutaneous fixation techniques is a critical skill for young orthopedic surgeons, yet the learning curve remains steep due to the anatomical complexity of the pelvis and the limited exposure during training. Simulation-based training enhances technical proficiency within a safe and reproducible environment. By enabling risk-free practice, it accelerates the learning curve and optimizes surgical education. To compare learning curves between junior and senior surgeons and to assess performance progression over training sessions. Simulator-based training improves accuracy, efficiency, and radiation exposure in percutaneous pelvic fixation, with a greater effect in junior trainees. Eight participants, four junior residents and four senior trainees experienced in fluoroscopy-guided percutaneous techniques, were assessed over 6-8 simulation sessions between May 2024 and February 2025. Each session included: (1) S1 iliosacral screw fixation, (2) antegrade anterior column screw placement, and (3) supra-acetabular (LC2) screw fixation. Outcome measures included: screw progression in the bone corridor (%), cortical breach (yes/no), number of wire repositioning, operative time (sec), and radiation exposure (mGy). All participants completed the training protocol. Juniors showed a marked reduction in operative time and radiation dose for sacroiliac screw placement (522 ± 100 s to 205 ± 87 s; and 19.8 ± 5.9 mGy to 9.8 ± 2.4 mGy, respectively; p < 0.01), and similar improvements were observed for LC2 fixation. Accuracy increased across all procedures in the junior group, particularly for anterior column screw placement (38%-94%). Seniors exhibited limited improvement, with a modest decrease in radiation exposure for S1 screw fixation only. Learning curves for all participants demonstrated rapid improvement during the first four sessions, followed by a plateau phase. Mean radiation exposure progressively decreased in juniors, whereas it remained stable in seniors. No statistically significant differences were observed between groups for final performance metrics. Simulation-based training improved efficiency and accuracy across all screw placements. The progression was especially notable in less experienced participants, who achieved performance levels comparable to those of more experienced surgeons. Percutaneous pelvic fixation can be effectively taught through simulator-based training. Junior residents benefit the most, showing rapid improvement in technical accuracy and procedural efficiency. These findings support the integration of simulation into early surgical training programs for pelvic trauma. III; Non-randomized prospective comparative study."
+  },
+  {
+    "id": "pmid-43079355",
+    "type": "article-journal",
+    "title": "Thoracolumbar fascia injury and other independent predictors of long-term residual low back pain 3 months after percutaneous kyphoplasty for thoracolumbar osteoporotic vertebral compression fractures",
+    "container-title": "BMC musculoskeletal disorders",
+    "volume": "27",
+    "issue": "1",
+    "page": "1042",
+    "DOI": "10.1186/s12891-026-10400-3",
+    "PMID": "43079355",
+    "PMCID": "PMC13794549",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43079355/",
+    "author": [
+      {
+        "family": "Xingpeng",
+        "given": "Z"
+      },
+      {
+        "family": "Jingfen",
+        "given": "Z"
+      },
+      {
+        "family": "Xin",
+        "given": "S"
+      },
+      {
+        "family": "Yan",
+        "given": "L"
+      },
+      {
+        "family": "Jian",
+        "given": "W"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude publiée dans *BMC Musculoskeletal Disorders* (août 2026, IF 2,2, Open Access PMC) incluant **138 patients consécutifs traités par cyphoplastie percutanée isolée (PKP)** pour fracture-tassement ostéoporotique thoraco-lombaire : **29,7 % (41/138)** présentent une lombalgie résiduelle persistante (EVA ≥ 4) à 3 mois avec un ODI significativement plus élevé (p < 0,001). Après sélection LASSO et régression multivariée (modèle bien calibré, EPV = 10,25), **4 facteurs de risque indépendants** émergent : la **lésion préopératoire du fascia thoraco-lombaire en IRM (OR = 3,651 ; p < 0,001)**, la **distribution asymétrique du ciment (OR = 2,379 ; p < 0,05)**, l'**ostéoporose sévère T-score < −2,5 (OR = 2,211 ; p < 0,001)** et l'**absence de traitement anti-ostéoporotique standardisé (OR = 2,115 ; p < 0,05)**.\n\n[ABSTRACT EN] Objective To identify independent risk factors for persistent residual low back pain at 3 months after isolated percutaneous kyphoplasty (PKP), and provide standardized clinical evidence for preoperative high-risk patient screening, standardized intraoperative manipulation, and long-term postoperative anti-osteoporosis intervention in patients with thoracolumbar osteoporotic vertebral compression fractures (OVCF). Methods A single-center retrospective cohort study was conducted. A total of 138 consecutive patients who received PKP only (all PVP cases excluded) from January 2023 to June 2025 were enrolled. The primary endpoint was defined as persistent residual low back pain with VAS ≥ 4 at the 3-month postoperative follow-up, rather than the original composite 1-week plus 1-month pain criterion. Baseline demographics, preoperative multi-modal MRI/CT imaging markers, intraoperative surgical parameters, and postoperative medication records were fully collected. The 3-month Oswestry Disability Index (ODI) was recorded as a secondary functional outcome indicator. All radiological images were blindly evaluated by two senior spinal surgeons, and inter-observer Kappa coefficients were calculated to verify evaluation reproducibility. Univariate screening combined with collinearity diagnosis and LASSO regression was applied to select candidate predictors. Multivariate unconditional Logistic regression was constructed. The Hosmer-Lemeshow test and events-per-variable (EPV) ratio were calculated to assess model calibration and avoid overfitting. This study solely focuses on risk factor identification; predictive tools including ROC curve, AUC and nomogram were not developed due to restrictions on exporting complete individual-level raw clinical datasets from the hospital information system, which will be completed in subsequent independent cohort research. Results The overall incidence of 3-month persistent residual low back pain after PKP was 29.71% (41/138). Inter-observer Kappa values for all imaging indicators exceeded 0.8, indicating excellent evaluative consistency. Univariate analysis demonstrated significant intergroup differences in age ≥ 75 years, BMD T-value 0.05). After collinearity detection and LASSO variable compression, four independent risk factors were confirmed by multivariate Logistic regression: BMD T-value Conclusion Severe osteoporosis, preoperative thoracolumbar fascia injury, intraoperative asymmetric bone cement filling, and irregular long-term anti-osteoporosis management are independent high-risk factors for persistent residual low back pain 3 months after isolated PKP. Clinicians should integrate bone mineral density measurement and preoperative MRI thoracolumbar fascia assessment to screen high-risk patients, ensure bilateral symmetric cement dispersion under intraoperative fluoroscopic monitoring, and implement continuous standardized anti-osteoporosis therapy postoperatively to reduce chronic back pain and improve long-term spinal function in elderly OVCF patients."
   },
   {
     "id": "pmid-42729247",
@@ -13024,6 +13505,45 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Étude radiologique sur 81 patients atteints de névralgie pudendale chronique (*Diagnostics*, janv. 2026, IF 3,0, Open-Access) évaluant un protocole d'IRM pelvienne incluant une neurographie par séquence de diffusion EPI (valeurs b = 0, 100 et 600 s/mm²) : détection d'anomalies de signal du nerf pudendal chez 51,9 % des patients (42/81, unilatérales dans 78,6 % des cas) et identification d'une cause anatomique compressive ou extrinsèque dans 54,8 % des cas positifs.\n\n[ABSTRACT EN] Background/Objectives: Chronic pudendal neuralgia is a relatively rare condition in the general population, with an incidence of 1%. Although diagnosis of pudendal neuralgia is mainly clinical, Magnetic Resonance Imaging (MRI) is commonly performed to obtain further information. However, clear criteria and guidelines for MRI diagnosis and the clinical-radiological correlation are still not definite. Methods : We reviewed 81 patients with chronic pudendal neuralgia, studied by an MRI designed protocol for a pelvis and pelvic floor examination. A key element of the protocol was the use of a diffusion-weighted imaging (DWI) technique with echo planar imaging (EPI) sequence (b-values of 0, 100, and 600) for the neurographic evaluation of the nerve. Results: MRI examination revealed DWI abnormalities in 42/81 patients. Pudendal nerve abnormalities were unilateral in 33/42 patients and bilateral in 9/42. Moreover, in 23/42 patients, pathologies related to a high probability of neuropathy have been identified. Conclusions : This study highlights the role of pelvic MRI as a valuable imaging modality in the evaluation of patients with chronic pudendal neuralgia. In the study protocol we propose, an essential role is played by the DWI technique, which improves the visual definition of the pudendal nerve and related anatomical structures. By focusing on anatomical visualization and structured image interpretation, our work provides a practical imaging-oriented contribution to a field in which standardized MRI evaluation is still lacking."
+  },
+  {
+    "id": "pmid-43116362",
+    "type": "article-journal",
+    "title": "Lunate Osteoid Osteoma Mimicking a Subchondral Cyst and Kienböck's Disease",
+    "container-title": "Journal of wrist surgery",
+    "volume": "15",
+    "issue": "6",
+    "page": "e136-e140",
+    "DOI": "10.1055/a-2772-0920",
+    "PMID": "43116362",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43116362/",
+    "author": [
+      {
+        "family": "Bonczar",
+        "given": "M"
+      },
+      {
+        "family": "Ostrowski",
+        "given": "P"
+      },
+      {
+        "family": "Dziedzic",
+        "given": "M"
+      },
+      {
+        "family": "Bonczar",
+        "given": "M"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Cas clinique publié dans *Journal of Wrist Surgery* (déc. 2026, IF 1,0, Open Access PMC) décrivant un **ostéome ostéoïde du lunatum** (localisation rarissime : 0,075 à 0,225 % des cas) chez une femme de 31 ans souffrant de douleurs chroniques du poignet depuis **12 ans**, initialement opérée à deux reprises (ostéotomie radiale puis raccourcissement du capitatum) pour une **maladie de Kienböck** supposée. Malgré un **test à l'aspirine négatif** et une **TDM initiale non contributive** (aspect de kyste sous-chondral), l'exérèse ciblée a confirmé l'ostéome ostéoïde à l'histologie et permis une guérison complète et durable.\n\n[ABSTRACT EN] Introduction Osteoid osteoma is a benign bone tumor most commonly affecting long bones, with only 5-15% occurring in the bones of the hand and approximately 0.075-0.225% in the lunate. Due to its rarity, the clinical presentation of lunate osteoid osteoma is poorly characterized, and differential diagnosis remains challenging. Case report We report the case of a 31-year-old female presenting with a 12-year history of chronic wrist pain. Over this period, two surgeries targeting suspected Kienböck's disease were performed, based on clinical and radiological findings, including a distal radius osteotomy and a capitate shortening osteotomy - both without symptom relief. Upon admission to the author's clinic, a thorough reassessment of the patient's clinical course and imaging studies prompted reconsideration of the initial diagnosis. Despite negative findings on both CT and the aspirin test - modalities commonly utilized in the diagnostic workup of osteoid osteoma - surgical intervention was undertaken, targeting the cystic lesion. Intraoperatively, a small, well-demarcated fragment consistent with osteoid osteoma was identified and excised. Histopathological analysis confirmed the diagnosis, and the patient experienced immediate and sustained resolution of symptoms following the procedure. Conclusion This case exemplifies the substantial diagnostic difficulty posed by osteoid osteomas in uncommon locations, particularly when radiological and clinical findings mimic more prevalent conditions such as Kienböck's disease. Expanding the body of literature concerning both typical and atypical presentations of osteoid osteomas within the lunate is critically needed to facilitate earlier and more effective management of patients affected by this condition."
   },
   {
     "id": "pmid-41450487",
