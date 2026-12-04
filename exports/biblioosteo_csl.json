@@ -47,6 +47,92 @@
     "abstract": "[SYNTHÈSE FR] Étude de cohorte en centre de traumatologie de niveau I (*Journal of Orthopaedic Trauma*, juil./déc. 2026, IF 2,3, 67 patients avec lésion pelvienne verticalement instable OTA/AO 61C déplacée ≥ 10 mm) comparant le vissage percutané combinant fixation sacrée multi-étagée et au moins 1 vis trans-sacrée (groupe MAT, n = 38) au vissage mono-étagé ou par vis sacro-iliaques seules (groupe SS, n = 29) : chute spectaculaire du taux d'échec mécanique avec déplacement secondaire ≥ 10 mm (2,6 % dans le groupe MAT contre 48,3 % dans le groupe SS, p < 0,001) et division par 12 du taux de reprise chirurgicale (2,6 % vs 31,0 %, p = 0,002).\n\n[ABSTRACT EN] Objectives To evaluate outcomes of percutaneous pelvic fixation in the treatment of displaced vertically unstable pelvic ring injuries and identify fixation constructs that predict success. Methods Design Retrospective cohort study. Setting Level I trauma center. Patient selection criteria Patients ≥18 years old who underwent operative management of a vertically unstable pelvic ring injury (OTA/AO 61C.1-3) displaced ≥10 millimeters (mm) with sacroiliac (SI) or transsacral (TS) screws over a 24-year period. Exclusion criteria were spinopelvic dissociation, pathologic fracture, treatment with spinopelvic fixation or plate fixation of the posterior pelvic ring, and less than 6-month follow-up. Outcome measures and comparisons The primary outcome was treatment failure, defined as ≥10 mm of radiographic displacement compared with initial postoperative imaging. Secondary outcomes included failure rates stratified by posterior pelvic ring injury type and rates of revision surgery. Outcomes were compared between constructs that included both multilevel sacral fixation and transsacral fixation (MAT) versus constructs that lacked 1 or both of these features; that is, constructs with either single-level fixation or only SI screws (SS). Results The cohort meeting inclusion criteria comprised 67 patients: MAT fixation N = 38 (71% male; median age 37 years, IQR 33-53) and SS fixation N = 29 (62% male; median age 39 years, IQR 34-47). The posterior ring injury patterns included sacral fractures (n = 36, 53.7%), sacroiliac fracture dislocations (n = 17, 25.3%), and sacroiliac dislocations (n = 14, 20.9%). MAT fixation had a significantly lower rate of treatment failure compared with SS fixation (2.6% vs. 48.3%, P Conclusions In this cohort of vertically unstable pelvic ring injuries, fixation at multiple sacral levels with at least 1 TS screw was associated with a significantly lower treatment failure rate (2.6%) compared with single-level fixation or SI screw-only fixation (48.3%). When multilevel transsacral fixation cannot be achieved because of patient anatomy or injury, adjunctive fixation strategies should be considered. Level of evidence Therapeutic Level III. See Instructions for Authors for a complete description of levels of evidence."
   },
   {
+    "id": "pmid-43129899",
+    "type": "article-journal",
+    "title": "Curved intramedullary fixation of the pelvic ring and acetabulum: technology, technique, evidence and implications for pain control and mobilization",
+    "container-title": "Pain management",
+    "volume": "",
+    "issue": "",
+    "page": "1-18",
+    "DOI": "10.1080/17581869.2026.2768482",
+    "PMID": "43129899",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43129899/",
+    "author": [
+      {
+        "family": "Hoskins",
+        "given": "W"
+      },
+      {
+        "family": "Crist",
+        "given": "B"
+      },
+      {
+        "family": "Bravin",
+        "given": "D"
+      },
+      {
+        "family": "Haase",
+        "given": "D"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Revue structurée publiée dans *Pain Management* (déc. 2026, IF 2,0) évaluant le système d'implant intramédullaire canulé courbe **CurvaFix Low Profile** (flexible à l'insertion puis verrouillé rigide dans les couloirs osseux courbes du bassin et de l'acétabulum) face aux vis percutanées droites classiques : sur **7 études rétrospectives (≥165 patients)**, le taux de complications chirurgicales reste **< 10 %** (1 rupture peropératoire, 0 rupture postopératoire à court terme) avec appui immédiat et reprise de la marche dans les 48 h chez la majorité des patients. Les auteurs soulignent toutefois l'absence de bras comparateur, de données chiffrées sur la douleur/consommation d'opioïdes et rappellent que **l'ancrage cortical (plus que le diamètre de l'implant) conditionne la stabilité de l'anneau antérieur**.\n\n[ABSTRACT EN] Pelvic ring and acetabular fractures produce movement-evoked pain and loss of independent mobility. Percutaneous fixation is now preferred for most of these injuries, but several osseous fixation pathways are curved and a straight screw cannot always follow a curve. In sacral dysmorphism a safe straight transiliac-transsacral corridor may not exist. The CurvaFix Low Profile System is a cannulated intramedullary implant, flexible during insertion and rigid once locked, which conforms to a curved corridor. This structured narrative review describes the device and appraises its evidence against the conventional screw literature. Seven publications describe at least 165 patients, all retrospective and uncontrolled, without a comparator or any report of pain or opioid consumption. Surgical complication rates are below 10%, with one intraoperative implant breakage and no postoperative breakage over short follow-up. Most patients were permitted immediate weightbearing and walked within two days, which does not establish faster recovery. The claimed accuracy advantage over iliosacral screws is not established, and our multicentre data indicate that cortical purchase, not implant diameter, drives anterior ring outcome. Its demonstrated contribution is access to corridors straight implants cannot use, supporting selective use in challenging anatomy; effects on pain, opioid requirement, survivorship and cost are unmeasured."
+  },
+  {
+    "id": "pmid-43117899",
+    "type": "article-journal",
+    "title": "Impact of Social Determinants of Health Disparities on Healing Outcomes and Spine Augmentation Utilization after Vertebral Compression Fractures: A National Retrospective Database Study",
+    "container-title": "The Journal of the American Academy of Orthopaedic Surgeons",
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "DOI": "10.5435/JAAOS-D-26-00338",
+    "PMID": "43117899",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43117899/",
+    "author": [
+      {
+        "family": "Manziano",
+        "given": "P"
+      },
+      {
+        "family": "Wang",
+        "given": "JE"
+      },
+      {
+        "family": "Sroufe",
+        "given": "M"
+      },
+      {
+        "family": "Novicoff",
+        "given": "W"
+      },
+      {
+        "family": "Peek",
+        "given": "K"
+      },
+      {
+        "family": "Lockey",
+        "given": "S"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude nationale rétrospective publiée dans *J Am Acad Orthop Surg* (déc. 2026, IF 2,6) portant sur **981 569 patients adultes présentant une fracture vertébrale par compression (VCF)** (base PearlDiver 2016–2022, dont 292 370 [29,8 %] avec vulnérabilité socio-économique documentée) : les patients vulnérables présentent un surrisque ajusté de **consolidation non satisfaisante à 90 jours (6,68 % vs 5,15 % ; OR ajusté 1,12 ; p < 0,001)**, mais après ajustement multivarié sur l'âge et les comorbidités, ils accèdent **significativement moins souvent à la vertébroplastie ou à la cyphoplastie** à 90 jours (**OR 0,96**), 180 jours (**OR 0,97**) et 1 an (**OR 0,97**, tous p < 0,001).\n\n[ABSTRACT EN] Vertebral compression fractures (VCFs) contribute substantially to pain, disability, and mortality. Social determinants of health disparities (SDHDs) are associated with increased comorbidity, worse outcomes, and decreased incidence of spine augmentation after VCFs. Prior studies focus narrowly on racial, ethnic, and insurance-based disparities, leaving the broader impact of other vulnerabilities unclear. This study evaluates the associations between documented SDHDs and VCF healing and vertebral augmentation utilization. This retrospective PearlDiver database study identified adults with index VCFs from 2016 to 2022 using ICD-10 codes. Patients were grouped by the presence or absence of at least one documented SDHD across economic, educational, environmental, healthcare, or social domains. Demographics, comorbidities, 90-day healing outcomes, and subsequent vertebroplasty or kyphoplasty were compared. Among 981,569 patients with VCFs, 292,370 (29.8%) had at least one documented SDHD; approximately 91% of these were economic. This group was older, predominantly female, and exhibited higher rates of tobacco/alcohol use and all comorbidities (all P < 0.001). Patients with documented SDHDs had higher unadjusted rates and adjusted odds of nonroutine healing at 90 days (6.68% vs 5.15%, OR 1.12, 95% CI, 1.09 to 1.14, P < 0.001). Unadjusted spine augmentation rates were also slightly higher at 90 days (6.75% vs 6.53%), 180 days (7.45% vs 7.12%), and 1 year (7.92% vs 7.52%) (all P < 0.001). However, after multivariable adjustment, documented SDHDs were associated with lower odds of vertebral augmentation at 90 days (OR 0.96, 95% CI, 0.94 to 0.99), 180 days (OR 0.97, 95% CI, 0.95 to 0.99), and 1 year (OR 0.97, 95% CI, 0.95 to 0.99) (all P < 0.001). Patients with documented SDHDs exhibited greater comorbidity burden and impaired bone healing after VCFs. Although crude vertebral augmentation rates were slightly higher in the documented SDHD cohort, adjusted analyses demonstrated modestly lower utilization, suggesting that greater clinical need in the SDHD cohort may mask an underlying disparity in access to vertebral augmentation."
+  },
+  {
     "id": "pmid-42826126",
     "type": "article-journal",
     "title": "Concordance of Microbiological and Histopathological Examination of Bone Biopsies in Diagnosing Diabetic Foot Osteomyelitis, a Systematic Review",
@@ -80,6 +166,254 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Revue systématique selon PRISMA (*Journal of Foot and Ankle Research*, déc. 2026, IF 2,8, Open-Access) portant sur 5 études et **308 patients** ayant bénéficié d'une biopsie osseuse avec double analyse microbiologique et histopathologique simultanée pour suspicion d'ostéomyélite du pied diabétique (DFO) : le taux moyen de **concordance positive entre culture et histologie n'est que de 43,4 %** (concordance négative de 10,8 %, concordance globale de 41 à 92,5 %) ; la **microbiologie offre une sensibilité supérieure (70 à 83,9 %)** indispensable au ciblage antibiotique, tandis que **l'histopathologie apporte une spécificité supérieure** (excluant les contaminations cutanées) et prédit le risque de reprise chirurgicale et d'antibiothérapie prolongée.\n\n[ABSTRACT EN] Background Diabetic foot osteomyelitis (DFO) is a serious complication of diabetic foot ulcers and is associated with increased risk of amputation, morbidity, and mortality. Bone biopsy remains the most definitive diagnostic modality, yet controversy persists over its diagnostic utility This study reviews the diagnostic concordance of histopathology and microbiology in bone biopsy specimens from patients with DFO and examines the clinical implications of the findings. Methods A systematic review was conducted using PubMed, Medline, CINHAL, Cochrane Library, and Google Scholar. Studies included adult patients with DFO in whom bone biopsy specimens underwent both histopathological and microbiological analysis. Five core studies met the eligibility criteria. Data on study design, setting, population, diagnostic methods, concordance rates, and outcomes were extracted and synthesized utilising a quantitative narrative synthesis. Results Across the five studies (n = 308 patients), histopathology and microbiology showed modest concordance, with mean rates of concordant positive results of 43.4% and common discordant findings. Histopathology demonstrated higher specificity, while microbiology had higher sensitivity, ranging from 70% to 83.9% but greater susceptibility to contamination. Positive histopathology was more strongly associated with the need for revision surgery or extended antibiotic therapy. Discussion Histopathology appears to offer superior diagnostic specificity, whereas microbiology provides valuable information for antimicrobial management. Frequent discordance underscores the importance of interpreting results in a clinical context. Further robust, prospective studies are needed to clarify the optimal diagnostic approach and standardise definitions."
+  },
+  {
+    "id": "pmid-42640825",
+    "type": "article-journal",
+    "title": "The femoral neck unveiled: a multimodality imaging roadmap",
+    "container-title": "The British journal of radiology",
+    "volume": "99",
+    "issue": "1188",
+    "page": "2475-2487",
+    "DOI": "10.1093/bjr/tqag178",
+    "PMID": "42640825",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42640825/",
+    "author": [
+      {
+        "family": "Nigam",
+        "given": "K"
+      },
+      {
+        "family": "Papineni",
+        "given": "VRK"
+      },
+      {
+        "family": "Choudhury",
+        "given": "SR"
+      },
+      {
+        "family": "Botchu",
+        "given": "R"
+      },
+      {
+        "family": "Joomun",
+        "given": "RA"
+      },
+      {
+        "family": "Saran",
+        "given": "S"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Revue multimodale publiée dans *The British Journal of Radiology* (déc. 2026, IF 3,6) proposant une **feuille de route diagnostique structurée du col fémoral** intégrant radiographie standard, TDM, IRM, échographie et médecine nucléaire : elle établit un algorithme clair (**radiographie en 1re intention → IRM si radiographie négative avec forte suspicion clinique** pour fracture occulte ou ostéonécrose → **TDM pour caractérisation fracturaire complexe et planification** → **IRM pour le bilan d'extension des lésions agressives ou indéterminées**). Elle passe en revue les pièges des variantes normales (**îlot condensant bénin, fossette de hernie synoviale, triangle de Ward**) à ne pas confondre avec un ostéome ostéoïde, une dysplasie fibreuse, une métastase ou un myélome.\n\n[ABSTRACT EN] The femoral neck, a critical biomechanical conduit, is susceptible to diverse pathologies requiring precise radiological diagnosis to prevent adverse outcomes. This review serves as a visual and textual reference for enhancing diagnostic confidence through pattern recognition and multimodality correlation. Imaging evaluation begins with radiography, offering an excellent osseous overview but limited sensitivity for early disease. CT provides superior bony detail for trauma and surgical planning, while MRI is the most sensitive modality for marrow and soft tissue pathology. Ultrasound excels at evaluating periarticular soft tissues, while nuclear medicine provides functional assessment of multifocal disease. A systematic, integrated diagnostic algorithm is essential. An initial radiograph is pivotal for all presentations. For negative radiographs with high clinical suspicion, MRI is the suggested next step to detect occult fractures or osteonecrosis. CT is paramount for characterizing complex fractures, and MRI is indicated for staging aggressive or indeterminate lesions. Pathologies span normal variants, developmental morphologies, benign and malignant neoplasms, and traumatic conditions. Key variants include bone islands, synovial herniation pits, and Ward's triangle, which must be distinguished from pathology. Developmental changes, such as cam morphology, predispose to early osteoarthritis. While benign lesions such as osteoid osteoma and fibrous dysplasia occur, metastases and myeloma are most common in adults. Trauma, notably femoral neck fractures, carries a high risk of avascular necrosis. The radiologist's crucial role is synthesizing imaging patterns with clinical data to distinguish normal from abnormal, guide management, and improve patient outcomes."
+  },
+  {
+    "id": "pmid-42406393",
+    "type": "article-journal",
+    "title": "Genicular nerve radiofrequency treatment for chronic knee osteoarthritis pain:a systematic review and meta-analysis of randomized controlled trials utilizing image guidance",
+    "container-title": "Pain medicine (Malden, Mass.)",
+    "volume": "27",
+    "issue": "12",
+    "page": "1315-1329",
+    "DOI": "10.1093/pm/pnag084",
+    "PMID": "42406393",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42406393/",
+    "author": [
+      {
+        "family": "Peng",
+        "given": "YN"
+      },
+      {
+        "family": "Peng",
+        "given": "YH"
+      },
+      {
+        "family": "Ahad",
+        "given": "H"
+      },
+      {
+        "family": "Karri",
+        "given": "J"
+      },
+      {
+        "family": "Pritzlaff",
+        "given": "S"
+      },
+      {
+        "family": "Alim",
+        "given": "SMA"
+      },
+      {
+        "family": "Cohen",
+        "given": "SP"
+      },
+      {
+        "family": "D'Souza",
+        "given": "RS"
+      },
+      {
+        "family": "Banik",
+        "given": "RK"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Méta-analyse publiée dans *Pain Medicine* (déc. 2026, IF 2,9) regroupant **11 essais contrôlés randomisés exclusivement sous guidage imagerie (868 patients atteints de gonarthrose : 435 gRF vs 433 contrôles)** : la radiofréquence des nerfs géniculés réduit significativement la douleur à **3 mois (SMD −1,04 ; IC 95 % −1,48 à −0,60 ; p = 0,001)** et à **6 mois (SMD −1,09 ; IC 95 % −1,87 à −0,31 ; p = 0,020)**, avec amélioration significative du score fonctionnel **WOMAC à 3 mois** (non maintenue statistiquement à 6 mois). L'analyse en sous-groupes révèle un point critique : les études financées par l'industrie montrent un effet antalgique significatif à 3 mois, contrairement aux études indépendantes, indépendamment de la taille de la lésion thermique.\n\n[ABSTRACT EN] Genicular nerve radiofrequency (gRF) treatment is a widely used intervention for chronic pain from knee osteoarthritis (KOA). This systematic review and meta-analysis focuses on RCTs utilizing image guidance to address inconsistencies in previous reviews and provide higher-quality evidence. This study included RCTs that compared gRF techniques (conventional, cooled, pulsed, bipolar) to non-gRF treatments, including sham procedures, intra-articular injections, ozone therapy, and oral medications. Primary and secondary outcomes were changes in pain and total WOMAC scores at 3, and 6 months post-gRF treatments. Subgroup analyses explored differences by lesion size, use of prognostic blocks, industry sponsorship, and study location. Statistical heterogeneity was assessed via I2 statistics. Eleven RCTs with 868 knee osteoarthritis patients (435 gRF, 433 non-gRF) were included. gRF significantly reduced pain at 3 months (SMD -1.04, 95% CI: -1.48 to -0.60, I2 = 71%, P = .001) and 6 months (SMD -1.09, 95% CI: -1.87 to -0.31, I2 = 89%, P = .020). Secondary analyses showed gRF significantly reduced total WOMAC scores at 3 months, but no significant difference in total WOMAC scores between the gRF and control groups at 6 months. Subgroup analysis showed that industry sponsoredstudies reported significant 3- month pain reduction, whereas non-sponsored studies did not. This effect was independent of lesion size. gRF provides short- to medium-term pain relief, extending to 6 months, and may improve functional outcomes at 3 months compared with non-gRF treatments; however, evidence for sustained functional benefit remains limited. Further well-designed, adequately powered randomized controlled trials with longer follow-up are needed to determine the durability of pain relief and functional improvement following gRF."
+  },
+  {
+    "id": "pmid-42397214",
+    "type": "article-journal",
+    "title": "A multicenter randomized pragmatic trial comparing intra-articular injection, genicular nerve block, and radiofrequency ablation for knee osteoarthritis pain: SKOAP Phase 2 protocol",
+    "container-title": "Pain medicine (Malden, Mass.)",
+    "volume": "27",
+    "issue": "12",
+    "page": "1330-1341",
+    "DOI": "10.1093/pm/pnag082",
+    "PMID": "42397214",
+    "PMCID": "PMC13820972",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42397214/",
+    "author": [
+      {
+        "family": "Cohen",
+        "given": "SP"
+      },
+      {
+        "family": "Scharfstein",
+        "given": "DO"
+      },
+      {
+        "family": "Hurley",
+        "given": "RW"
+      },
+      {
+        "family": "Haythornthwaite",
+        "given": "J"
+      },
+      {
+        "family": "Raja",
+        "given": "SN"
+      },
+      {
+        "family": "McCormick",
+        "given": "ZL"
+      },
+      {
+        "family": "Kohan",
+        "given": "L"
+      },
+      {
+        "family": "Curatolo",
+        "given": "M"
+      },
+      {
+        "family": "Veizi",
+        "given": "EI"
+      },
+      {
+        "family": "Vu",
+        "given": "T"
+      },
+      {
+        "family": "Walega",
+        "given": "DR"
+      },
+      {
+        "family": "Wallace",
+        "given": "MS"
+      },
+      {
+        "family": "Zhao",
+        "given": "S"
+      },
+      {
+        "family": "Allen",
+        "given": "LE"
+      },
+      {
+        "family": "Bridges",
+        "given": "J"
+      },
+      {
+        "family": "Hanley",
+        "given": "D"
+      },
+      {
+        "family": "Reeder",
+        "given": "RW"
+      },
+      {
+        "family": "Castillo",
+        "given": "RC"
+      },
+      {
+        "family": "Campbell",
+        "given": "CM"
+      },
+      {
+        "family": "SKOAP",
+        "given": "Consortium"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Protocole de l'essai pragmatique multicentrique **SKOAP Phase 2** publié dans *Pain Medicine* (déc. 2026, IF 2,9, Open Access PMC13820972) prévoyant d'inclure **≥900 genoux arthrosiques dans 30 centres américains**, randomisés **1:1:1** entre : (1) **infiltration intra-articulaire** (acide hyaluronique + corticoïde + anesthésique local, IA-HA+), (2) **bloc des nerfs géniculés** (bupivacaïne liposomale retard + corticoïde) suivi d'une **radiofréquence simulée (sham-RFA)**, ou (3) **radiofréquence géniculée complète (GN-RFA)** avec corticoïde post-lésionnel. Les patients des bras bloc et RF restent en aveugle 12 semaines grâce à un protocole sham rigoureusement harmonisé (sédation, imagerie et séquence RF simulée identiques), avec pour critère principal la variation du score **mBPI à 12 semaines**.\n\n[ABSTRACT EN] Knee osteoarthritis (KOA) is a leading cause of chronic pain and disability worldwide, yet clinical guidelines disagree on how to escalate care when conservative management fails. Procedural interventions, including intra-articular injections, genicular nerve blocks (GNB), and genicular nerve radiofrequency ablation (GN-RFA), are used widely, but head-to-head comparative evidence is limited and recent RFA trials have produced inconsistent results, in part because prior studies have used controls that do not adequately mimic the procedural experience of the active arm. Sequenced Knee OsteoArthritis Pain (SKOAP) Phase 2 is a multisite, pragmatic, randomized comparative-effectiveness trial that is expected to enroll at least 900 knees across 30 U.S. centers. Knees will be randomized 1:1:1 to 1 of 3 interventions: (1) image-guided intra-articular hyaluronic acid combined with corticosteroid and local anesthetic (IA-HA+); (2) image-guided GNB with sustained-release liposomal bupivacaine and corticosteroid, followed by a sham radiofrequency procedure; or (3) comprehensive GN-RFA with post-lesioning corticosteroid injection. Participants randomized to GNB or GN-RFA will remain blinded to allocation for 12 weeks, supported by harmonized procedural environments, identical sedation and imaging protocols, a standardized sham-RFA sequence, and restricted documentation. This blinding design has rarely been implemented in prior RFA trials and is central to the study's methodological rigor. The primary outcome is change in the modified Brief Pain Inventory (mBPI) from baseline to 12 weeks; secondary outcomes include pain interference, physical function, quality of life, and global improvement. Effectiveness will be evaluated using 3 prespecified estimands (modified intention-to-treat, receipt of intervention, and minimum effective dose) using augmented inverse-weighting methods that account for off-schedule assessments, loss to follow-up, and when appropriate, non-adherence. By combining pragmatic design with rigorous sham-controlled blinding and prespecified estimands, SKOAP Phase 2 will generate the most methodologically robust comparative evidence to date on procedural management of KOA pain and will directly inform guidelines and clinical decision-making on non-operative interventions including when and whether to escalate from intra-articular injection to nerve block and ablation."
+  },
+  {
+    "id": "pmid-43132386",
+    "type": "article-journal",
+    "title": "Transarterial Embolization for Refractory Plantar Fasciitis: Clinical Outcomes and Paired MRI Findings",
+    "container-title": "Journal of vascular and interventional radiology : JVIR",
+    "volume": "",
+    "issue": "",
+    "page": "109220",
+    "DOI": "10.1016/j.jvir.2026.109220",
+    "PMID": "43132386",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43132386/",
+    "author": [
+      {
+        "family": "Dablan",
+        "given": "A"
+      },
+      {
+        "family": "Bucak",
+        "given": "ÖF"
+      },
+      {
+        "family": "Arslan",
+        "given": "MF"
+      },
+      {
+        "family": "Çınar",
+        "given": "Ç"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude publiée dans *JVIR* (déc. 2026, IF 2,6) évaluant l'embolisation transartérielle (**TAE**) chez **32 patients atteints de fasciite plantaire réfractaire** (≥6 mois de traitement conservateur) avec suivi clinique à 1, 3 et 6 mois et **IRM de cheville sans injection appariée à J0 et 3 mois** : succès technique **100 %**, succès clinique (réduction EVA ≥50 % à 6 mois) de **87,5 % (28/32)** avec amélioration hautement significative de l'EVA et du score FFI à tous les temps (p < 0,001). À l'IRM de contrôle à 3 mois, l'épaisseur médiane du fascia plantaire diminue de **4,63 à 4,34 mm (p < 0,001)**, l'hypersignal intrafascial chute de **40,6 % à 6,3 % (p = 0,002)** et l'œdème périfascial de **87,5 % à 40,6 % (p < 0,001)**, sans aucun événement indésirable modéré ou sévère (9,4 % mineurs).\n\n[ABSTRACT EN] To test whether transarterial embolization for refractory plantar fasciitis is associated with clinical improvement through 6 months and reduced MRI abnormalities at 3 months. This retrospective single-center study included 32 patients with plantar fasciitis refractory to ≥6 months of conservative treatment. Visual analog scale (VAS) and Foot Function Index (FFI) scores were recorded at baseline and 1, 3, and 6 months. Noncontrast ankle MRI at baseline and 3 months evaluated plantar fascia thickness, intrafascial high signal intensity, perifascial edema, and calcaneal bone marrow edema. Clinical success was defined as ≥50% VAS reduction at 6 months. Exploratory associations between fascia thinning and clinical improvement were assessed. Technical success was achieved in all patients. VAS and FFI improved at all follow-ups (all adjusted P < .001). At 6 months, 28/32 patients (87.5%; 95% CI, 71.9%-95.0%) achieved clinical success. At 3 months, median plantar fascia thickness decreased from 4.63 to 4.34 mm (P < .001), while the prevalence of intrafascial high signal intensity decreased from 40.6% to 6.3% (P = .002) and perifascial edema from 87.5% to 40.6% (P < .001). Fascia thinning correlated weakly with 6-month VAS improvement (ρ = .372; 95% CI, -.06 to .68; unadjusted P = .036), but not after multiplicity correction (adjusted P = .145). Three patients (9.4%) experienced mild adverse events; none were moderate or more severe. TAE was associated with improvements in pain and foot-related function, accompanied by early morphological MRI changes in refractory plantar fasciitis."
   },
   {
     "id": "pmid-43052493",
@@ -1419,6 +1753,125 @@
     "abstract": "[SYNTHÈSE FR] Étude translationnelle longitudinale par **transcriptomique spatiale unicellulaire (plateforme Xenium)** sur des biopsies séquentielles de métastases de mélanome traitées par **électrochimiothérapie (ECT)** et de métastases voisines non traitées (à l'état basal, à J2–J3 et à J9–J10 post-ECT) (*Frontiers in Immunology*, nov. 2026, IF 5,7, Open-Access PMC13771791) : au-delà de la cytotoxicité directe par électroporation réversible, l'ECT induit une **réorganisation spatiale active du microenvironnement tumoral (TME)** avec formation d'un **front immunitaire cytotoxique (lymphocytes T infiltrants, cellules myéloïdes activées)** à l'interface tumeur-stroma et déclenche une **immunité anti-tumorale régionale (effet abscopal sur les lésions non traitées)** chez **2 patients sur 3** présentant un microenvironnement basal immunopermissif, tout en faisant basculer les cellules tumorales résiduelles vers un **état dormant exprimant SOX2-OT**.\n\n[ABSTRACT EN] Electrochemotherapy (ECT) utilizes reversible electroporation for localized chemotherapeutic delivery, where beyond local cytotoxicity, ECT acts as an in situ immunomodulator. However, the dynamic spatial orchestration of the TME that translates this localized therapy into potential abscopal-like responses in untreated lesions remains poorly understood. To uncover the mechanisms of evolving tumor microenvironment (TME) that dictate this immune activation, we applied Xenium spatial transcriptomics to longitudinally sampled in-transit cutaneous melanoma metastases from three patients, capturing baseline immune states and two distinct post-ECT intervals (two-to-three and nine-to-ten days). Furthermore, to explicitly characterize potential abscopal-like effects, biopsies were collected also from non-treated lesions. Following sample integration, we annotated cell types and identified functional subpopulations of key compartments, which we compared across treatment timepoints and patients. Further, we resolved functional spatial niches and identified spatially localized immune front, which we characterized and linked to patients' clinical responses. Our analysis uncovered heterogeneous patient trajectories: a robust local and regional responder, a localized-only responder, and a delayed regional responder. These divergent outcomes were linked to baseline TME heterogeneity that was reflected by diverging proportions of functional spatial niches. While the partial responder exhibited an immune-cold architecture, complete responders were characterized by an immune-permissive TME with a prominent immune front at the interface of malignant and immune-active niches. Molecular profiling of these spatial boundaries exposed patient-specific signatures of activation and suppression within infiltrating T cells, myeloid cells, and fibroblasts. Although the states of malignant cells remained predominantly unchanged in the partial responder, the malignant cells of complete responders transitioned into a unique SOX2-OT-expressing dormant state, sequestered within keratinocyte-rich zones and characterized by an immunosuppressive signature post-treatment. Together, our findings suggest that beside local ablation, ECT might actively instigate regional anti-tumor immunity, a therapeutic effect that we observed in two patients harboring a permissive TME. Further, our deep spatial TME profiling identifies several exploratory observations on the effects of ECT that should be addressed in future studies."
   },
   {
+    "id": "pmid-43102567",
+    "type": "article-journal",
+    "title": "Bleomycin electroembolotherapy (BEET) for arteriovenous malformations: outcomes in a prospective bicentric study",
+    "container-title": "European radiology",
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "DOI": "10.1007/s00330-026-13046-w",
+    "PMID": "43102567",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43102567/",
+    "author": [
+      {
+        "family": "Schmidt",
+        "given": "VF"
+      },
+      {
+        "family": "Loeser",
+        "given": "JH"
+      },
+      {
+        "family": "Cucuruz",
+        "given": "B"
+      },
+      {
+        "family": "Obereisenbuchner",
+        "given": "F"
+      },
+      {
+        "family": "von der Heydt",
+        "given": "S"
+      },
+      {
+        "family": "Danaeva",
+        "given": "A"
+      },
+      {
+        "family": "Schirren",
+        "given": "M"
+      },
+      {
+        "family": "Sint",
+        "given": "A"
+      },
+      {
+        "family": "Deniz",
+        "given": "S"
+      },
+      {
+        "family": "Puhr-Westerheide",
+        "given": "D"
+      },
+      {
+        "family": "Fabritius",
+        "given": "MP"
+      },
+      {
+        "family": "Czihal",
+        "given": "M"
+      },
+      {
+        "family": "Hartel",
+        "given": "A"
+      },
+      {
+        "family": "Fröba-Pohl",
+        "given": "A"
+      },
+      {
+        "family": "Häberle",
+        "given": "B"
+      },
+      {
+        "family": "Moellhoff",
+        "given": "N"
+      },
+      {
+        "family": "Vollbach",
+        "given": "FH"
+      },
+      {
+        "family": "Haehl",
+        "given": "J"
+      },
+      {
+        "family": "Ricke",
+        "given": "J"
+      },
+      {
+        "family": "Seidensticker",
+        "given": "M"
+      },
+      {
+        "family": "Kimm",
+        "given": "MA"
+      },
+      {
+        "family": "Wildgruber",
+        "given": "M"
+      },
+      {
+        "family": "Wohlgemuth",
+        "given": "WA"
+      },
+      {
+        "family": "APOLLON",
+        "given": "Investigators"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude prospective bicentrique issue de l'essai **APOLLON** publiée dans *European Radiology* (nov. 2026, IF 4,7) évaluant l'électro-embolothérapie à la bléomycine (**BEET** : électroporation réversible potentialisant la bléomycine à faible dose, moyenne 8,3 ± 5,0 mg/séance) chez **38 patients (84 procédures, moyenne 2,2/patient)** porteurs de malformations artérioveineuses (MAV) extracrâniennes symptomatiques réfractaires (membres inférieurs 31,6 %, membres supérieurs 15,8 %, face 52,6 % ; 65,8 % de type fin-fistuleux Cho IIIa) : **97,4 % d'amélioration clinique** (23,7 % asymptomatiques, 73,7 % amélioration partielle), **64,7 % de dévascularisation IRM substantielle ou complète** (52,9 % de 76–99 % ; 11,8 % complète), pour seulement **1 complication majeure (1,2 %, grade 3 CIRSE)**.\n\n[ABSTRACT EN] This prospective study aims to evaluate the safety and clinical outcomes of bleomycin electroembolotherapy (BEET) for treating extracranial arteriovenous malformations (AVMs). This represents a subanalysis of the prospective multicenter APOLLON trial (Clinical trial register, DRKS00021019). Children and adults with symptomatic AVMs unsuitable for or refractory to conventional treatments underwent BEET at two specialized vascular anomaly centers. Clinical and imaging findings were assessed at baseline and at 6-month follow-up intervals to evaluate subjective outcome (symptom-free, partial relief, no improvement, clinical progression) and AVM lesion devascularization on MRI (total, 100%; substantial, 76-99%; partial, 51-75%; slight, 50%; progression). Minor and major complications were assessed according to the CIRSE classification system. Thirty-eight patients with symptomatic AVMs, mostly of fine-fistulous type (Cho IIIa, 25/38, 65.8%) and located in the face (20/38, 52.6%), lower (12/38, 31.6%) or upper extremities (6/38, 15.8%), underwent 84 procedures. The mean number of procedures per patient was 2.2 ± 1.5. Mean dose of the bleomycin was 8.3 ± 5.0 mg per session. Twenty-eight patients (73.7%) showed partial relief of symptoms, 9/38 (23.7%) patients were symptom-free, and 1/38 (2.6%) showed no improvement of symptoms. MRI was available in 34/38 (89.5%) patients. Substantial devascularization (76-99%) was assessed in 18/34 (52.9%), partial devascularization (51-75%) in 10/34 (29.4%), and complete devascularization in 4/34 (11.8%) patients, while slight devascularization was achieved in 2/34 (5.9%) patients. There was one major complication, a post-therapeutic ulceration of the lip managed with debridement and defect reconstruction (1/84, 1.2%; grade 3). BEET demonstrated promising short-term clinical and imaging results, with a low rate of major complications. Notably, favorable outcomes were observed in predominantly complex cases, such as fine-fistulous lesions and challenging locations like the face and distal extremities. Question Current treatment of extracranial arteriovenous malformations (AVMs) remains challenging, particularly in therapy-refractory and difficult-to-treat lesions, requiring effective minimally invasive alternatives. Findings Bleomycin electroembolotherapy (BEET) achieved symptom improvement in 97.4% of patients with AVMs in the face or distal extremities, substantial/complete devascularization in 64.7%, with one major complication. Clinical relevance BEET represents a promising minimally invasive treatment option for AVMs, providing meaningful symptom relief and lesion devascularization with an acceptable safety profile, including challenging fine-fistulous lesions and anatomically difficult regions."
+  },
+  {
     "id": "pmid-43033832",
     "type": "article-journal",
     "title": "Intervertebral disc versus vertebral body as the percutaneous sample site for pyogenic spondylodiscitis: Which yields a higher microbiological diagnosis? A prospective study",
@@ -2137,6 +2590,37 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Revue systématique PROSPERO publiée dans *BioTech (Basel)* (nov. 2026, IF 2,7, Open Access PMC) analysant **6 études rétrospectives (1 240 patients atteints de cancer de la prostate, dont 491 avec métastases osseuses)** utilisant la radiomique ou le deep learning sur l'IRM prostatique initiale pour prédire le statut métastatique osseux : les modèles combinant clinique + radiomique atteignent des **AUC de validation élevées (0,893–0,920 en interne ; 0,903 en externe)**, mais seules **2 études** évaluent le gain incrémental par rapport aux seuls critères cliniques (+0,060 et +0,081 d'AUC). Les auteurs concluent que ces outils restent des **biomarqueurs prédictifs nécessitant une validation multicentrique prospective** avant tout usage clinique.\n\n[ABSTRACT EN] Introduction Whether bone metastasis is present at diagnosis determines curative versus systemic treatment of prostate cancer, yet referral for advanced staging relies on imperfect risk stratification; magnetic resonance imaging (MRI) radiomics has been proposed to predict metastatic status from routinely acquired staging imaging. Methods This systematic review (PROSPERO CRD420261463568) searched PubMed, Embase and Cochrane CENTRAL for studies of radiomic, deep-learning or hybrid models predicting bone-metastatic status from prostate MRI; incremental value over clinical predictors, reporting completeness, radiomics methodology and risk of bias were appraised. Results Six retrospective studies (1240 patients, 491 with bone metastasis, all from China; 322 contributed to the principal validation estimates) were included. Clinical-plus-radiomics models achieved validation areas under the receiver operating characteristic curve (AUCs) of 0.893-0.920 internally and 0.903 externally, with the highest estimate (0.928) from a multimodal model lacking clinical predictors. Only two studies compared clinical-only with combined models (AUC increments of 0.060 and 0.081). Conclusions Reported discrimination was generally high, but current evidence cannot establish that radiomics adds value beyond routine clinical predictors. These models are best understood as predictive biomarkers rather than detection tools; a potential triage role among patients below routine staging thresholds remains untested, and transportability beyond the high-prevalence cohorts studied is unproven; prospective multicentre validation is required before clinical use."
+  },
+  {
+    "id": "pmid-43104148",
+    "type": "article-journal",
+    "title": "Disc-Reins-Wall classification of TFCC injuries: imaging correlates, pitfalls, and structured reporting using MRI and MR arthrography",
+    "container-title": "Skeletal radiology",
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "DOI": "10.1007/s00256-026-05446-2",
+    "PMID": "43104148",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43104148/",
+    "author": [
+      {
+        "family": "Bouredoucen",
+        "given": "H"
+      },
+      {
+        "family": "Resnick",
+        "given": "D"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Revue d'imagerie publiée dans *Skeletal Radiology* (nov. 2026, IF 1,9) transposant la classification arthroscopique tridimensionnelle **Disc-Reins-Wall (D-R-W)** du complexe fibrocartilagineux triangulaire (**TFCC**) à l'IRM et à l'arthro-IRM du poignet : elle décompose l'analyse selon trois compartiments fonctionnels — le **disque articulaire** (lésions dégénératives/traumatiques), les **ligaments radio-ulnaires distaux (« reins » stabilisateurs** : insertions fovéale, styloïdienne et radiale) et la **paroi capsulo-ligamentaire périphérique (« wall »** incluant les ligaments ulno-carpiens). Les auteurs détaillent l'apport décisif de l'arthro-IRM pour les **déchirures longitudinales du ligament ulno-triquétral** et les pièges liés aux variantes anatomiques et à la position de pronosupination.\n\n[ABSTRACT EN] Recent advances in arthroscopic anatomy have led to a three-dimensional understanding of the triangular fibrocartilage complex (TFCC), organized around the articular disc, the distal radioulnar ligaments acting as stabilizing \"reins,\" and the peripheral capsuloligamentous wall. Building on this updated anatomic concept, the Disc-Reins-Wall (D-R-W) classification provides a three-dimensional framework for mapping TFCC injuries according to the component involved and a description of combined injury patterns. TFCC injuries have historically been described using several classification systems, progressively expanded by the recognition of additional injury patterns, including deep foveal, radial, and peripheral lesions, further complicating their translation to imaging findings. Application of the D-R-W framework to magnetic resonance imaging (MRI) and MR arthrography relies on precise anatomic localization of the injured structure and multiplanar assessment adapted to the orientation of the different TFCC components. Disc injuries include degenerative and traumatic lesions; radioulnar ligament injuries include ulnar foveal and styloid abnormalities as well as different radial injury patterns; and wall injuries include peripheral capsuloligamentous and ulnocarpal lesions. Diagnostic challenges related to MRI include the difficulty in detection of longitudinal tears of the ulnotriquetral ligament, although MR arthrography may overcome some of these pitfalls. Recognition of anatomic variants, those changes related to a specific forearm position, and nonspecific imaging findings are essential to reduce false-positive findings, false-negative findings, and incorrect assignment of the precise site of injury. This review integrates the D-R-W classification system with imaging findings in order to facilitate meaningful communication between radiologists and hand surgeons."
   },
   {
     "id": "pmid-42977533",
