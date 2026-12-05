@@ -68,6 +68,36 @@ KW  - JAAOS
 ER  - 
 
 TY  - JOUR
+TI  - Preventing Wrong-Site Vertebroplasty Procedures: An Iterative Quality Improvement Project
+AU  - Benson JC
+AU  - Carr CM
+AU  - Mark IT
+AU  - Verdoorn JT
+AU  - Liebo GB
+AU  - Morris PP
+AU  - Betting TA
+AU  - Dahl CJ
+AU  - Kodet ML
+AU  - Shlapak DP
+AU  - Kim DK
+AU  - Oien MP
+AU  - Johnson-Tesch BA
+AU  - Kreatsoulas C
+JO  - AJNR. American journal of neuroradiology
+PY  - 2026
+DO  - 10.3174/ajnr.A9429
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude d'amélioration qualité publiée dans *AJNR Am J Neuroradiol* (déc. 2026, IF 3,1) visant à prévenir les **erreurs de niveau en vertébroplastie** (considérées comme des « never events » aux lourdes conséquences cliniques et médico-légales) à travers **3 cycles itératifs** dans un service académique : deux barrières de sécurité ont été instaurées — (1) **insertion obligatoire d'une image TDM/IRM annotant visuellement les vertèbres cibles** directement dans la note de consultation pré-procédurale, et (2) **acquisition et archivage systématique d'un cliché fluoroscopique pré-ponction marquant les niveaux cibles à l'aide d'une pince repère**, sécurisé par un **second time-out déclenché par le manipulateur radio**. En phase finale, la conformité aux deux barrières atteint près de **100 %**, sans aucune augmentation significative de la dose d'irradiation, du temps de scopie ni de la durée de sédation. | Points clés : L'erreur de niveau en vertébroplastie est un « never event » évitable par deux mesures visuelles tracées : image TDM/IRM annotée dans la note de consultation + cliché scopique repère archivé avant ponction. ; L'instauration d'un second time-out initié par le manipulateur radio a permis d'atteindre une conformité proche de 100 % au terme de 3 cycles d'amélioration qualité. ; Aucun effet indésirable sur les indicateurs d'équilibre : pas d'augmentation significative de la dose d'irradiation, du temps de fluoroscopie ni de la durée de sédation. | Pratique Cochin : Mesures de sécurité simples et immédiatement transposables à nos vacations de cimentoplastie vertébrale (`cimento` TDM Achard 1 / HDJ Radio B) pour prévenir l'erreur de niveau (« never event ») sans allonger les procédures. || [ABSTRACT ORIGINAL - EN] Wrong-site vertebroplasty is a known complication of image-guided procedures. Although rare, these errors have considerable clinical and medicolegal implications and are considered "never events." This iterative quality improvement study set out to create and implement several new safeguard measures to ensure the prevention of wrong-site vertebroplasty procedures. Iterative processes were enacted within a procedural practice of a neuroradiology division of a major academic institution. These focused on ensuring compliance of the primary outcome measure (obtaining and saving a fluoroscopy image marking the sites of interest with an overlying forceps) and process measure (requests that a CT and/or MR image was inserted into the consult note, visually documenting the sites of interest). Because of the scarcity of wrong-site procedures, these were considered too rare to be useful for statistical evaluation. Balancing measures were put into place to monitor for unintended consequences: procedural radiation dosage, sedation time, and fluoroscopy time. After a baseline period, 3 iterative quality improvement cycles occurred between October 1, 2025, and February 6, 2026. By the final phase, there was near-perfect compliance with both obtaining preprocedural fluoroscopy image and inserting an image into the consult note. Compliance with the saved preprocedural fluoroscopy image was achieved, in part, due to initiation of a second time-out in which a technologist would remind the physician to obtain and save a fluoroscopy image. The balancing measures showed no significant change, and thus no unintended consequence, over the course of this project. Several measures can be easily implemented to serve as safeguards against a wrong-site vertebroplasty, but may require several iterations to ensure full compliance.
+N1  - PMID: 42167929 | PMCID:  | Catégorie: Cimentoplastie & Vissage Percutané du Bassin
+UR  - https://pubmed.ncbi.nlm.nih.gov/42167929/
+KW  - Vertébroplastie
+KW  - Sécurité patient
+KW  - Erreur de niveau
+KW  - Check-list
+KW  - Qualité
+KW  - AJNR
+ER  - 
+
+TY  - JOUR
 TI  - Concordance of Microbiological and Histopathological Examination of Bone Biopsies in Diagnosing Diabetic Foot Osteomyelitis, a Systematic Review
 AU  - Kadiri L
 AU  - Maher A
@@ -115,6 +145,34 @@ KW  - Ostéome ostéoïde
 KW  - Métastases osseuses
 KW  - Fracture occulte
 KW  - British Journal of Radiology
+ER  - 
+
+TY  - JOUR
+TI  - A practical guide to diagnosing soft tissue tumors of the extremities on MRI
+AU  - van Langevelde K
+AU  - Smithuis FF
+AU  - Beekman KM
+AU  - Kox LS
+AU  - Muylaert DEP
+AU  - Hemke R
+AU  - Navas Cañete A
+JO  - Insights into imaging
+PY  - 2026
+VL  - 17
+IS  - 1
+DO  - 10.1186/s13244-026-02437-8
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Guide didactique Open Access publié dans *Insights into Imaging* (déc. 2026, IF 4,1, PMC13824075) exposant une **méthode systématique d'analyse IRM des tumeurs des parties molles des extrémités** combinant contexte épidémiologique (âge, sexe), topographie et sémiologie IRM pour chaque grande famille (adipocytaire, myxoïde, [myo]fibroblastique, musculaire lisse, gaines nerveuses périphériques et sarcome synovial). L'article passe en revue les **signes IRM pivots** : **« tail sign »** (fasciite nodulaire, myxofibrosarcome, MPNST), **« target sign »** (schwannome/neurofibrome), **« dirty fat sign »** (hibernome), **« flame sign »** (fibromatose desmoïde) et **« triple sign »** (sarcome synovial, avec le piège d'un aspect pseudo-bénin trompeur chez le sujet jeune). Il rappelle impérativement les **drapeaux rouges d'orientation en centre expert sarcome** : siège profond, taille **> 5 cm**, croissance rapide, douleur, nécrose, marges infiltrantes ou contact neurovasculaire. | Points clés : Démarche IRM structurée par famille histologique (adipocytaire, myxoïde, myofibroblastique, muscle lisse, gaines nerveuses, sarcome synovial) intégrant âge, siège et signal. ; Synthèse des signes IRM classiques et de leurs pièges : flame sign (desmoïde), target sign (schwannome/neurofibrome), tail sign (myxofibrosarcome/MPNST/fasciite nodulaire), dirty fat sign (hibernome), triple sign (sarcome synovial). ; Règle absolue : toute lésion non formellement typique d'une entité bénigne — et a fortiori en présence de drapeaux rouges (profond, > 5 cm, croissance rapide, nécrose, marges infiltrantes, contact neurovasculaire) — impose un adressage en centre expert sarcome. | Pratique Cochin : Guide de poche IRM immédiatement utilisable aux vacations IRM MSK et avant biopsie des parties molles (`biopsie_pm`) à Cochin pour ne pas méconnaître un sarcome et structurer le raisonnement diagnostique (desmoïde, tumeur nerveuse, lipome atypique, sarcome synovial). || [ABSTRACT ORIGINAL - EN] In this educational review, we offer a practical guide to aid the radiologist in diagnosing soft tissue tumors of the extremities on MRI. Characterization of soft tissue tumors is a difficult task, as features are often not typical as in bone tumors, where radiographs combined with patient age already give high specificity for the diagnosis. Classification begins with recognizing the different "last name" of the soft tissue tumor, and then combining age, sex, and other epidemiological factors with specific radiological features. The following subgroups of soft tissue tumors are discussed, with their benign and malignant counterparts: adipocytic, myxoid, (myo)fibroblastic, smooth muscle, and peripheral nerve sheath tumors. Additionally, synovial sarcoma is discussed, which may present with typical features such as peri-articular location, intralesional calcifications, and "triple sign"; however, with the pitfall of a nonspecific appearance mimicking benign lesions, especially in pediatric patients. Other discussed signs are tail sign (in nodular fasciitis, myxofibrosarcoma, malignant peripheral nerve sheath tumors), target sign (Schwannoma and neurofibroma), dirty fat sign (hibernoma), and flame sign (in desmoid-type fibromatosis). We present a comprehensive overview of typical MRI features, with pearls and pitfalls, in specific soft tissue tumors to gain confidence in diagnosis. KEY POINTS: Question Unlike bone tumors, characterizing soft tissue tumors is more difficult for radiologists. How to systematically assess soft tissue tumors in the extremities on MRI? Findings We present a comprehensive overview of typical MRI features, with pearls and pitfalls, integrating signal intensities, anatomical location, and epidemiological context to pinpoint the diagnosis. Critical relevance statement All soft tissue tumors that are not a typical benign entity (e.g., lipoma, ganglion cyst, vascular malformation, posttraumatic hematoma/seroma, bursa) need to be referred to an expert sarcoma center for further work-up. Red flags warranting referral are deep location, size > 5 cm, rapid growth, pain, necrosis, infiltrative margins, or neurovascular involvement.
+N1  - PMID: 43117445 | PMCID: PMC13824075 | Catégorie: Imagerie Ostéo-Articulaire Diagnostique & Suivi Post-Geste
+L1  - https://mrthomaslef.github.io/biblioosteo/pdfs/PMID_43117445.pdf
+UR  - https://pubmed.ncbi.nlm.nih.gov/43117445/
+KW  - Tumeurs parties molles
+KW  - Sarcome
+KW  - IRM
+KW  - Fibromatose desmoïde
+KW  - Drapeaux rouges
+KW  - Biopsie parties molles
+KW  - Insights into Imaging
+KW  - Open Access
 ER  - 
 
 TY  - JOUR
@@ -207,6 +265,77 @@ KW  - IRM de suivi
 KW  - Douleur MSK
 KW  - JVIR
 KW  - Radiologie interventionnelle
+ER  - 
+
+TY  - JOUR
+TI  - Long-term efficacy of ultrasound-guided radiofrequency ablation of Morton's neuroma: a retrospective case series
+AU  - Bua AA
+AU  - Hassan YMEKA
+AU  - Hodson J
+AU  - Choudhary S
+JO  - Skeletal radiology
+PY  - 2026
+DO  - 10.1007/s00256-026-05461-3
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Série tertiaire publiée dans *Skeletal Radiology* (déc. 2026, IF 1,9) évaluant l'efficacité à court et long terme de la **radiofréquence échoguidée du névrome de Morton** sur **123 patients (181 procédures)** avec suivi téléphonique prospectif à une médiane de **93 semaines (IQR 49–241)** pour 65 patients (75 pieds) : l'EVA médiane passe de **8/10 (IQR 7–9) avant geste à 4/10 à 8 semaines (p < 0,001)** et reste à **5/10 à long terme**, avec **amélioration durable chez 73 % des pieds (p < 0,001)**, **75 % de patients satisfaits ou très satisfaits** et **87 % prêts à recommander le geste** (score MOXFQ-Pain médian 35). La taille du névrome ne prédit pas la réponse antalgique ; complications : hypoesthésie commissurale dans **20 %** des pieds et effets transitoires bénins (froid, crampes, fasciculations) dans **13 %**. | Points clés : Large cohorte de 123 patients (181 procédures RF échoguidées) avec suivi long terme médian de 93 semaines (75 pieds) : EVA médiane réduite de 8/10 à 4/10 (S8) et 5/10 à long terme (p < 0,001). ; Amélioration antalgique maintenue chez 73 % des pieds, satisfaction globale de 75 % et taux de recommandation de 87 %, indépendamment de la taille du névrome. ; Tolérance satisfaisante sans complication sévère : hypoesthésie commissurale dans 20 % des pieds et phénomènes transitoires (crampes, fasciculations, sensation de froid) dans 13 %. | Pratique Cochin : Données de durabilité à près de 2 ans directement comparables à notre pratique échoguidée du névrome de Morton à Cochin (`cryo_morton` / `rf_nerf` en Écho/Gestes) pour informer les patients sur le maintien de l'antalgie et les troubles sensitifs résiduels. || [ABSTRACT ORIGINAL - EN] To evaluate the long-term efficacy and safety of ultrasound-guided radiofrequency ablation (RFA) for Morton's neuroma. This retrospective case series included patients who underwent ultrasound-guided RFA at a single tertiary centre between December 2016 and December 2024. Eligibility required sonographically confirmed neuromas unresponsive to conservative therapy. Pre-procedure and 8week post-procedure Visual Analogue Scale (VAS, 0-10) pain scores were retrospectively extracted. Long-term outcomes, including VAS, MOXFQ, and patient satisfaction, were prospectively collected via telephone follow-up. A total of 123 patients (181 procedures) were identified. Short-term (8-week) VAS scores (in 113 procedures) improved significantly compared to pre-procedure, from a median of 8 (interquartile range [IQR]: 7-9) to 4 (IQR: 1-7; p < 0.001). Long-term data were available for 65 (53%) patients, a median of 93 weeks (IQR: 49-241) post-procedure, and analysed on a foot-level for 75 feet. For these, the median long-term VAS was 5 (IQR: 1-7), with sustained improvements compared to pre-procedure in 73% of feet (p < 0.001). The median long-term MOXFQ-Pain score was 35 (IQR: 10-50); patients reported being satisfied or very satisfied with procedures in 75% of feet, with 87% stating that they would recommend the procedure. Neuroma size was not significantly correlated with pain relief. Complications included webspace sensory loss (20% of feet) and transient adverse events (13%), such as cold sensations, cramps, and fasciculations. Ultrasound-guided RFA is a safe, minimally invasive treatment for symptomatic Morton's neuroma, providing significant short- and long-term pain reduction with high patient satisfaction. Multicentre studies are required to confirm clinical efficacy.
+N1  - PMID: 43132920 | PMCID:  | Catégorie: Douleur & Neurolyse : Morton, Géniculés, Intercostaux & Clunéal
+UR  - https://pubmed.ncbi.nlm.nih.gov/43132920/
+KW  - Névrome de Morton
+KW  - Radiofréquence
+KW  - Échographie
+KW  - Long terme
+KW  - Douleur pied
+KW  - Skeletal Radiology
+ER  - 
+
+TY  - JOUR
+TI  - Ilioinguinal and iliohypogastric cryoneurolysis for refractory pelvic pain during medical assistance in dying assessment
+AU  - Chinna-Meyyappan A
+AU  - Ip VHY
+AU  - Fifen JJ
+AU  - Baghirzada L
+AU  - Ho ECY
+AU  - Reyes R
+AU  - Endersby RVW
+JO  - Anaesthesia reports
+PY  - 2026
+VL  - 14
+IS  - 2
+SP  - e70124
+DO  - 10.1002/anr3.70124
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Cas clinique Open Access publié dans *Anaesthesia Reports* (2026, IF 0,9, PMC13831392) rapportant l'efficacité spectaculaire de la **cryoneurolyse échoguidée des nerfs ilio-inguinal et ilio-hypogastrique** chez une patiente de 48 ans souffrant de **douleurs pelviennes chroniques réfractaires** malgré des années d'antalgie multimodale et de fortes doses d'opioïdes, engagée dans une procédure d'aide médicale à mourir (Canada) : une réévaluation mécanistique par **échographie ciblée et blocs nerveux diagnostiques** a identifié une composante neuropathique périphérique ilio-inguinale/ilio-hypogastrique ; la **cryoneurolyse échoguidée** a entraîné une amélioration majeure de la douleur et de la fonction durant **~1 an**, conduisant la patiente à **retirer sa demande d'aide médicale à mourir** (récidive à 1 an traitée par nouvelle cryoneurolyse puis neurectomie). | Points clés : Réévaluation mécanistique par échographie et blocs diagnostiques permettant d'identifier une composante périphérique traitable (nerfs ilio-inguinal et ilio-hypogastrique) dans une douleur pelvienne jugée réfractaire. ; La cryoneurolyse échoguidée a procuré ~12 mois d'amélioration antalgique et fonctionnelle majeure, amenant la patiente à retirer sa demande d'aide médicale à mourir. ; Confirme l'intérêt de la séquence bloc test sélectif → cryoneurolyse (et son caractère répétable à la récidive) dans les névralgies pariéto-pelviennes. | Pratique Cochin : Illustre concrètement la démarche mécanistique échoguidée (échographie ciblée + bloc test `test_anesth` → cryoneurolyse `cryo_neuro`) dans les douleurs neuropathiques pelvi-inguinales réfractaires prises en charge à Cochin. || [ABSTRACT ORIGINAL - EN] Chronic pain is a common contributor to requests for medical assistance in dying in Canada. Among other criteria, eligibility requires enduring intolerable suffering which cannot be relieved under conditions acceptable to the patient. Identifying potentially treatable pain contributors is therefore important during assessment. A 48-year-old woman with longstanding severe pelvic pain of unclear aetiology was referred to the acute pain service for a pain crisis. Despite years of multimodal analgesia and high-dose opioids, her pain remained uncontrolled and she had entered the medical assistance in dying assessment process. Focused reassessment, including point-of-care ultrasonography and diagnostic nerve blocks, identified a possible peripheral nerve-mediated component involving the ilioinguinal and iliohypogastric nerves. Ultrasound-guided cryoneurolysis was followed by improvements in pain and function, and she withdrew her request for medical assistance in dying before her second eligibility assessment. Benefit lasted approximately 1 year; recurrence was treated with repeat cryoneurolysis and neurectomy. This case illustrates how structured, mechanism-based reassessment may identify potentially treatable pain contributors after extensive prior management and inform decision-making about medical assistance in dying.
+N1  - PMID: 43134959 | PMCID: PMC13831392 | Catégorie: Douleur & Neurolyse : Morton, Géniculés, Intercostaux & Clunéal
+UR  - https://pubmed.ncbi.nlm.nih.gov/43134959/
+KW  - Cryoneurolyse
+KW  - Nerf ilio-inguinal
+KW  - Nerf ilio-hypogastrique
+KW  - Douleur pelvienne
+KW  - Bloc diagnostique
+KW  - Échographie
+KW  - Open Access
+ER  - 
+
+TY  - JOUR
+TI  - Spine tumor ablation: hot, cold or non-thermal? A French perspective
+AU  - Stacoffe N
+AU  - Chalamet B
+AU  - Lavigne J
+AU  - Ben-Rejeb MI
+AU  - Pialat JB
+AU  - Le Corroller T
+JO  - Skeletal radiology
+PY  - 2026
+DO  - 10.1007/s00256-026-05460-4
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Revue stratégique française publiée dans *Skeletal Radiology* (déc. 2026, IF 1,9 ; N. Stacoffe, J.-B. Pialat, T. Le Corroller et coll.) offrant un **algorithme décisionnel complet pour l'ablation percutanée des tumeurs rachidiennes bénignes et métastatiques** (antalgie, cytoréduction ou contrôle local durable en situation oligométastatique/oligoprogressive) : elle compare **modalités chaudes (RF bipolaire / MWA), froide (cryoablation avec suivi en temps réel de la boule de glace)** et **non-thermique (électrochimiothérapie / ECT)** en fonction de la topographie intravertebrale, du mur postérieur, de la proximité médullaire/radiculaire et des techniques de thermoprotection. Les auteurs insistent sur la **combinaison systématique avec une cimentoplastie ou une ostéosynthèse percutanée** dès qu'existe un risque mécanique, au sein d'une planification multidisciplinaire (chirurgie, radiothérapie stéréotaxique, traitements systémiques). | Points clés : Perspective française de référence (*Skeletal Radiology*, déc. 2026) couvrant l'ensemble de l'arsenal rachidien : ablation chaude (RF/MWA), froide (cryoablation) et non-thermique (électrochimiothérapie). ; Propose un algorithme décisionnel pratique croisant type tumoral, dimensions, topographie intravertebrale, proximité neurologique, stabilité mécanique et intention thérapeutique (palliatif vs oligométastatique). ; Souligne la nécessité de coupler l'ablation à une augmentation vertébrale ou fixation percutanée face au risque fracturaire, en coordination étroite avec la radiothérapie stéréotaxique (SBRT) et la chirurgie. | Pratique Cochin : Référence française de tout premier plan directement alignée sur l'activité RCP Méta-Os et les gestes rachidiens de Cochin (`osteocool`, `cryo`, `ect`, `cimento`) pour arbitrer entre RF, cryoablation et électrochimiothérapie selon la proximité neurologique et la stabilité mécanique. || [ABSTRACT ORIGINAL - EN] Image-guided percutaneous ablation of spinal tumors is increasingly used to achieve pain palliation, cytoreduction, or even durable local tumor control. Here, a precise knowledge of the local anatomy, and careful consideration of neural structures and vertebral stability are mandatory. This narrative review shows how local constraints specific to the spine guide the use of thermal and non-thermal ablation techniques for the management of both benign tumors and vertebral metastases. We emphasize the importance of the lesion location within the vertebra and its proximity to the neural structures for the decision making and ablation technique selection. We discuss the respective advantages of different ablation modalities and related compatibility with thermal protection, from the intraprocedural visualization of the ice ball during cryoablation to the promising role of electrochemotherapy in selected patients. In addition, because ablation does not address mechanical instability, we review the indications for vertebral augmentation or percutaneous fixation combined with ablation. In the spine, treatment intents now range from pain relief to long-term local tumor control in patients with oligometastatic or oligoprogressive disease. Therefore, we aim at proposing a practical algorithm that integrates the tumor type and dimensions, anatomical location, neurological risk, spinal stability, and treatment intent. Multidisciplinary planning remains essential to coordinate percutaneous ablation with surgery, external radiation, stereotactic radiation surgery, or systemic therapy while preserving neurological function and spine mobility.
+N1  - PMID: 43132918 | PMCID:  | Catégorie: Ablation Percutanée Tumorale : Standards, Endométriome & Oncologie
+UR  - https://pubmed.ncbi.nlm.nih.gov/43132918/
+KW  - Ablation rachidienne
+KW  - Cryoablation
+KW  - Radiofréquence
+KW  - Électrochimiothérapie
+KW  - Métastases rachidiennes
+KW  - Cimentoplastie
+KW  - Perspective française
+KW  - Skeletal Radiology
 ER  - 
 
 TY  - JOUR
@@ -2968,6 +3097,51 @@ KW  - Cimentoplastie
 KW  - Fracture-tassement vertébral
 KW  - Open Access
 KW  - Langenbecks Arch Surg
+ER  - 
+
+TY  - JOUR
+TI  - Influence of bone cement volume and distribution on refracture of operated and adjacent vertebrae after percutaneous vertebroplasty
+AU  - Amuti N
+AU  - Mijiti Y
+AU  - Jun C
+JO  - BMC surgery
+PY  - 2026
+VL  - 26
+IS  - 1
+DO  - 10.1186/s12893-026-04193-4
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Cohorte publiée dans *BMC Surgery* (sept. 2026, IF 1,8, Open Access) analysant **326 patients traités par vertébroplastie percutanée unilatérale** pour fracture vertébrale ostéoporotique mono-étagée (suivi ≥12 mois) : le taux global de **refracture symptomatique (vertèbre opérée ou adjacente) atteint 19,0 % (62/326)**. En régression logistique multivariée, **5 facteurs indépendants** prédisent la refracture : **distribution asymétrique unilatérale du ciment Type V (OR 15,62 ; p < 0,001) et Type IV (OR 12,35 ; p < 0,001)**, **fuite de ciment dans le disque intervertébral (OR 5,82 ; p < 0,001)**, **volume insuffisant ≤3,0 mL (OR 2,61 ; p = 0,002)**, **ostéoporose sévère T-score ≤−3,5 (OR 2,17 ; p = 0,011)** et **incidence pelvienne > 55° (OR 1,89 ; p = 0,036)**. | Points clés : Sur 326 patients OVCF suivis ≥12 mois après PVP, le taux de refracture symptomatique (vertèbre traitée ou adjacente) est de 19,0 %. ; Facteurs techniques majeurs en multivarié : distribution asymétrique du ciment Type IV (OR 12,35) et Type V (OR 15,62), fuite intradiscale (OR 5,82) et volume de ciment ≤3,0 mL (OR 2,61). ; Facteurs terrain indépendants : ostéoporose sévère (T-score ≤−3,5 ; OR 2,17) et incidence pelvienne élevée (> 55° ; OR 1,89), renforçant l'importance d'un remplissage symétrique contrôlé et d'un traitement anti-ostéoporotique. | Pratique Cochin : Critères techniques quantifiés directement exploitables lors de nos vertébroplasties à Cochin (`cimento`) pour prévenir les refractures (éviter fuite discale, viser un remplissage symétrique > 3 mL, dépister les incidences pelviennes élevées). || [ABSTRACT ORIGINAL - EN] Percutaneous vertebroplasty (PVP) is a first-line minimally invasive treatment for osteoporotic vertebral compression fractures (OVCFs). Postoperative refracture of the operated or adjacent vertebrae remains a common complication that affects long-term efficacy. Bone cement volume and distribution are considered key influencing factors, but large-sample studies with comprehensive and detailed statistical analysis are still insufficient. A retrospective cohort study was conducted including 326 patients with single-level OVCFs who underwent unilateral PVP between January 2018 and December 2022. Patients were divided into a refracture group (n = 62) and a non-refracture group (n = 264) according to whether symptomatic refracture occurred during follow-up of at least 12 months. Demographic characteristics, laboratory indicators, surgical parameters, and radiological indexes were collected. Univariate analysis and binary logistic regression analysis were used to screen for independent risk factors of postoperative refracture. The overall refracture rate was 19.0% (62/326). Univariate analysis showed significant differences in age, BMD T-value, serum 25-hydroxyvitamin D, bone cement volume stratified into three groups, detailed bone cement distribution types (Type I-V), intervertebral cement leakage, pelvic incidence, and postoperative local kyphotic angle between the two groups (all P 55° (OR = 1.89, 95%CI: 1.04-3.42, P = 0.036) were independent risk factors for postoperative refracture. Postoperative refracture after PVP is a multifactorial complication. Intervertebral cement leakage, unilateral and asymmetric cement distribution (Type IV and Type V), insufficient cement volume (≤ 3.0 mL), severe osteoporosis, and high pelvic incidence are independent risk factors. Surgeons should pursue symmetric and sufficient cement distribution, strictly prevent intervertebral cement leakage, and combine standardized anti-osteoporosis treatment to reduce the risk of postoperative refracture.
+N1  - PMID: 43133295 | PMCID:  | Catégorie: Cimentoplastie & Vissage Percutané du Bassin
+L1  - https://mrthomaslef.github.io/biblioosteo/pdfs/PMID_43133295.pdf
+UR  - https://pubmed.ncbi.nlm.nih.gov/43133295/
+KW  - Vertébroplastie
+KW  - Refracture
+KW  - Distribution du ciment
+KW  - Fuite discale
+KW  - Ostéoporose
+KW  - BMC Surgery
+KW  - Open Access
+ER  - 
+
+TY  - JOUR
+TI  - Opioid-free procedural sedation for vertebral augmentation in older adults: a before-and-after cohort study of etomidate versus midazolam with propensity-score matching
+AU  - Ryu JI
+JO  - BMC geriatrics
+PY  - 2026
+VL  - 26
+IS  - 1
+DO  - 10.1186/s12877-026-08267-z
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude de cohorte publiée dans *BMC Geriatrics* (sept. 2026, IF 3,4, Open Access) comparant deux protocoles de **sédation procédurale sans opioïdes** en décubitus ventral lors de **476 augmentations vertébrales** chez des patients âgés (433 patients, 51–96 ans ; **136 paires appariées par score de propension** sur 19 covariables) : **étomidate (0,2 mg/kg)** vs **midazolam (0,04 mg/kg)**. L'étomidate est associé à une **douleur mémorisée significativement moindre (−1,23 point EN ; douleur sévère ≥7 : 5,9 % vs 29,4 %)**, **moins de mouvements interrompant le geste (−0,60 épisode)**, une **meilleure satisfaction (+1,55 point)** et une **sortie de SSPI plus précoce de 6,3 minutes**, sans différence statistiquement détectable d'événements cardiorespiratoires. Les auteurs restent rigoureusement prudents (design avant/après non aveugle, données exploratoires). | Points clés : 476 augmentations vertébrales en décubitus ventral sans opioïdes (136 paires appariées par score de propension) : étomidate 0,2 mg/kg vs midazolam 0,04 mg/kg. ; Dans le groupe étomidate : baisse de la douleur mémorisée (−1,23 ; EVA ≥7 : 5,9 % vs 29,4 %), moins de mouvements interrompant le geste (−0,60), satisfaction supérieure (+1,55) et sortie SSPI 6,3 min plus rapide. ; Résultats générateurs d'hypothèses (design chronologique avant/après sans aveugle) encourageant une évaluation prospective randomisée avec recueil exhaustif des événements respiratoires. | Pratique Cochin : Complète directement l'étude médico-économique de la veille (PMID 43089200) pour discuter avec l'équipe d'anesthésie de Cochin les protocoles de sédation sans opioïdes chez les patients âgés en décubitus ventral (`cimento`). || [ABSTRACT ORIGINAL - EN] Vertebral augmentation for osteoporotic fracture is done under procedural sedation because the patients are old, often carry several chronic conditions, and are unfit for general anesthesia. Guidelines warn against benzodiazepines in older adults and against pairing them with an opioid. Etomidate and midazolam have not been compared for this procedure. This retrospective before-and-after cohort covers 476 consecutive vertebral augmentation procedures in 433 patients (aged 51 to 96 years; 40 procedures, 8.4%, in patients younger than 65) treated by one surgeon, using midazolam 0.04 mg/kg until December 2020 and etomidate 0.2 mg/kg thereafter. The surgeon gave the sedative, no opioid was used, and all patients were prone. Propensity-score matching on 19 covariates yielded 136 matched pairs of procedures. Co-primary outcomes, selected before analysis, were recalled pain rated after emergence on a numeric rating scale and the number of movements that interrupted the procedure. Because sedative choice followed calendar period, segmented regression was applied to the full series with autocorrelation-robust standard errors. Recalled pain differed by - 1.23 (95% CI - 1.55 to - 0.90) and pain of 7 or above was recalled by 5.9% versus 29.4%; movements interrupting the procedure differed by - 0.60 (- 0.80 to - 0.39). Peak Ramsay depth differed by + 0.24 (+ 0.00 to + 0.47; p = 0.056), and Ramsay 3 or above was reached by 87.5% versus 75.0%. No statistically detectable difference was found in cardiorespiratory events. Patient satisfaction differed by + 1.55 (+ 1.25 to + 1.85) and recovery-area discharge came 6.3 min earlier. Segmented regression showed a step change at the switch, but placebo cutoffs within the midazolam era produced changes of similar or larger size in recalled pain. Procedures performed during the etomidate era were associated with lower recalled pain scores, fewer recorded interruptions from patient movement, and shorter recovery-room stays than matched procedures from the midazolam era. Because sedative choice was determined entirely by calendar period, no outcome was assessed blind, and respiratory and drug-specific adverse events were incompletely captured, these findings are hypothesis generating and do not establish comparative efficacy or safety.
+N1  - PMID: 43133282 | PMCID:  | Catégorie: Cimentoplastie & Vissage Percutané du Bassin
+L1  - https://mrthomaslef.github.io/biblioosteo/pdfs/PMID_43133282.pdf
+UR  - https://pubmed.ncbi.nlm.nih.gov/43133282/
+KW  - Augmentation vertébrale
+KW  - Vertébroplastie
+KW  - Sédation sans opioïdes
+KW  - Étomidate
+KW  - Sujet âgé
+KW  - HDJ
+KW  - BMC Geriatrics
+KW  - Open Access
 ER  - 
 
 TY  - JOUR
