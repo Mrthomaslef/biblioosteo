@@ -279,6 +279,139 @@
     "abstract": "[SYNTHÈSE FR] Étude de cohorte publiée dans *European Spine Journal* (déc. 2026, IF 2,6) évaluant l'ajout d'une **augmentation prophylactique de la vertèbre adjacente (crâniale ou caudale) dans le même temps et avec le même kit** lors d'une cyphoplastie par ballonnet (**BKP + AVA**, n = 98) versus **BKP seule** (n = 72) chez **170 patients à haut risque de fracture adjacente** (score de risque préopératoire ≥4 parmi 320 BKP consécutives) : l'incidence des **fractures vertébrales adjacentes précoces à 90 jours** chute de **36,1 % (26/72) à 3,1 % (3/98) (p < 0,001 ; HR multivarié de Cox = 0,063 ; IC 95 % 0,018–0,216)**, les fractures adjacentes symptomatiques passent de **27,8 % à 2,0 %** et les **réinterventions de 13,9 % à 0 % (p < 0,001)**. Le geste combiné ne rallonge la durée opératoire que de **6,3 minutes** (35,9 vs 29,6 min) sans aucune complication symptomatique attribuable à l'AVA.\n\n[ABSTRACT EN] To evaluate whether balloon kyphoplasty combined with adjacent vertebral augmentation (BKP + AVA) was associated with a lower incidence of early postoperative adjacent vertebral fracture (AVF) than BKP alone in patients at high risk for AVF. This retrospective single-center cohort study included 320 consecutive patients who underwent BKP for a single-level osteoporotic vertebral fracture. Among these, 180 were classified as being at high risk based on a preoperatively adapted AVF risk score with an institutionally derived threshold of ≥ 4. After exclusions, 170 patients were included in the final analysis (BKP alone, n = 72; BKP + AVA, n = 98). Treatment allocation was nonrandomized. In the BKP + AVA group, either the cranial or caudal adjacent vertebra underwent balloon-assisted polymethylmethacrylate augmentation during the same procedure using a single BKP kit. The primary outcome was AVF within 90 days. The association between BKP + AVA and AVF was evaluated using multivariable Cox proportional hazards regression. Sensitivity analyses, including restriction to the same surgeon after AVA introduction, exclusion of overlapping threshold-derivation patients, and Firth penalized Cox regression, were also performed. Early postoperative AVF occurred in 36.1% (26/72) of patients in the BKP-alone group and 3.1% (3/98) in the BKP + AVA group (p < 0.001). In the multivariable Cox model, BKP + AVA was associated with a lower hazard of early postoperative AVF (HR, 0.063; 95% CI, 0.018-0.216; p < 0.001), with consistent findings across sensitivity analyses. Symptomatic AVF occurred in 27.8% versus 2.0%, and reoperation for AVF in 13.9% versus 0%, respectively (both p < 0.001). Mean operation time was 29.6 min with BKP alone and 35.9 min with BKP + AVA (p < 0.001), and no symptomatic procedure-related adverse events attributable to AVA were observed. In this exploratory nonrandomized cohort of high-risk patients, BKP + AVA was associated with a lower incidence of AVF within 90 days and fewer reoperations than BKP alone. These findings warrant prospective evaluation with predefined eligibility criteria and standardized imaging follow-up."
   },
   {
+    "id": "pmid-43144713",
+    "type": "article-journal",
+    "title": "Intra-cement cleft increases re-fracture risk, leading to kyphosis recurrence after percutaneous kyphoplasty",
+    "container-title": "Bone & joint research",
+    "volume": "15",
+    "issue": "12",
+    "page": "1465-1473",
+    "DOI": "10.1302/2046-3758.1512.BJR-2026-0168.R2",
+    "PMID": "43144713",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43144713/",
+    "author": [
+      {
+        "family": "Zhong",
+        "given": "T"
+      },
+      {
+        "family": "Chen",
+        "given": "Z"
+      },
+      {
+        "family": "Luo",
+        "given": "C"
+      },
+      {
+        "family": "Yang",
+        "given": "J"
+      },
+      {
+        "family": "Jia",
+        "given": "L"
+      },
+      {
+        "family": "Luan",
+        "given": "J"
+      },
+      {
+        "family": "Kong",
+        "given": "F"
+      },
+      {
+        "family": "Li",
+        "given": "J"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude publiée dans *Bone & Joint Research* (déc. 2026, IF 4,7) combinant une cohorte clinique de **97 patients traités par cyphoplastie percutanée (PKP)** pour fracture ostéoporotique monosegmentaire (suivi 1 an) et une **modélisation par éléments finis** : la présence d'une **fente intra-ciment** sur les clichés post-opératoires immédiats est **indépendamment associée à une récidive de la déformation cyphotique à 1 an** (**B = +2,457°**, IC95 % 0,859–4,054 ; p = 0,003 ; **B = +3,351°**, p < 0,001 en analyse de sensibilité). Les simulations biomécaniques montrent qu'une fente intra-ciment génère des **concentrations de contraintes dépassant la limite élastique de l'os spongieux ostéoporotique adjacent** en flexion, inclinaison latérale et rotation axiale.\n\n[ABSTRACT EN] Restoring vertebral alignment is a primary goal of percutaneous kyphoplasty (PKP) for osteoporotic vertebral compression fractures (OVCFs). Recurrent kyphotic deformity can impede functional recovery; intra-cement clefts are frequently observed postoperatively. Given the substantial stiffness mismatch between bone cement and osteoporotic cancellous bone, such clefts may biomechanically promote bone failure. This study investigates the impact of intra-cement clefts on kyphotic recurrence and its underlying biomechanical mechanisms. Clinical data from 97 patients with acute single segment OVCF who underwent PKP between January 2022 and December 2024 were reviewed. Intra-cement clefts was assessed on immediate postoperative radiographs. Kyphosis recurrence was defined as an increase in the kyphotic angle measured on lateral radiographs obtained immediately postoperatively and at the one-year follow-up. Linear regression with prespecified covariate adjustment, model diagnostics, HC3 robust standard errors, and a sensitivity analysis excluding influential observations was used to assess the independent association between intra-cement cleft status and kyphosis progression. Furthermore, validated finite element models were constructed, simulating PKP with and without intra-cement clefts of varying sizes. Stress distributions within the cancellous bone were calculated under multiple physiological loading conditions. The presence of an intra-cement cleft was independently associated with greater kyphosis progression after adjustment for all prespecified covariates (B = 2.457° (95% CI 0.859 to 4.054); p = 0.003), and the association remained significant using HC3 robust standard errors (95% CI 0.526 to 4.388; p = 0.013) and after excluding high-influence observations (B = 3.351° (95% CI 1.992 to 4.711); p < 0.001). This finding was corroborated by biomechanical simulations, which revealed that stress concentrations in the cancellous bone adjacent to the cleft exceeded the yield strength of osteoporotic bone under flexion, lateral bending, and axial rotation. The intra-cement cleft contributes to kyphotic deformity recurrence in PKP-treated OVCF patients by inducing supraphysiological stress concentration in the adjacent cancellous bone, thereby precipitating loss of correction."
+  },
+  {
+    "id": "pmid-43144131",
+    "type": "article-journal",
+    "title": "Comparative Evaluation of Clinical and Functional Outcomes of Conservative versus Percutaneous Cannulated Cancellous (CC) Screw Fixation in Superior and Inferior Pubic Rami Fractures",
+    "container-title": "Journal of orthopaedic case reports",
+    "volume": "16",
+    "issue": "12",
+    "page": "389-397",
+    "DOI": "10.13107/jocr.2026.v16.i12.8700",
+    "PMID": "43144131",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43144131/",
+    "author": [
+      {
+        "family": "Agrawal",
+        "given": "L"
+      },
+      {
+        "family": "Vidyarthi",
+        "given": "A"
+      },
+      {
+        "family": "Baghel",
+        "given": "P"
+      },
+      {
+        "family": "Pandey",
+        "given": "KK"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude prospective comparative Open Access publiée dans *Journal of Orthopaedic Case Reports* (déc. 2026, IF 0,8, PMC13839794) incluant **78 adultes** présentant une fracture des branches pubiennes supérieure et/ou inférieure (39 traitement conservateur vs 39 **vissage percutané par vis canulées**) : le vissage percutané procure dès 3 semaines un **Harris Hip Score supérieur** avec un gain net à 12 semaines nettement plus élevé (**57,38 ± 5,08 vs 43,38 ± 10,06 ; p < 0,001**), une **douleur EVA significativement moindre entre 3 et 6 semaines**, une **consolidation radiologique plus précoce (8,38 vs 12,92 semaines ; p < 0,001)**, une **reprise d'appui partiel et total plus rapide (p < 0,001)** et une **durée d'hospitalisation réduite de près de moitié (9,38 vs 16,85 jours ; p < 0,001)**, sans surcroît de complications (p = 0,378).\n\n[ABSTRACT EN] Introduction Pubic rami fractures are common components of pelvic ring injuries, and while conservative management remains widely practiced, percutaneous cannulated cancellous (CC) screw fixation offers a minimally invasive operative alternative. Comparative evidence on functional and radiological outcomes between the two approaches remains limited. Material and methods This prospective comparative study enrolled 78 adults with superior and/or inferior pubic rami fractures at a tertiary orthopedic center, allocated equally to conservative management (Group A, n = 39) or percutaneous CC screw fixation (Group B, n = 39). Outcomes assessed included Harris Hip Score (HHS), Visual Analog Scale (VAS) pain score, radiological union time, weight-bearing milestones, hospital stay, and complications, followed up to 12 weeks. Results Baseline demographic and clinical characteristics were comparable between groups (P > 0.05). The operative group showed significantly higher HHS from 3 weeks onward, with greater net improvement at 12 weeks (57.38 ± 5.08 vs. 43.38 ± 10.06, P Conclusion Percutaneous CC screw fixation offers faster functional recovery, earlier union, quicker mobilization, and shorter hospitalization than conservative management, without added complication risk, supporting its use in appropriately selected patients with pubic rami fractures."
+  },
+  {
+    "id": "pmid-43144188",
+    "type": "article-journal",
+    "title": "S53P4 Bioactive Glass Reconstruction of a Pediatric Distal Fibular Aneurysmal Bone Cyst Following Progression after Initial Doxycycline Sclerotherapy: A Case Report",
+    "container-title": "Journal of orthopaedic case reports",
+    "volume": "16",
+    "issue": "12",
+    "page": "79-84",
+    "DOI": "10.13107/jocr.2026.v16.i12.8592",
+    "PMID": "43144188",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43144188/",
+    "author": [
+      {
+        "family": "Saltzman",
+        "given": "C"
+      },
+      {
+        "family": "Duah",
+        "given": "KA"
+      },
+      {
+        "family": "Sinclair",
+        "given": "MR"
+      },
+      {
+        "family": "Krumme",
+        "given": "JW"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Cas clinique Open Access publié dans *Journal of Orthopaedic Case Reports* (déc. 2026, IF 0,8, PMC13839453) rapportant un **kyste osseux anévrismal (KOA) volumineux de la métaphyse fibulaire distale (3,6 × 7,3 × 2,8 cm)** chez une enfant de 11 ans ayant présenté une **progression douloureuse et radiographique après une première sclérothérapie percutanée à la doxycycline** sous fluoroscopie. Une prise en charge de rattrapage combinant **biopsie/curetage intralésionnel, adjonction intracavitaire de mousse de doxycycline et comblement par verre bioactif S53P4** a permis à **32 mois** une guérison complète sans douleur, une stabilité préservée de la cheville, une ostéo-intégration progressive et **aucune récidive radiographique**.\n\n[ABSTRACT EN] Introduction Aneurysmal bone cysts (ABCs) are benign but locally aggressive osteolytic lesions that predominantly affect children and young adults. Although percutaneous doxycycline sclerotherapy can provide excellent outcomes while avoiding surgery, persistent or progressive lesions may require surgical treatment. Reconstruction of large osseous defects in skeletally immature patients remains challenging, particularly in the distal fibula, where preservation of anatomy and ankle stability is important. Case report We report the case of an 11-year-old girl who presented with left ankle pain and swelling after a twisting injury. Radiographs demonstrated a markedly expansile lucent lesion of the distal fibular metaphysis measuring approximately 3.6 × 7.3 × 2.8 cm without pathologic fracture. Magnetic resonance imaging findings were consistent with an ABC. The patient initially underwent fluoroscopy-guided percutaneous doxycycline sclerotherapy. Despite treatment, she experienced persistent pain and radiographic progression of the lesion. At 12 years of age, she underwent open biopsy, intralesional curettage, adjunctive intracavitary doxycycline foam application, and reconstruction of the osseous defect using S53P4 (53% SiO 2 , 23% Na 2 O, 20% CaO, and 4% P 2 O 2 by weight) bioactive glass. Permanent histopathologic examination confirmed an ABC without malignancy. At 32 months post-operatively, the patient remained pain-free with a symmetric gait, preserved ankle function, progressive graft incorporation, and no radiographic evidence of recurrence. Conclusion This case demonstrates successful salvage of a large pediatric distal fibular ABC following progression after initial percutaneous doxycycline sclerotherapy. Intralesional curettage with adjunctive doxycycline foam and S53P4 bioactive glass reconstruction preserved distal fibular anatomy and ankle stability while providing favorable clinical and radiographic outcomes."
+  },
+  {
     "id": "pmid-42826126",
     "type": "article-journal",
     "title": "Concordance of Microbiological and Histopathological Examination of Bone Biopsies in Diagnosing Diabetic Foot Osteomyelitis, a Systematic Review",
@@ -312,6 +445,41 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Revue systématique selon PRISMA (*Journal of Foot and Ankle Research*, déc. 2026, IF 2,8, Open-Access) portant sur 5 études et **308 patients** ayant bénéficié d'une biopsie osseuse avec double analyse microbiologique et histopathologique simultanée pour suspicion d'ostéomyélite du pied diabétique (DFO) : le taux moyen de **concordance positive entre culture et histologie n'est que de 43,4 %** (concordance négative de 10,8 %, concordance globale de 41 à 92,5 %) ; la **microbiologie offre une sensibilité supérieure (70 à 83,9 %)** indispensable au ciblage antibiotique, tandis que **l'histopathologie apporte une spécificité supérieure** (excluant les contaminations cutanées) et prédit le risque de reprise chirurgicale et d'antibiothérapie prolongée.\n\n[ABSTRACT EN] Background Diabetic foot osteomyelitis (DFO) is a serious complication of diabetic foot ulcers and is associated with increased risk of amputation, morbidity, and mortality. Bone biopsy remains the most definitive diagnostic modality, yet controversy persists over its diagnostic utility This study reviews the diagnostic concordance of histopathology and microbiology in bone biopsy specimens from patients with DFO and examines the clinical implications of the findings. Methods A systematic review was conducted using PubMed, Medline, CINHAL, Cochrane Library, and Google Scholar. Studies included adult patients with DFO in whom bone biopsy specimens underwent both histopathological and microbiological analysis. Five core studies met the eligibility criteria. Data on study design, setting, population, diagnostic methods, concordance rates, and outcomes were extracted and synthesized utilising a quantitative narrative synthesis. Results Across the five studies (n = 308 patients), histopathology and microbiology showed modest concordance, with mean rates of concordant positive results of 43.4% and common discordant findings. Histopathology demonstrated higher specificity, while microbiology had higher sensitivity, ranging from 70% to 83.9% but greater susceptibility to contamination. Positive histopathology was more strongly associated with the need for revision surgery or extended antibiotic therapy. Discussion Histopathology appears to offer superior diagnostic specificity, whereas microbiology provides valuable information for antimicrobial management. Frequent discordance underscores the importance of interpreting results in a clinical context. Further robust, prospective studies are needed to clarify the optimal diagnostic approach and standardise definitions."
+  },
+  {
+    "id": "pmid-43142918",
+    "type": "article-journal",
+    "title": "Biomarker-Guided Management of Soft Tissue Sarcoma: From Risk Stratification to Treatment Selection",
+    "container-title": "Seminars in radiation oncology",
+    "volume": "40",
+    "issue": "",
+    "page": "151075",
+    "DOI": "10.1016/j.semradonc.2026.151075",
+    "PMID": "43142918",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43142918/",
+    "author": [
+      {
+        "family": "Jagodinsky",
+        "given": "JC"
+      },
+      {
+        "family": "Kalco",
+        "given": "A"
+      },
+      {
+        "family": "Moding",
+        "given": "EJ"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Revue de référence publiée dans *Seminars in Radiation Oncology* (déc. 2026, IF 4,5) faisant le point sur les **biomarqueurs guidant la stratification pronostique, le choix thérapeutique et l'évaluation de réponse dans les sarcomes des tissus mous (STM)** : les nomogrammes clinico-pathologiques (**Sarculator**) restent l'outil pronostique le plus mature, tandis que le **profilage moléculaire et les classifieurs par méthylation de l'ADN** affinent le diagnostic histologique sur biopsie et identifient les cibles thérapeutiques. Les auteurs proposent une **stratégie intégrative longitudinale** combinant risque clinico-moléculaire initial, microenvironnement tumoral, **réponse anatomopathologique**, **ADN tumoral circulant (ctDNA)** et **imagerie quantitative (IRM/radiomique)** pour personnaliser radiothérapie, traitements systémiques et désescalade de morbidité.\n\n[ABSTRACT EN] Soft tissue sarcomas are a heterogeneous group of mesenchymal malignancies with marked differences in natural history and treatment response. Despite this heterogeneity, decisions regarding radiation and systemic therapy remain driven largely by histology, grade, tumor size, anatomic site, and resectability. In this review, we discuss biomarkers that may improve risk stratification, guide treatment selection, or measure response in soft tissue sarcomas, with particular emphasis on radiation therapy. Clinicopathologic models such as Sarculator currently provide the most mature approach to prognostication. Molecular alterations and DNA methylation classifiers have improved diagnosis and, in selected settings, can identify patients eligible for targeted therapy. More recent studies suggest that the sarcoma microenvironment is associated with prognosis or immunotherapy outcomes. Pathologic response, circulating tumor DNA, and quantitative imaging offer complementary measures of treatment effect and residual disease. We propose that the most useful strategy will combine baseline clinical and molecular risk with longitudinal assessment using tissue, blood, and imaging. Prospective studies are needed to determine whether acting on these biomarkers improves outcomes or reduces treatment-related morbidity."
   },
   {
     "id": "pmid-42640825",
@@ -551,6 +719,128 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Étude publiée dans *European Journal of Nuclear Medicine and Molecular Imaging* (déc. 2026, IF 8,6) comparant en lecture aveugle la **TEMP/TDM au [99mTc]Tc-PSMA** et la **scintigraphie osseuse conventionnelle (planaire / TEMP / TEMP-TDM)** chez **116 patients atteints de cancer de la prostate**, en évaluant spécifiquement les **catégories de charge métastatique osseuse (0, 1, 2–5 ou >5 lésions)** déterminantes pour les traitements dirigés sur les métastases (ablation percutanée / SBRT) : la TEMP/TDM [99mTc]Tc-PSMA obtient une **concordance de 97 % avec le standard de référence contre 79 % pour la TEMP/TDM osseuse et 76 % pour la scintigraphie planaire**, avec une **sur-classification significativement réduite (1 % vs 16 %)**, des taux de sous-classification comparables (3–8 %) et un **ratio tumeur/tissu normal supérieur (11,0 vs 7,5 ; p = 0,013)**.\n\n[ABSTRACT EN] This study compared the diagnostic performance of [99mTc]Tc-PSMA SPECT/CT and bone scintigraphy (BS) across categories of skeletal metastatic burden potentially relevant to metastasis-directed therapy. Semiquantitative imaging characteristics were also compared. We retrospectively analysed 116 patients undergoing [99mTc]Tc-PSMA SPECT/CT and BS. Images were independently evaluated under blinded conditions at the patient, lesion-count and metastatic-burden category levels (0, 1, 2-5 or > 5 metastases). Diagnostic performance was assessed against a composite reference standard, and sensitivity analyses were performed using an alternative reference standard. Semiquantitative imaging characteristics were also evaluated. [99mTc]Tc-PSMA SPECT/CT demonstrated greater agreement with the reference standard (97%) than bone SPECT/CT (79%), bone SPECT (65%), or BS (76%) at the category level. Overclassification of metastatic-burden categories was significantly less frequent with [99mTc]Tc-PSMA SPECT/CT than with bone SPECT/CT (1% vs. 16%). Lesion-count overestimation was also less frequent. Underclassification rates were comparable across modalities (3-8%). In sensitivity analyses, differences in agreement and overclassification between [99mTc]Tc-PSMA SPECT/CT and bone SPECT/CT remained significant only at the category level. Absolute lesion uptake was lower with [99mTc]Tc-PSMA SPECT/CT than with bone SPECT/CT (18.0 vs. 34.0; p = 0.0003), whereas tumour-to-normal tissue ratios were higher (11.0 vs. 7.5; p = 0.013). [99mTc]Tc-PSMA SPECT/CT showed greater agreement with the reference-standard and less overclassification than BS, bone SPECT or bone SPECT/CT, with comparable underclassification rates. Its higher tumour-to-normal tissue ratio may contribute to its diagnostic performance. Incorporation bias, incomplete lesion-level verification, selective bone SPECT/CT acquisition, and heterogeneous clinical indications warrant prospective validation before [99mTc]Tc-PSMA SPECT/CT can replace established standards."
+  },
+  {
+    "id": "pmid-43144927",
+    "type": "article-journal",
+    "title": "A Lesion-Guided Deep Learning Pipeline for Automated Spinal SPARCC Scoring on MRI in Axial Spondyloarthritis: A Multicenter External Validation Study",
+    "container-title": "Journal of magnetic resonance imaging : JMRI",
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "DOI": "10.1002/jmri.70645",
+    "PMID": "43144927",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43144927/",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "S"
+      },
+      {
+        "family": "Zhang",
+        "given": "Y"
+      },
+      {
+        "family": "Liu",
+        "given": "P"
+      },
+      {
+        "family": "Fang",
+        "given": "J"
+      },
+      {
+        "family": "Xu",
+        "given": "L"
+      },
+      {
+        "family": "Zhang",
+        "given": "J"
+      },
+      {
+        "family": "Xu",
+        "given": "L"
+      },
+      {
+        "family": "Yan",
+        "given": "H"
+      },
+      {
+        "family": "Zhang",
+        "given": "J"
+      },
+      {
+        "family": "Li",
+        "given": "F"
+      },
+      {
+        "family": "Tan",
+        "given": "W"
+      },
+      {
+        "family": "Qi",
+        "given": "L"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude multicentrique publiée dans *Journal of Magnetic Resonance Imaging* (déc. 2026, IF 3,3) développant (260 patients, 780 segments) et validant en externe (**248 patients axSpA, 321 segments**, IRM 1,5 T et 3,0 T avec protocoles hétérogènes T2-Dixon, STIR, SPAIR ou Fat-Sat) un **pipeline de deep learning (2D nnU-Net + ResNet-18/34) pour la segmentation de l'œdème médullaire osseux (BME) et le calcul automatisé du score SPARCC rachidien** : en validation externe, la détection du BME atteint un **Dice de 0,79**, une **AUROC de 0,95** (sensibilité **91 %**, spécificité **89 %**), et le score SPARCC automatisé obtient une **corrélation ICC de 0,85 (IC95 % 0,79–0,89)** avec la moyenne de trois radiologues experts, pour une erreur absolue moyenne (**MAE**) de **4,03 points** (soit **3,73 %** du score maximal de 108).\n\n[ABSTRACT EN] Manual spinal Spondyloarthritis Research Consortium of Canada (SPARCC) MRI scoring is time-consuming and reader dependent. To develop and externally validate a lesion-guided pipeline for spinal SPARCC scoring in axial spondyloarthritis (axSpA). Retrospective multicenter study. Development: 260 axSpA patients (37.6 ± 7.9 years; 203 men), 780 segments. External test: 248 patients (40.0 ± 12.5 years; 165 men), 321 segments from 1 or more imaged regions. 1.5 T/3.0 T; T2-weighted fast spin-echo with Dixon, STIR, SPAIR, or frequency-selective fat suppression. A radiologist (6 years' experience) delineated bone marrow edema (BME) masks, which a senior radiologist (15 years) reviewed; three blinded readers (6-8 years) provided mean SPARCC scores. A 2D nnU-Net and ResNet-18/34 performed segmentation, classification, and scoring. Dice similarity coefficient (DSC); receiver operating characteristic/precision-recall areas (AUROC/AUPRC); mean absolute error (MAE); Pearson/Spearman correlations; intraclass correlation coefficient (ICC; random-effects, absolute-agreement, single-measure); Bland-Altman analysis; Cohen's kappa; linear regression; generalized estimating equations/Wald tests; Patient-clustered and paired bootstrap; Holm correction for pairwise center comparisons; p < 0.05. External DSC was 0.79 (95% CI, 0.76-0.81), AUROC 0.95 (0.93-0.97), sensitivity 0.91 (0.87-0.95), and specificity 0.89 (0.84-0.94). Among 199 end-to-end predicted-positive segments, MAE was 4.03 (3.55-4.54) and ICC 0.85 (0.79-0.89). Two hundred and four oracle-gated SPARCC-positive segments yielded MAE 4.02 (3.55-4.56), Pearson r 0.84 (0.78-0.89), and ICC 0.84 (0.78-0.88). Mean bias was -0.78 (-1.48 to -0.07), with agreement limits of -11.34 to 9.77. The lesion-guided pipeline enabled automated BME segmentation, classification, and regional spinal SPARCC scoring across independent centers with heterogeneous MRI protocols. The end-to-end predicted-positive and oracle-gated SPARCC-positive subgroup MAEs represented 3.73% and 3.72% of the maximum SPARCC score of 108 points, respectively. 3. Stage 2."
+  },
+  {
+    "id": "pmid-43145005",
+    "type": "article-journal",
+    "title": "A Fresh Perspective on Biceps Tenosynovitis: A Retrospective 3-T MR Arthrography Study",
+    "container-title": "Journal of clinical ultrasound : JCU",
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "DOI": "10.1002/jcu.70491",
+    "PMID": "43145005",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43145005/",
+    "author": [
+      {
+        "family": "Tas",
+        "given": "N"
+      },
+      {
+        "family": "Ogul",
+        "given": "H"
+      },
+      {
+        "family": "Kose",
+        "given": "M"
+      },
+      {
+        "family": "Ince",
+        "given": "Y"
+      },
+      {
+        "family": "Tuncer",
+        "given": "K"
+      },
+      {
+        "family": "Sakci",
+        "given": "Z"
+      },
+      {
+        "family": "Kantarci",
+        "given": "M"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude publiée dans *Journal of Clinical Ultrasound* (déc. 2026, IF 1,4) analysant **70 patients présentant une ténosynovite du chef long du biceps (LHBT) en arthro-IRM 3T de l'épaule** : l'aspect le plus fréquent est une **oblitération incomplète de la gouttière bicipitale (44,3 %)**, suivie d'une **oblitération complète (24,3 %)**, cette dernière étant significativement plus fréquente chez la femme (p < 0,05). Les lésions intra-articulaires les plus associées sont les **ruptures de la coiffe des rotateurs (44,3 %)** et les **lésions SLAP (22,9 %)**. Un épaississement du **ligament coraco-huméral (4,0 ± 2,3 mm)** et une **oblitération partielle ou complète de la graisse sous-coracoïdienne (41,5 %, plus fréquente chez la femme, p = 0,02)** coexistent fréquemment, traduisant une atteinte associée de l'intervalle des rotateurs sans toutefois établir de lien direct avec une capsulite rétractile.\n\n[ABSTRACT EN] Magnetic resonance (MR) arthrography is a sensitive technique for evaluating long head of the biceps tendon (LHBT) abnormalities, including synovial thickening, adhesions, and stenosis. To characterize LHBT tenosynovitis on shoulder MR arthrography and investigate its associations with systemic diseases and other shoulder abnormalities. This retrospective study included 70 patients with LHBT tenosynovitis who underwent 3-T shoulder MR arthrography. Images were reviewed by an experienced musculoskeletal radiologist. Tenosynovitis was classified according to the degree of bicipital groove obliteration. Associated shoulder abnormalities and systemic diseases were recorded and analyzed. The most common pattern was incomplete obliteration of the bicipital groove (44.3%), followed by complete obliteration (24.3%). Complete obliteration was significantly more frequent in women (p < 0.05). Rotator cuff tears were the most common associated shoulder abnormality (44.3%), followed by superior labrum anterior-to-posterior (SLAP) lesions (22.9%). Mean coracohumeral ligament (CHL) thickness was 4.0 ± 2.3 mm. Partial or complete obliteration of the subcoracoid fat pad was observed in 41.5% of patients and was significantly more frequent in women (p = 0.02). MR arthrography enables detailed characterization of LHBT tenosynovitis and associated shoulder abnormalities. Bicipital groove obliteration frequently coexists with CHL thickening and subcoracoid fat pad obliteration, suggesting concomitant rotator interval involvement. However, these findings do not establish a direct association with adhesive capsulitis."
   },
   {
     "id": "pmid-42406393",
@@ -2054,6 +2344,61 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Méta-analyse en réseau bayésienne (PROSPERO) publiée dans *Frontiers in Pharmacology* (2026, IF 4,4, Open Access PMC13833981) comparant **9 stratégies pharmacologiques anti-ostéoporotiques après augmentation vertébrale** sur **23 études (3 083 patients)** : aucun écart significatif sur les fractures vertébrales subséquentes (SVF) n'apparaît encore à 6 mois, mais à **12 mois**, les schémas combinés/séquentiels **tériparatide + dénosumab** et **tériparatide + acide zolédronique** se classent significativement en tête pour réduire les nouvelles fractures (sans différence entre eux), tandis qu'à **24 mois**, l'**acide zolédronique** réduit significativement les SVF versus contrôle. Sur le remodelage osseux, **tériparatide + alendronate** maximise le marqueur de formation P1NP (6–12 mois) et l'**acide zolédronique** réduit le plus fortement la résorption β-CTX.\n\n[ABSTRACT EN] Vertebral augmentation provides rapid stabilization and symptom relief for osteoporotic vertebral compression fractures (OVCFs), but it does not correct the underlying skeletal fragility, and patients remain at risk of subsequent vertebral fractures (SVFs). The comparative effects of postoperative anti-osteoporosis strategies on fracture prevention and bone turnover remain uncertain. PubMed, Embase, MEDLINE, Web of Science, and China National Knowledge Infrastructure were searched through 1 January 2026. Randomized and non-randomized comparative studies evaluating anti-osteoporosis pharmacotherapy after vertebral augmentation for OVCFs were included. A Bayesian random-effects network meta-analysis was performed for SVF at 6, 12, and 24 months and for procollagen type I N-terminal propeptide (P1NP) and β-C-terminal telopeptide of type I collagen (β-CTX) at 6 and 12 months. Treatment rankings were estimated using the area under the cumulative ranking curve probabilities. The protocol was registered in PROSPERO (CRD420261287617). Twenty-three studies involving 3,083 patients and nine treatment strategies were included. At 6 months, no significant differences in SVF were observed among the available treatments. At 12 months, teriparatide-denosumab and teriparatide-zoledronic acid regimens showed more favorable SVF outcomes than several alternative strategies, with no significant difference between the two regimens. At 24 months, zoledronic acid was associated with fewer SVFs than control, an exploratory finding requiring confirmation. For bone turnover, teriparatide-alendronate produced the greatest increase in P1NP at 6 months and remained among the most favorable strategies at 12 months. In contrast, zoledronic acid produced a greater reduction in β-CTX than control at both 6 months and 12 months. No significant inconsistency was detected in the available networks. Anti-osteoporosis therapies after vertebral augmentation showed distinct time-dependent effects on SVF and bone turnover. The 12-month findings suggest potential advantages of sequential regimens incorporating anabolic and antiresorptive mechanisms, while the P1NP and β-CTX results demonstrate different pharmacological profiles across treatments. These findings, based mainly on low-to very-low-certainty evidence, support individualized and sustained osteoporosis management after vertebral augmentation. https://www.crd.york.ac.uk/prospero/, identifier CRD420261287617."
+  },
+  {
+    "id": "pmid-43143662",
+    "type": "article-journal",
+    "title": "The Impact of Fixation Sequence on Sacroiliac Screw Malposition in Combined Anterior-Posterior Pelvic Fixation: A Scoping Review",
+    "container-title": "Cureus",
+    "volume": "18",
+    "issue": "11",
+    "page": "e119134",
+    "DOI": "10.7759/cureus.119134",
+    "PMID": "43143662",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43143662/",
+    "author": [
+      {
+        "family": "Dietrich",
+        "given": "G"
+      },
+      {
+        "family": "Tambunan",
+        "given": "J"
+      },
+      {
+        "family": "Browning",
+        "given": "Z"
+      },
+      {
+        "family": "Bui",
+        "given": "J"
+      },
+      {
+        "family": "Ahola",
+        "given": "M"
+      },
+      {
+        "family": "Dieter",
+        "given": "R"
+      },
+      {
+        "family": "Haugen",
+        "given": "T"
+      },
+      {
+        "family": "Kingsberg",
+        "given": "J"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Scoping review PRISMA-ScR Open Access publiée dans *Cureus* (nov. 2026, IF 1,0, PMC13838601) synthétisant **12 études (716 patients, dont 436 fixations pelviennes antéro-postérieures combinées)** sur la précision des **vis sacro-iliaques (SI) percutanées** : sur les 8 études avec données extractibles, le taux agrégé de malposition est de **3,8 % par patient (10/265 ; intervalle 0–10,4 %)** et de **4,9 % (9/182)** en fixation combinée confirmée. Point majeur : les études utilisant un **guidage peropératoire 3D (TDM ou fluoroscopie 3D) rapportent 0 % de malposition**, contre jusqu'à **10,4 % sous fluoroscopie 2D conventionnelle**. En revanche, aucune étude n'a encore comparé directement la séquence antérieure-première vs postérieure-première sur la précision des vis SI.\n\n[ABSTRACT EN] Unstable pelvic ring fractures often require combined anterior and posterior fixation. Percutaneous sacroiliac (SI) screw fixation is widely used for posterior stabilization but is technically demanding due to the narrow osseous corridors of the sacrum and the proximity of adjacent neurovascular structures. Reported malposition rates differ substantially by imaging modality, and the influence of fixation sequence (anterior-first vs posterior-first) on screw accuracy and clinical outcomes is not well characterized. This scoping review aims to evaluate the incidence and risk factors of SI screw malposition in combined anterior-posterior pelvic fixation and examines whether fixation sequence influences screw accuracy, reduction quality, or clinical outcomes. A scoping review was conducted in accordance with Preferred Reporting Items for Systematic reviews and Meta-Analyses extension for Scoping Reviews (PRISMA-ScR) guidelines. PubMed, Embase, and CENTRAL were searched from inception to April 17, 2026 for studies evaluating combined anterior and posterior pelvic fixation including percutaneous or closed sacroiliac/iliosacral screw fixation in predominantly adult patients with pelvic ring fractures. Studies were eligible if they reported SI screw malposition or related screw-accuracy, reduction quality, or clinical outcomes. Data synthesis was primarily descriptive and narrative due to anticipated heterogeneity in study design, definition of malposition, and imaging modalities. Of 365 records identified, 313 were screened after duplicate removal and 128 underwent full-text assessment, yielding 12 included studies (2003-2023; 716 patients, 436 with combined anterior-posterior pelvic fixation). Designs comprised 10 retrospective cohorts, one prospective case series, and one randomized controlled trial. Eight studies reported SI screw malposition with extractable data; patient-level rates ranged from 0% to 10.4%, with a descriptive crude aggregate of 10 of 265 patients (3.8%), or nine of 182 (4.9%) among patients confirmed to have combined fixation; these figures are presented for orientation only given marked heterogeneity in definitions, assessment methods, and denominators. Studies using three-dimensional intraoperative guidance (CT guidance or intraoperative 3D fluoroscopy) reported zero malpositions, whereas two-dimensional fluoroscopy studies reported rates up to 10.4%. Only one study tested candidate risk factors against screw position, and none was significantly associated with malposition. Six studies reported fixation sequence, but no study compared SI screw accuracy between anterior-first and posterior-first sequences. SI screw malpositioning is an important complication of posterior pelvic fixation, with a descriptive aggregate of 3.8% across studies. Risk factors for malposition remain inadequately studied, and no factor has yet been shown to be significantly associated with malposition; advanced 3D intraoperative imaging was associated with no detected malpositions in two included studies. The effect of fixation sequence remains unknown, and prospective multicenter studies using standardized malposition definitions and CT-based assessment are needed to clarify predictors of screw accuracy and optimize fixation technique."
   },
   {
     "id": "pmid-43078390",
