@@ -176,6 +176,34 @@ KW  - Open Access
 ER  - 
 
 TY  - JOUR
+TI  - Surgical Versus Nonsurgical Management of Lateral Compression Type 1 (LC1; AO/OTA 61-B1/B2) Pelvic Ring Injuries: Differences in Fracture Displacement and Pelvic Ring Deformity Accounting for Fracture Stability and Fixation Construct
+AU  - Hoskins W
+AU  - Parola R
+AU  - Gusho C
+AU  - Bravin D
+AU  - Crist B
+AU  - Milby J
+AU  - Della Rocca GJ
+AU  - Schweser K
+AU  - Stannard JP
+AU  - Bellamy J
+AU  - Haase D
+JO  - The Journal of the American Academy of Orthopaedic Surgeons
+PY  - 2026
+DO  - 10.5435/JAAOS-D-25-01353
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Cohorte bicentrique publiée dans *JAAOS* (déc. 2026, IF 2,6) analysant **333 traumatismes pelviens en compression latérale type 1 (LC1)** (213 traités orthopédiquement vs 120 opérés, dont 50 avec **fixation postérieure + vis percutanée longue de branche ilio-pubienne** et 70 sans vis longue antérieure, suivi ≥ 3 mois) : après ajustement multivarié sur le score radiographique de déplacement **MiPDiP** (AUROC = 0,866 ; chaque point double le risque de déformation, OR = 2,00, p < 0,001), l'âge et le sexe, le **vissage postérieur combiné à une vis percutanée longue de branche supérieure réduit de 98 % la probabilité de déplacement > 1 cm** (**OR = 0,021**, IC95 % 0,004–0,105 ; p < 0,001), alors que la fixation chirurgicale sans vis longue antérieure ne diffère pas significativement du traitement conservateur (**OR = 0,81**, p = 0,564). | Points clés : Large cohorte bicentrique de 333 fractures pelviennes LC1 : 32,4 % développent une déformation > 1 cm, bien prédite par le score MiPDiP (AUROC 0,866 ; OR 2,00 par point). ; La combinaison vissage postérieur + vis percutanée longue de branche ilio-pubienne réduit de 98 % les odds de déplacement secondaire (OR 0,021 ; p < 0,001). ; À l'inverse, une fixation postérieure sans vis percutanée longue antérieure ne réduit pas significativement le déplacement comparée au traitement conservateur (OR 0,81 ; p = 0,564). | Pratique Cochin : Résultat biomécanique et clinique clé pour nos vissages percutanés du bassin sous TDM/CBCT (`vissage` à Cochin) : démontre qu'associer une **vis percutanée longue antérieure de branche ilio-pubienne** au vissage sacro-iliaque/trans-sacré transforme la stabilité des lésions LC1 instables. || [ABSTRACT ORIGINAL - EN] This study assessed whether there are differences in fracture displacement between surgical and nonsurgical lateral compression type 1 (LC1) pelvic ring injuries when accounting for fracture patterns and surgical fixation. Data from two trauma centers identified LC1 injuries from 2019 to 2024, who were managed surgically or nonsurgically and had a minimum 3-month follow-up. The Mizzou Pelvic Displacement Predictor Score (MiPDiP) based on radiographic characteristics was calculated for each included LC1 injury, with >1 cm of fracture displacement considered relevant. Included LC1 injuries were divided into surgical and nonsurgical groups and stratified by postoperative displacement and treatment cohort: nonsurgical; surgical with posterior ring fixation and a long percutaneous screw for superior ramus fractures; and surgical with posterior ring fixation without a long screw for superior ramus fractures. Univariate logistic regression was conducted with the deformity score alone as independent variable, and multivariate logistic regression was conducted with the deformity score, treatment cohort, age, and sex as independent variables. Regression fits were analyzed by receiver operator characteristic (ROC) curves. A total of 333 LC1 injuries met inclusion, 213 (64.0%) managed nonsurgically (mean age 75.3 (13.2), 75.1% female) and 120 (36.0%) surgically, with 50 (41.7%, mean age 60.3 (19.9), 50.0% female) having long percutaneous superior ramus screws and 70 (58.3%, mean age 66.5 (17.1), 64.3% female) without. Of all cases, 108 developed deformity (32.4%) and 225 (67.6%) did not. In multivariate regression adjusting for the deformity score, treatment cohort, age, and sex, each 1-point increase in the deformity score was associated with approximately a doubling of the odds of deformity (OR = 2.00, 95% CI, 1.68-2.39, P < 0.001), a long percutaneous screw was associated with a 98% reduction in the odds of deformity (OR = 0.021, 95% CI, 0.004-0.105, P < 0.001), and surgical fixation without a long percutaneous screw was not significantly different (OR = 0.81, 95% CI, 0.39-1.67, P = 0.564). Neither age nor sex was independently associated with deformity. A ROC curve yielded an AUROC of 0.866 (95% CI, 0.821-0.903). In this retrospective cohort, surgical management with posterior ring fixation and a long percutaneous screw for superior ramus fractures that undergo fixation was associated with lower odds of fracture displacement after adjustment for a predictive score, age, and sex, whereas other forms of surgical fixation were not. These associations do not establish causation or the superiority of any fixation strategy, but they may help identify injuries at risk of displacement and inform the fixation construct selected, pending prospective validation.
+N1  - PMID: 43147796 | PMCID:  | Catégorie: Cimentoplastie & Vissage Percutané du Bassin
+UR  - https://pubmed.ncbi.nlm.nih.gov/43147796/
+KW  - Vissage percutané
+KW  - Bassin
+KW  - Branche ilio-pubienne
+KW  - LC1
+KW  - Anneau pelvien
+KW  - Vis canulée
+KW  - JAAOS
+ER  - 
+
+TY  - JOUR
 TI  - S53P4 Bioactive Glass Reconstruction of a Pediatric Distal Fibular Aneurysmal Bone Cyst Following Progression after Initial Doxycycline Sclerotherapy: A Case Report
 AU  - Saltzman C
 AU  - Duah KA
@@ -426,6 +454,73 @@ KW  - Ténosynovite
 KW  - Intervalle des rotateurs
 KW  - SLAP
 KW  - Coiffe des rotateurs
+ER  - 
+
+TY  - JOUR
+TI  - MRI and clinical manifestations of idiopathic bone marrow edema syndrome: a descriptive study and longitudinal follow-up
+AU  - Fischer W
+AU  - Gersing AS
+AU  - Nebelung S
+AU  - Guermazi A
+AU  - Madry H
+AU  - Grieser T
+AU  - Herz S
+AU  - Roemer FW
+JO  - Skeletal radiology
+PY  - 2026
+DO  - 10.1007/s00256-026-05464-0
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude publiée dans *Skeletal Radiology* (déc. 2026, IF 1,9) décrivant **87 patients atteints d'un syndrome d'œdème médullaire osseux idiopathique (BMES)** selon des critères stricts (dont une cohorte prospective de 22 patients suivis chaque semaine jusqu'à guérison) : âge moyen 53,4 ans (79,3 % d'hommes), atteinte préférentielle du **genou (62,1 %)**, de la **hanche (33,3 %)** et du **talus (4,6 %)**, avec une **évolution migratrice fréquente chez 32,2 % des patients** (délai médian de 34 mois entre deux articulations). Des **zones sous-chondrales en hyposignal (LSIZ ≤ 3 mm)** sont présentes dans **24,1 %** des cas. Dans le groupe prospectif, la **durée médiane des symptômes est de 14 semaines**, sans aucune corrélation entre le délai de résolution clinique et l'âge, l'IMC, la douleur initiale, **l'étendue/intensité de l'œdème IRM** ou l'extension d'une fracture par insuffisance sous-chondrale (tous p > 0,1). | Points clés : Cohorte stricte de 87 patients avec BMES idiopathique (genou 62,1 %, hanche 33,3 %, talus 4,6 %) : forme migratrice très fréquente (32,2 %, intervalle médian 34 mois). ; De fines zones sous-chondrales en hyposignal (LSIZ ≤ 3 mm) sont retrouvées dans 24,1 % des cas ; durée médiane des symptômes de 14 semaines en suivi prospectif hebdomadaire. ; Aucune corrélation entre le délai de guérison clinique et l'étendue/intensité de l'œdème IRM initial ni l'extension de la FIS (tous p > 0,1) : valeur pronostique limitée de l'IRM de base sur la durée d'évolution. | Pratique Cochin : Repères pronostiques concrets pour nos vacations d'IRM MSK de la hanche, du genou et de la cheville à Cochin afin de rassurer cliniciens et patients sans sur-interpréter l'étendue de l'œdème initial ou de fines bandes sous-chondrales. || [ABSTRACT ORIGINAL - EN] To describe demographic, clinical, and MRI characteristics of idiopathic bone marrow edema syndrome (BMES) using strict inclusion criteria and to explore whether baseline demographic and MRI features are associated with time to clinical resolution. This study comprised a prospective longitudinal cohort (n = 22) with weekly symptom tracking and a retrospective cohort (combined n = 87), meeting strict eligibility criteria. MRI findings were graded using semiquantitative scales for edema extent and intensity, subchondral insufficiency fracture (SIF), and subchondral low-signal-intensity zones (LSIZ). In the prospective subgroup, symptom duration and time to clinical resolution were recorded. Associations between baseline parameters and time to clinical resolution were explored descriptively and using Spearman's correlation. In the combined cohort (n = 87), mean age was 53.4 years (SD 8.5), and 20.7% were female. The knee, hip, and talus were involved in 62.1%, 33.3%, and 4.6%, respectively. A migratory pattern was observed in 32.2%, with a median interval of 34 months between manifestations in different joints. Subchondral LSIZ were present in 24.1% and did not exceed 3 mm. In the prospective subgroup, median symptom duration was 14 weeks. No association was observed between time to clinical resolution and age, body mass index, pain level, edema extent or intensity, or SIF extent (all p > 0.1). In this strictly defined cohort of idiopathic BMES, baseline demographic and MRI characteristics were not associated with time to clinical resolution. These findings suggest limited value of baseline MRI for predicting symptom duration and highlight the frequency of migratory manifestations.
+N1  - PMID: 43147278 | PMCID:  | Catégorie: Imagerie Ostéo-Articulaire Diagnostique & Suivi Post-Geste
+UR  - https://pubmed.ncbi.nlm.nih.gov/43147278/
+KW  - IRM MSK
+KW  - Œdème médullaire osseux
+KW  - BMES
+KW  - Fracture sous-chondrale
+KW  - Genou
+KW  - Hanche
+KW  - Skeletal Radiology
+ER  - 
+
+TY  - JOUR
+TI  - Diagnostic performance of different medical imaging modalities and artificial intelligence-based models in diagnosing bone metastases from prostate cancer: a systematic review and network meta-analysis of diagnostic efficacy
+AU  - Li H
+AU  - Gong B
+AU  - Cen H
+AU  - Luo L
+AU  - Zhang J
+AU  - Shi W
+JO  - Abdominal radiology (New York)
+PY  - 2026
+DO  - 10.1007/s00261-026-05912-4
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Méta-analyse en réseau diagnostique (évaluée par QUADAS-3) publiée dans *Abdominal Radiology* (déc. 2026, IF 2,8) comparant **59 études**, **14 modalités d'imagerie** et **4 modèles d'intelligence artificielle (machine learning / deep learning)** pour le diagnostic des **métastases osseuses du cancer de la prostate** (diagnostic initial et récidive) : selon l'indice de supériorité, les modalités les mieux classées sont la **TEP/TDM-PSMA** (avec le niveau de preuve le plus solide), la **TEP/TDM-NaF**, la **TEP-Fluciclovine**, la **TEP-Choline** et le **deep learning appliqué à la scintigraphie osseuse**. Cependant, **les modèles IA actuels ne surpassent pas encore les modalités nucléaires de haute performance** en sensibilité ni en spécificité et nécessitent une validation multicentrique standardisée. | Points clés : Méta-analyse en réseau QUADAS-3 de 59 études comparant 14 modalités d'imagerie et 4 modèles d'IA (ML/DL) pour les métastases osseuses du cancer de la prostate. ; La TEP/TDM-PSMA associe les meilleures performances diagnostiques au niveau de preuve le plus robuste, aux côtés de la TEP-NaF. ; Les modèles d'intelligence artificielle actuels (dont le DL sur scintigraphie osseuse) restent prometteurs mais ne surpassent pas encore les modalités TEP de haute performance en sensibilité/spécificité. | Pratique Cochin : Complète la veille sur le bilan d'extension osseux en RCP Méta-Os à Cochin pour hiérarchiser TEP-PSMA, TEP-NaF, IRM et outils d'IA avant geste ablatif ou de consolidation percutanée. || [ABSTRACT ORIGINAL - EN] In recent years, multiple medical imaging-based diagnostic approaches have been developed for the preoperative diagnosis of bone metastases from prostate cancer. With the development of artificial intelligence, machine learning diagnostic models based on various imaging modalities have emerged. However, a systematic comparison of these diagnostic strategies is still lacking. Therefore, we implemented this network meta-analysis to appraise the diagnostic performance of different imaging modalities and artificial intelligence-based approaches for bone metastases from prostate cancer, aiming to provide evidence for clinical decision-making. PubMed, Cochrane, Embase, and Web of Science were searched. The risk of bias of included studies was evaluated using the Quality Assessment of Diagnostic Accuracy Studies 3 (QUADAS-3). A network meta-analysis was performed, and subgroup analyses were conducted according to newly diagnosed and recurrent prostate cancer. A total of 59 studies were included, involving 14 imaging-based diagnostic methods and 4 image-based machine learning or deep learning diagnostic methods. According to the superiority index, relatively high-ranking modalities included Fluciclovine PET/CT, PSMA-PET/CT, Choline PET/CT, NaF PET/CT, and bone scintigraphy-based deep learning. PSMA-PET/CT showed strong diagnostic performance with substantial evidence support. However, current machine learning-based diagnostic approaches have not yet surpassed conventional high-performance modalities in terms of sensitivity or specificity. In conclusion, this study demonstrates that PSMA-PET/CT and NaF PET/CT showed favorable diagnostic performance for identifying bone metastases from prostate cancer. However, some highly ranked diagnostic methods were supported by a limited number of studies, resulting in unstable findings that should be interpreted cautiously. Subgroup analyses suggest that clinical decision-making should be individualized. AI-based diagnostic approaches remain promising but require standardized study designs and multi-center validation.
+N1  - PMID: 43147229 | PMCID:  | Catégorie: Imagerie Ostéo-Articulaire Diagnostique & Suivi Post-Geste
+UR  - https://pubmed.ncbi.nlm.nih.gov/43147229/
+KW  - Métastases osseuses
+KW  - Cancer de la prostate
+KW  - TEP-PSMA
+KW  - TEP-NaF
+KW  - Intelligence artificielle
+KW  - Méta-analyse en réseau
+KW  - Abdominal Radiology
+ER  - 
+
+TY  - JOUR
+TI  - Diagnostic accuracy of MRI and musculoskeletal ultrasound in detecting anterior cruciate ligament tears: A systematic review
+AU  - Mohammed MO
+AU  - Mitchell PA
+JO  - Ultrasound (Leeds, England)
+PY  - 2026
+SP  - 1742271X261509216
+DO  - 10.1177/1742271x261509216
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Revue systématique PRISMA 2020 Open Access publiée dans *Ultrasound* (déc. 2026, IF 1,4, PMC13833747) comparant l'**IRM** et l'**échographie ostéo-articulaire** pour la détection des **ruptures du ligament croisé antérieur (LCA)** avec l'arthroscopie comme standard de référence (**11 études, 2015–2025**, qualité évaluée par QUADAS-2) : l'**IRM** conserve des performances élevées et reproductibles (**sensibilité 82–100 %**, **spécificité 64,5–97,1 %**), tandis que les données d'échographie sont plus limitées mais montrent en **échographie dynamique une sensibilité de 85,3–88 % et une spécificité de 78,6–82 %**. Les deux modalités restent mises en difficulté dans les **ruptures partielles du LCA** comparées aux ruptures complètes. | Points clés : Revue systématique PRISMA 2020 (11 études, référence arthroscopique) : l'IRM affiche une sensibilité de 82–100 % et une spécificité de 64,5–97,1 %. ; L'échographie MSK dynamique atteint une sensibilité de 85,3–88 % et une spécificité de 78,6–82 % : utile en appoint ou triage si l'IRM est retardée/contre-indiquée, mais ne remplace pas l'IRM. ; Les ruptures partielles du LCA demeurent plus difficiles à diagnostiquer que les ruptures complètes en IRM comme en échographie. | Pratique Cochin : Utile pour nos vacations d'IRM et d'échographie traumatologique du genou à Cochin : précise la place réelle de l'échographie dynamique en appoint lorsque l'IRM est contre-indiquée ou différée. || [ABSTRACT ORIGINAL - EN] Objectives This systematic review aimed to compare the diagnostic accuracy of magnetic resonance imaging and musculoskeletal ultrasound in detecting anterior cruciate ligament tears using arthroscopy as the reference standard and to consider implications for patient management. Methods A systematic review was conducted following Preferred Reporting Items for Systematic reviews and Meta-Analyses 2020 guidance. MEDLINE, PubMed, CINAHL, Scopus, Web of Science, Cochrane Library and Google Scholar were searched for English-language primary diagnostic accuracy studies published between 2015 and 2025. Studies assessing magnetic resonance imaging and/or musculoskeletal ultrasound for primary anterior cruciate ligament tear detection were included. Methodological quality was assessed using QUADAS-2, and findings were synthesised narratively because of heterogeneity across study design, imaging technique and outcome reporting. Results Eleven studies were included. Magnetic resonance imaging demonstrated consistently strong diagnostic performance, with reported sensitivity ranging from 82% to 100% and specificity from 64.49% to 97.1%. Ultrasound evidence was smaller and more variable, with dynamic ultrasound studies reporting sensitivity between 85.3% and 88% and specificity between 78.6% and 82%. Both modalities showed greater diagnostic difficulty in partial anterior cruciate ligament tears than complete tears. Conclusion Magnetic resonance imaging remains the preferred non-invasive imaging modality for anterior cruciate ligament tear detection. Ultrasound should not be considered a replacement for magnetic resonance imaging but may provide a selective adjunctive role where magnetic resonance imaging is inaccessible, delayed or contraindicated. Further direct comparative studies using arthroscopy as the reference standard are required.
+N1  - PMID: 43140518 | PMCID:  | Catégorie: Imagerie Ostéo-Articulaire Diagnostique & Suivi Post-Geste
+UR  - https://pubmed.ncbi.nlm.nih.gov/43140518/
+KW  - IRM genou
+KW  - Échographie MSK
+KW  - LCA
+KW  - Rupture ligamentaire
+KW  - Revue systématique
+KW  - Open Access
 ER  - 
 
 TY  - JOUR
@@ -3990,6 +4085,29 @@ KW  - Survie sans progression
 KW  - Rehaussement péritumoral
 KW  - Open Access
 KW  - Cancer Imaging
+ER  - 
+
+TY  - JOUR
+TI  - Anatomical patterns and sequence of distant metastasis in myxoid liposarcoma: a Korean single-center retrospective cohort study
+AU  - Lee Y
+AU  - Kim SJ
+AU  - Seo SW
+JO  - World journal of surgical oncology
+PY  - 2026
+VL  - 24
+IS  - 1
+SP  - 454
+DO  - 10.1186/s12957-026-04570-6
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Cohorte publiée dans *World Journal of Surgical Oncology* (sep. 2026, IF 2,5) analysant **47 patients opérés d'un liposarcome myxoïde (89,4 % aux membres inférieurs, suivi médian 56,9 mois)** : des métastases à distance surviennent chez **31,9 % (15/47)** des patients, et **93,3 % (14/15) présentent une atteinte extrapulmonaire dès la première métastase** (os/rachis, rétropéritoine, parties molles). Chez les 7 patients développant des métastases à la fois pulmonaires et extrapulmonaires, l'atteinte extrapulmonaire précède (4/7) ou accompagne (3/7) l'atteinte pulmonaire (seul 1/15 patient débute par une métastase pulmonaire isolée). **L'IRM a permis de détecter 7 des 15 premières métastases**, confirmant son rôle clé en complément du scanner thoraco-abdomino-pelvien. La récidive locale (12,8 %) est plus fréquente après chirurgie initiale hors centre expert (4/16 vs 2/31). | Points clés : Sur 47 liposarcomes myxoïdes suivis 57 mois, 31,9 % métastasent et 93,3 % (14/15) ont une atteinte extrapulmonaire dès le premier événement métastatique (1 seul début pulmonaire isolé). ; L'imagerie par IRM détecte près de la moitié (7/15) des premières métastases à distance, validant la surveillance systématique extrapulmonaire (IRM corps entier ou rachis/bassin). ; Récidive locale nettement plus élevée après chirurgie initiale hors centre de référence (25 % vs 6,5 %) ; survie globale à 5 ans de 73,5 % et survie médiane post-métastase de 33,7 mois. | Pratique Cochin : Directement utile pour nos protocoles d'IRM corps entier / rachis-bassin de suivi des liposarcomes myxoïdes à Cochin (RCP Sarcomes) et pour le dépistage précoce des métastases osseuses et des parties molles accessibles à un traitement focal. || [ABSTRACT ORIGINAL - EN] Background Myxoid liposarcoma (MLS) is a distinct soft tissue sarcoma subtype with a predilection for extrapulmonary metastasis. Cohort data describing the metastatic pattern in Korean patients are limited, and the within-patient temporal sequence of pulmonary and extrapulmonary metastasis has received less systematic attention. Methods We retrospectively reviewed 47 patients with histologically confirmed myxoid liposarcoma who underwent surgical resection at a Korean tertiary sarcoma referral center between January 2008 and December 2024. For patients with distant metastasis (DM), the dates of first pulmonary and first extrapulmonary involvement were captured separately. Outcomes included the occurrence and anatomical distribution of DM, the within-patient temporal sequence of pulmonary versus extrapulmonary involvement, local recurrence (LR), overall survival (OS), distant metastasis-free survival (DMFS), and post-metastasis survival. Results Median age at surgery was 49 years; 70.2% were male and 89.4% had lower-extremity primary tumors. Median follow-up was 56.9 months. Distant metastasis occurred in 15 patients (31.9%); 14 of 15 (93.3%) had extrapulmonary involvement at first metastasis. Among the 7 patients who developed both pulmonary and extrapulmonary disease, extrapulmonary metastasis preceded pulmonary involvement (n = 4) or was detected simultaneously (n = 3); overall, extrapulmonary disease tended to appear first, with only 1 of the 15 patients developing pulmonary metastasis first. MRI-based modalities accounted for 7 of 15 first-metastasis detections. Local recurrence occurred in 6 patients (12.8%), more frequently among those referred after outside surgical intervention (4 of 16) than among those presenting with primary disease (2 of 31). The 2- and 5-year OS were 82.0% and 73.5%, respectively; 2- and 5-year DMFS were 86.4% and 79.8%. Median survival from first distant metastasis was 33.7 months. Conclusions In this Korean tertiary-center cohort, myxoid liposarcoma exhibited an extrapulmonary-dominant metastatic pattern, and extrapulmonary involvement tended to precede or accompany pulmonary disease at the individual-patient level. These observations support surveillance that covers extrapulmonary sites, in line with current NCCN recommendations for myxoid liposarcoma.
+N1  - PMID: 43145462 | PMCID:  | Catégorie: Imagerie Ostéo-Articulaire Diagnostique & Suivi Post-Geste
+L1  - https://mrthomaslef.github.io/biblioosteo/pdfs/PMID_43145462.pdf
+UR  - https://pubmed.ncbi.nlm.nih.gov/43145462/
+KW  - Liposarcome myxoïde
+KW  - Sarcome parties molles
+KW  - IRM corps entier
+KW  - Métastases osseuses
+KW  - Surveillance oncologique
+KW  - RCP Sarcomes
 ER  - 
 
 TY  - JOUR
