@@ -228,6 +228,31 @@ KW  - Open Access
 ER  - 
 
 TY  - JOUR
+TI  - Changes of D-Dimer and Fibrinogen Levels Following Sclerotherapy of Venous Malformation
+AU  - Wang Y
+AU  - Liu L
+AU  - Chen S
+AU  - Kong L
+AU  - Shen W
+JO  - Vascular health and risk management
+PY  - 2026
+VL  - 22
+SP  - 638981
+DO  - 10.2147/VHRM.S638981
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude comparative Open Access publiée dans *Vascular Health and Risk Management* (2026, IF 2,6, PMC13843509) évaluant l'évolution péri-procédurale des **D-dimères et du fibrinogène** chez **39 patients traités par sclérothérapie à l'éthanol absolu pour malformation veineuse (MV)** : les **D-dimères augmentent significativement après embolisation/sclérothérapie** (sans variation significative du fibrinogène), avec une **élévation significativement plus importante dans les MV intramusculaires profondes que dans les MV sous-cutanées** ; la **localisation intramusculaire est un facteur indépendant** d'augmentation relative plus marquée des D-dimères, justifiant une surveillance biologique prolongée en l'absence d'anticoagulation. | Points clés : Sur 39 patients traités par sclérothérapie à l'éthanol pour malformation veineuse, les D-dimères augmentent significativement en post-procédure alors que le fibrinogène reste globalement stable. ; L'atteinte intramusculaire profonde est indépendamment associée à une hausse relative nettement supérieure des D-dimères comparativement aux lésions sous-cutanées. ; Recommande une surveillance biologique prolongée (D-dimères et fibrinogène) après sclérothérapie à l'éthanol des malformations veineuses profondes non anticoagulées. | Pratique Cochin : Utile pour le bilan biologique pré- et post-geste lors de nos traitements percutanés des malformations veineuses profondes des parties molles (`koa` / sclérothérapie / cryoablation) afin d'anticiper et surveiller une coagulopathie intravasculaire localisée (LIC). || [ABSTRACT ORIGINAL - EN] D-dimer and fibrinogen levels are two characterized markers of localized intravascular coagulation (LIC) in venous malformation (VM). The age of anticoagulation and progression of LIC in children with VM has not been reported. To investigate the perioperative progression of LIC, we compared the level of D-dimer and fibrinogen before and after the embolization with absolute ethanol and analysed the differences. We performed a retrospective, comparative study of 39 VM patients of Nanjing children hospital from 2023 to 2024. The level of D-dimer and fibrinogen before and after the embolization were collected. The patient was divided into different groups by lesion depth, lesion location and treatment method. The data was analysed by SPSS and GraphPad Prism. The level of D-dimer increased after embolization while there is no statistical difference of fibrinogen level. The difference of D-dimer level between subcutaneous and muscular lesion is significant. There is no statistical difference between different location or treatment. Muscular lesion was independently associated with a greater relative increase in D-dimer level. Embolization therapy will increase the level of D-dimer especially in VM patients with deep lesions. VM patients with deep lesions should be monitored with D-dimer and fibrinogen levels for a long time after sclerotherapy with ethanol and without anti-coagulation treatment.
+N1  - PMID: 43151813 | PMCID: PMC13843509 | Catégorie: Cryoablation des Tumeurs Desmoïdes & Parties Molles
+L1  - https://mrthomaslef.github.io/biblioosteo/pdfs/PMID_43151813.pdf
+UR  - https://pubmed.ncbi.nlm.nih.gov/43151813/
+KW  - Malformation veineuse
+KW  - Sclérothérapie
+KW  - Éthanol
+KW  - D-dimères
+KW  - Coagulopathie LIC
+KW  - Tissus mous
+KW  - Open Access
+ER  - 
+
+TY  - JOUR
 TI  - Concordance of Microbiological and Histopathological Examination of Bone Biopsies in Diagnosing Diabetic Foot Osteomyelitis, a Systematic Review
 AU  - Kadiri L
 AU  - Maher A
@@ -524,6 +549,49 @@ KW  - Open Access
 ER  - 
 
 TY  - JOUR
+TI  - Multi-backbone ensemble with dual-view fusion discriminates fresh from old vertebral compression fractures on radiographs
+AU  - Li D
+AU  - Liu F
+AU  - Hua X
+AU  - Dou S
+AU  - Zhang H
+AU  - Yan SG
+JO  - European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society
+PY  - 2026
+DO  - 10.1007/s00586-026-10558-3
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude publiée dans *European Spine Journal* (déc. 2026, IF 2,6) développant et validant sur **3 117 patients (4 856 vertèbres appariées face + profil ; référence : œdème médullaire en IRM)** un **ensemble deep learning multi-architectures** (EfficientNet-B4, DenseNet-121, ResNet-50, Swin-Tiny) avec **fusion décisionnelle profil + face** pour distinguer les **fractures vertébrales par tassement (VCF) récentes des fractures anciennes** sur radiographies simples : la fusion face+profil porte l'**AUC de 0,807 (profil seul) à 0,825 (p = 0,012)** et atteint **AUC = 0,810 en validation externe (147 vertèbres)**. La précision du modèle (**0,760**) surpasse significativement un interne (**0,611**, p < 0,001) et un chirurgien rachidien junior (**0,673**, p < 0,001), et égale/tend à dépasser un senior (**0,711**, p = 0,047). | Points clés : Large cohorte multicentrique de 3 117 patients (4 856 vertèbres) avec œdème médullaire IRM comme gold standard, plus cohorte de validation externe (147 vertèbres, AUC 0,810). ; La fusion décisionnelle profil + face d'un ensemble de 4 architectures DL améliore significativement la discrimination des VCF récentes vs anciennes (AUC 0,825 vs 0,807 profil seul, p = 0,012). ; Précision supérieure à celle des lecteurs moins expérimentés (0,760 vs 0,611 interne et 0,673 junior, p < 0,001) : aide concrète pour prioriser l'IRM avant vertébroplastie/cyphoplastie. | Pratique Cochin : Directement pertinent pour le triage rapide des fractures vertébrales ostéoporotiques fraîches vs anciennes en amont de l'IRM STIR et de la consultation pré-cimentoplastie (`cimento`) à Cochin. || [ABSTRACT ORIGINAL - EN] To develop and validate a multi-backbone deep learning ensemble for discriminating fresh from old vertebral compression fractures (VCF) on plain radiographs. This retrospective study enrolled patients with thoracolumbar VCF from three campuses of a tertiary hospital (2017-2026). Bone marrow edema on MRI served as the reference standard. Paired anteroposterior (AP) and lateral (LAT) radiographs were split 70/15/15% by patient identifier. Four backbone networks (EfficientNet-B4, DenseNet-121, ResNet-50, and Swin-Tiny) were independently trained per view; per-view ensemble outputs were fused (AP weight w = 0.4). All 730 test-set vertebrae were reviewed by three readers; accuracy was compared using a patient-level bootstrap. Overall, 3117 patients (mean age, 63.2 ± 5.7 years; 1340 men) with 4856 paired vertebrae were enrolled. The lateral ensemble achieved the highest area under the receiver operating characteristic curve (AUC = 0.807, 95% CI: 0.768-0.843). Decision-level fusion improved AUC to 0.825 (95% CI: 0.786-0.861; p = 0.012 versus LAT ensemble). Fusion model accuracy (0.760) was higher than that of an intern (0.611) and a junior spine surgeon (0.673) (both p < 0.001), and numerically higher than that of a senior spine surgeon (0.711; p = 0.047, borderline; Holm-adjusted). An external cohort from an independent centre (147 vertebrae) yielded AUC = 0.810. Multi-backbone ensemble learning with LAT-AP decision-level fusion discriminated fresh from old VCFs on radiographs and achieved higher accuracy than less-experienced readers. The framework shows promise as a decision-support tool to help clinicians prioritise patients for MRI.
+N1  - PMID: 43149825 | PMCID:  | Catégorie: Imagerie Ostéo-Articulaire Diagnostique & Suivi Post-Geste
+UR  - https://pubmed.ncbi.nlm.nih.gov/43149825/
+KW  - Fracture vertébrale
+KW  - Radiographie
+KW  - Deep learning
+KW  - Intelligence artificielle
+KW  - Œdème médullaire
+KW  - IRM rachis
+KW  - European Spine Journal
+ER  - 
+
+TY  - JOUR
+TI  - Incremental prognostic value of 3-month postoperative magnetic resonance imaging morphometric changes for 6-to-12-month recurrent lumbar disc herniation after transforaminal endoscopic lumbar discectomy
+AU  - Wang Z
+AU  - Ren L
+AU  - Wang X
+AU  - Chang F
+JO  - European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society
+PY  - 2026
+DO  - 10.1007/s00586-026-10567-2
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude publiée dans *European Spine Journal* (déc. 2026, IF 2,6) analysant **557 patients opérés d'une discectomie lombaire endoscopique transforaminale L4-L5** sans récidive à 3 mois, suivis par IRM et clinique entre 6 et 12 mois (30 récidives ipsilatérales, **5,4 %**) : la comparaison des **changements morphométriques IRM entre le bilan préopératoire et le contrôle à 3 mois** (foramen, récessus latéral, sac dural et canal rachidien) atteint une **AUC de 0,751** (Brier 0,036) et **augmente l'AUC de +0,288 (IC95 % 0,152–0,422)** par rapport aux seules données cliniques et IRM préopératoires statiques. Les patients du tertile de risque supérieur présentent **10,4 % de récidives contre 2,9 %** dans le groupe à bas risque (preuve de concept nécessitant une validation externe multicentrique). | Points clés : Sur 557 patients L4-L5 suivis après discectomie endoscopique transforaminale (5,4 % de récidive entre 6 et 12 mois), les variations morphométriques IRM préop → 3 mois atteignent une AUC de 0,751. ; L'ajout de l'évolution IRM longitudinale apporte un gain discriminant majeur (ΔAUC +0,288) au-delà des facteurs cliniques et de l'IRM préopératoire statique. ; Stratification nette du risque de récidive (10,4 % dans le tertile élevé vs 2,9 % dans le groupe bas risque), à confirmer par validation externe multicentrique. | Pratique Cochin : Illustre concrètement la valeur ajoutée de l'analyse comparative longitudinale (préopératoire vs 3 mois) en IRM rachidienne post-thérapeutique à Cochin pour stratifier le risque de récidive symptomatique. || [ABSTRACT ORIGINAL - EN] Previous studies of recurrent lumbar disc herniation after transforaminal endoscopic lumbar discectomy have focused mainly on preoperative clinical or static imaging factors. We assessed whether preoperative-to-3-month postoperative changes in foraminal, lateral-recess, dural-sac, and spinal-canal morphometry on magnetic resonance imaging (MRI) at the operated L4-5 level add prognostic information for recurrent lumbar disc herniation during 6-12 months after surgery. We included 557 patients who underwent L4-5 transforaminal endoscopic lumbar discectomy, had neither recurrent symptoms nor MRI evidence of recurrent protrusion at the routine 3-month assessment, and remained recurrence-free through 6 months. All patients underwent routine clinical and MRI follow-up during the 6-to-12-month postoperative window. Recurrence was defined as recurrent or worsening disc-related symptoms after an initial symptom-free interval, together with MRI-confirmed ipsilateral reherniation at the operated level diagnosed after 6 and by 12 months. Five L1-penalized logistic models evaluated clinical variables, preoperative MRI features, their combination, preoperative-to-3-month MRI morphometric changes, and all three information domains combined. Performance was assessed using nested stratified fivefold cross-validation, a 1,000-sample bootstrap conditional on fixed cross-fitted predictions, and 100 repeated nested validations. Thirty recurrences occurred (5.4%). The MRI-change model achieved an area under the receiver operating characteristic curve (AUC) of 0.751 (95% confidence interval [CI] 0.625-0.868) and a Brier score of 0.036. Adding MRI change to clinical plus preoperative MRI increased AUC by 0.288 (95% CI 0.152-0.422), whereas adding clinical and preoperative MRI variables to MRI change did not improve discrimination (ΔAUC - 0.009, 95% CI - 0.033 to 0.014). Across 100 repetitions, median AUCs were 0.737 for MRI change and 0.708 for the full combined model. Median recurrence rates were 10.4% in the upper-tertile group and 2.9% in the lower predicted-risk group. Preoperative-to-3-month postoperative MRI morphometric changes added prognostic information beyond clinical and static preoperative MRI features for 6-to-12-month recurrent lumbar disc herniation. Given the limited number of recurrence events, retrospective single-center design, lack of external validation, and instability of individual risk classification, these findings should be considered proof-of-concept rather than a clinically deployable prediction tool. Prospective multicenter validation is needed to determine whether longitudinal MRI can support postoperative surveillance stratification.
+N1  - PMID: 43149824 | PMCID:  | Catégorie: Imagerie Ostéo-Articulaire Diagnostique & Suivi Post-Geste
+UR  - https://pubmed.ncbi.nlm.nih.gov/43149824/
+KW  - IRM rachis
+KW  - Suivi post-opératoire
+KW  - Hernie discale
+KW  - Morphométrie IRM
+KW  - Pronostic
+KW  - European Spine Journal
+ER  - 
+
+TY  - JOUR
 TI  - Genicular nerve radiofrequency treatment for chronic knee osteoarthritis pain:a systematic review and meta-analysis of randomized controlled trials utilizing image guidance
 AU  - Peng YN
 AU  - Peng YH
@@ -685,6 +753,64 @@ KW  - Lombalgie chronique
 KW  - Modic
 KW  - Méta-analyse
 KW  - Skeletal Radiology
+ER  - 
+
+TY  - JOUR
+TI  - The biophysics of basivertebral nerve ablation: A primer on lesion formation, thermal dose, and device design for the pain and spine interventionalist
+AU  - Odonkor CA
+AU  - Klimov IJ
+AU  - Lawson T
+AU  - Nguyen ET
+AU  - Poole EE
+AU  - Dunleavy D
+AU  - Beall D
+AU  - Latich I
+AU  - Rogers J
+AU  - Whang PG
+AU  - Cohen SP
+JO  - Interventional pain medicine
+PY  - 2026
+VL  - 5
+IS  - 4
+SP  - 100842
+DO  - 10.1016/j.inpm.2026.100842
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Revue didactique Open Access publiée dans *Interventional Pain Medicine* (déc. 2026, IF 1,8, PMC13843338) synthétisant les **principes biophysiques de l'ablation par radiofréquence du nerf basivertébral (BVNA)** dans la lombalgie vertébrogénique avec anomalies Modic 1 ou 2 : échauffement résistif, conduction thermique, dose thermique, limites d'impédance et rôle d'isolation thermique de la corticale postérieure protégeant le canal rachidien. Un modèle bioheat de Pennes calibré montre qu'un tir de **85 °C × 7 min** atteint environ **les deux tiers** et un tir de **75 °C × 7 min un peu moins de la moitié** du volume d'une lésion de **15 min**. Les approches de contrôle de dose des trois dispositifs FDA (**Intracept**, **OptaBlate BVN**, **ViaVerte**) sont comparées. Conclusion clé : **la précision anatomique du positionnement par rapport au tronc du nerf basivertébral** est le déterminant majeur de la capture nerveuse, le rayon lésionnel fixant surtout la marge de tolérance aux erreurs de placement. | Points clés : Synthèse biophysique complète de la RF intra-osseuse vertébrale (échauffement résistif, conduction, impédance, isolation corticale du canal rachidien) et comparaison des systèmes Intracept, OptaBlate BVN et ViaVerte. ; En modélisation bioheat de Pennes, les protocoles 85 °C × 7 min et 75 °C × 7 min atteignent respectivement ~2/3 et <1/2 du volume d'une lésion de 15 min. ; Message pratique majeur : le positionnement anatomique précis sur le tronc basivertébral détermine le succès clinique bien plus que le volume brut de la lésion. | Pratique Cochin : Complète la méta-analyse BVNA (PMID 43142435) pour maîtriser les paramètres biophysiques de l'ablation RF intra-osseuse vertébrale (`rf_nerf` / `rf_os` à Cochin) et comprendre que la précision du positionnement prime sur le seul volume lésionnel. || [ABSTRACT ORIGINAL - EN] Basivertebral nerve ablation (BVNA) is an established treatment for vertebrogenic low back pain with Modic type 1 or 2 changes, supported by level 1 evidence, and three systems are cleared by the US Food and Drug Administration. Yet the physics that determines whether an intraosseous lesion captures the nerve is seldom taught. To critically synthesize the biophysical principles governing intraosseous radiofrequency (RF) lesion formation and to apply them to anatomical targeting and the comparative evaluation of BVNA technologies. This narrative review (PubMed search) summarizes the principles of RF lesion formation (resistive heating, conduction, thermal dose, and impedance limits) and distinguishes what has been measured in vertebral bone from what is extrapolated from soft tissue or modeling. Direct vertebral data are limited to bone thermal and electrical properties, cortical insulation of the canal, and ovine nerve histology; kinetics and injury thresholds come from soft tissue and nerve. An illustrative Pennes bioheat model calibrated to the labeled lesion size suggests that 85 °C × 7-min and 75 °C × 7-min lesions reach roughly two-thirds and just under half of the volume of the 15-min lesion; these are relative trends, not patient-specific predictions. We also compare the dose-control approaches of Intracept, OptaBlate BVN, and ViaVerte. Accurate placement relative to the basivertebral trunk, not lesion volume alone, is the main determinant of successful nerve capture; lesion radius mainly sets the tolerance for placement error. Priorities include direct measurement of lesion formation in vertebral bone, the thermal dose-response relationship, and reinnervation.
+N1  - PMID: 43152008 | PMCID: PMC13843338 | Catégorie: Douleur & Neurolyse : Morton, Géniculés, Intercostaux & Clunéal
+UR  - https://pubmed.ncbi.nlm.nih.gov/43152008/
+KW  - Nerf basivertébral
+KW  - BVNA
+KW  - Radiofréquence
+KW  - Modic
+KW  - Lombalgie
+KW  - Biophysique
+KW  - Open Access
+ER  - 
+
+TY  - JOUR
+TI  - ULTRASOUND-GUIDED ILIOHYPOGASTRIC NERVE BLOCK FOR DIAGNOSIS AND TREATMENT OF HIP PAIN
+AU  - Oishi KK
+AU  - da Silva EB
+AU  - Salles LR
+AU  - Amaral VF
+AU  - Pagnano RG
+AU  - Cintra FF
+JO  - Acta ortopedica brasileira
+PY  - 2026
+VL  - 34
+IS  - spe2
+SP  - e300733
+DO  - 10.1590/1413-785220263402e300733
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Série clinique Open Access publiée dans *Acta Ortopédica Brasileira* (2026, IF 0,8, PMC13844076) évaluant l'**infiltration / bloc échoguidé du nerf ilio-hypogastrique** (notamment son rameau cutané latéral) chez **11 patients souffrant de douleurs péri-articulaires réfractaires de hanche** (après exclusion échographique d'une hernie inguinale, suivi ≥ 6 mois) : le bloc local ciblé sous échographie obtient un **taux de succès global supérieur à 80 %** sur l'échelle NRS et **100 % d'excellents résultats (réduction ≥ 70 % de la douleur) chez les patients présentant une douleur inguinale isolée**, sans complication rapportée. | Points clés : La névralgie du nerf ilio-hypogastrique (et de son rameau cutané latéral) est une cause neuropathique sous-diagnostiquée de douleur péri-articulaire ou inguinale réfractaire de hanche. ; Dans cette série de 11 patients suivis ≥ 6 mois, le bloc échoguidé atteint > 80 % de succès global et 100 % d'excellents résultats (baisse NRS ≥ 70 %) dans les douleurs inguinales isolées. ; Procédure simple, sûre et peu coûteuse, utile à la fois comme test diagnostique ciblé (`test_anesth`) et comme étape thérapeutique avant éventuelle RF pulsée ou cryoneurolyse. | Pratique Cochin : Directement applicable à nos blocs tests anesthésiques échoguidés (`test_anesth` / `infil_art` / neurolyse périphérique à Cochin) devant une douleur inguinale ou péri-trochantérienne rebelle de hanche avec imagerie articulaire non contributive. || [ABSTRACT ORIGINAL - EN] Periarticular hip pain is a common complaint in clinical practice. Among the underdiagnosed neuropathic etiologies, iliohypogastric nerve neuralgia-particularly of the lateral cutaneous branch-has emerged as a relevant source of persistent pain, especially when conventional treatments fail. This case series study evaluated the clinical outcomes of ultrasound-guided iliohypogastric nerve blocks in 11 patients with refractory periarticular hip pain. All patients underwent physical examination, exclusion of inguinal hernias via ultrasound, and a minimum follow-up of six months. The nerve block was performed through ultrasound-guided anatomical localization of the nerve, followed by precise injection of a local anesthetic at the target site. Pain intensity was assessed using the Numerical Rating Scale (NRS), with outcomes classified as excellent (≥70% reduction), significant (50-69%), or partial (<50%). The procedure demonstrated high efficacy, with excellent outcomes in 100% of patients presenting isolated inguinal pain and a global success rate above 80%. The findings support the use of ultrasound-guided iliohypogastric nerve block as a safe, low-cost, and effective diagnostic and therapeutic option for neuropathic periarticular hip pain, with potential for broader application in public health settings. Level of evidence IV, case series.
+N1  - PMID: 43152131 | PMCID: PMC13844076 | Catégorie: Douleur & Neurolyse : Morton, Géniculés, Intercostaux & Clunéal
+L1  - https://mrthomaslef.github.io/biblioosteo/pdfs/PMID_43152131.pdf
+UR  - https://pubmed.ncbi.nlm.nih.gov/43152131/
+KW  - Bloc nerveux
+KW  - Échographie interventionnelle
+KW  - Nerf ilio-hypogastrique
+KW  - Douleur hanche
+KW  - Douleur neuropathique
+KW  - Test anesthésique
+KW  - Open Access
 ER  - 
 
 TY  - JOUR
@@ -5406,6 +5532,31 @@ KW  - Fracture vertébrale ostéoporotique
 KW  - Angle de Cobb
 KW  - Essai randomisé
 KW  - Libyan J Med 2026
+ER  - 
+
+TY  - JOUR
+TI  - Cement Embolization to the Heart: A Complication of Kyphoplasty
+AU  - King MA
+AU  - Nguyen Q
+AU  - Rai SS
+AU  - Cook RC
+AU  - Price J
+JO  - Annals of thoracic surgery short reports
+PY  - 2026
+VL  - 4
+IS  - 4
+SP  - 1174-1177
+DO  - 10.1016/j.atssr.2026.06.017
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Cas clinique Open Access publié dans *Annals of Thoracic Surgery Short Reports* (déc. 2026, IF 1,0, PMC13843269) rapportant une **embolie cardiaque tardive de ciment osseux PMMA plusieurs années après une cyphoplastie** pour fracture vertébrale traumatique chez un patient jeune : devant une **douleur thoracique chronique et une dyspnée non spécifiques**, l'imagerie met en évidence des **emboles filamenteux de ciment dans le ventricule droit (responsable d'une inflammation péricardique) et dans l'artère pulmonaire droite**, ayant nécessité une **extraction chirurgicale par sternotomie médiane et atriotomie droite**. | Points clés : L'embolie intracardiaque de ciment PMMA après cyphoplastie peut se révéler tardivement (plusieurs années après le geste) par une douleur thoracique chronique et une dyspnée peu spécifiques. ; Des filaments de ciment dans le ventricule droit peuvent induire une inflammation péricardique ou une perforation, nécessitant ici une extraction par sternotomie et atriotomie droite. ; Rappelle les deux impératifs en RI rachidienne : contrôle scopique continu d'un ciment pâteux pour prévenir toute fuite veineuse, et imagerie thoracique précoce au moindre symptôme cardio-thoracique. | Pratique Cochin : Rappel essentiel de vigilance per- et post-procédurale pour nos cyphoplasties et cimentoplasties vertébrales (`cimento` HDJ Radio B) : surveiller strictement toute fuite veineuse péri-vertébrale et penser à l'embolie de ciment devant toute douleur thoracique tardive. || [ABSTRACT ORIGINAL - EN] Bone cement embolization is a rare but potentially life-threatening complication of kyphoplasty. We report a young patient who developed chronic chest pain and dyspnea several years after kyphoplasty for traumatic vertebral fracture. Imaging revealed filamentous cement emboli in the right ventricle and right pulmonary artery, with the right ventricular fragment causing pericardial inflammation. The intracardiac filament was surgically removed via median sternotomy and right atriotomy. This case highlights the potential for delayed, nonspecific presentations of cement embolization and the need for early imaging evaluation in symptomatic patients after kyphoplasty.
+N1  - PMID: 43151674 | PMCID: PMC13843269 | Catégorie: Cimentoplastie & Vissage Percutané du Bassin
+UR  - https://pubmed.ncbi.nlm.nih.gov/43151674/
+KW  - Cyphoplastie
+KW  - Cimentoplastie
+KW  - Embolie de ciment
+KW  - Complication
+KW  - PMMA
+KW  - Sécurité
+KW  - Open Access
 ER  - 
 
 TY  - JOUR
