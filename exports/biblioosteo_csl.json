@@ -440,6 +440,49 @@
     "abstract": "[SYNTHÈSE FR] Cohorte bicentrique publiée dans *JAAOS* (déc. 2026, IF 2,6) analysant **333 traumatismes pelviens en compression latérale type 1 (LC1)** (213 traités orthopédiquement vs 120 opérés, dont 50 avec **fixation postérieure + vis percutanée longue de branche ilio-pubienne** et 70 sans vis longue antérieure, suivi ≥ 3 mois) : après ajustement multivarié sur le score radiographique de déplacement **MiPDiP** (AUROC = 0,866 ; chaque point double le risque de déformation, OR = 2,00, p < 0,001), l'âge et le sexe, le **vissage postérieur combiné à une vis percutanée longue de branche supérieure réduit de 98 % la probabilité de déplacement > 1 cm** (**OR = 0,021**, IC95 % 0,004–0,105 ; p < 0,001), alors que la fixation chirurgicale sans vis longue antérieure ne diffère pas significativement du traitement conservateur (**OR = 0,81**, p = 0,564).\n\n[ABSTRACT EN] This study assessed whether there are differences in fracture displacement between surgical and nonsurgical lateral compression type 1 (LC1) pelvic ring injuries when accounting for fracture patterns and surgical fixation. Data from two trauma centers identified LC1 injuries from 2019 to 2024, who were managed surgically or nonsurgically and had a minimum 3-month follow-up. The Mizzou Pelvic Displacement Predictor Score (MiPDiP) based on radiographic characteristics was calculated for each included LC1 injury, with >1 cm of fracture displacement considered relevant. Included LC1 injuries were divided into surgical and nonsurgical groups and stratified by postoperative displacement and treatment cohort: nonsurgical; surgical with posterior ring fixation and a long percutaneous screw for superior ramus fractures; and surgical with posterior ring fixation without a long screw for superior ramus fractures. Univariate logistic regression was conducted with the deformity score alone as independent variable, and multivariate logistic regression was conducted with the deformity score, treatment cohort, age, and sex as independent variables. Regression fits were analyzed by receiver operator characteristic (ROC) curves. A total of 333 LC1 injuries met inclusion, 213 (64.0%) managed nonsurgically (mean age 75.3 (13.2), 75.1% female) and 120 (36.0%) surgically, with 50 (41.7%, mean age 60.3 (19.9), 50.0% female) having long percutaneous superior ramus screws and 70 (58.3%, mean age 66.5 (17.1), 64.3% female) without. Of all cases, 108 developed deformity (32.4%) and 225 (67.6%) did not. In multivariate regression adjusting for the deformity score, treatment cohort, age, and sex, each 1-point increase in the deformity score was associated with approximately a doubling of the odds of deformity (OR = 2.00, 95% CI, 1.68-2.39, P < 0.001), a long percutaneous screw was associated with a 98% reduction in the odds of deformity (OR = 0.021, 95% CI, 0.004-0.105, P < 0.001), and surgical fixation without a long percutaneous screw was not significantly different (OR = 0.81, 95% CI, 0.39-1.67, P = 0.564). Neither age nor sex was independently associated with deformity. A ROC curve yielded an AUROC of 0.866 (95% CI, 0.821-0.903). In this retrospective cohort, surgical management with posterior ring fixation and a long percutaneous screw for superior ramus fractures that undergo fixation was associated with lower odds of fracture displacement after adjustment for a predictive score, age, and sex, whereas other forms of surgical fixation were not. These associations do not establish causation or the superiority of any fixation strategy, but they may help identify injuries at risk of displacement and inform the fixation construct selected, pending prospective validation."
   },
   {
+    "id": "pmid-43154519",
+    "type": "article-journal",
+    "title": "Predictive value of VBQ, MFI, and SFT for symptomatic new vertebral fractures following OVCF surgery in elderly patients: A retrospective study",
+    "container-title": "Journal of orthopaedic surgery (Hong Kong)",
+    "volume": "34",
+    "issue": "3",
+    "page": "10225536261515424",
+    "DOI": "10.1177/10225536261515424",
+    "PMID": "43154519",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43154519/",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "Z"
+      },
+      {
+        "family": "Zhang",
+        "given": "B"
+      },
+      {
+        "family": "Xu",
+        "given": "Y"
+      },
+      {
+        "family": "Tian",
+        "given": "X"
+      },
+      {
+        "family": "Liu",
+        "given": "W"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude rétrospective publiée dans *Journal of Orthopaedic Surgery (Hong Kong)* (2026, IF 1,3) évaluant chez **358 patients âgés traités par vertébroplastie percutanée** (sur 456 patients OVCF dépistés) la valeur prédictive de 3 paramètres mesurables sur l'**IRM lombaire préopératoire** — le **score VBQ (Vertebral Bone Quality)**, l'**infiltration graisseuse musculaire paravertébrale (MFI)** et l'**épaisseur de graisse sous-cutanée (SFT)** — vis-à-vis des **nouvelles fractures vertébrales symptomatiques (S-NVF)** : la DMO (T-score) corrèle négativement avec VBQ et MFI et positivement avec SFT. Après ajustement multivarié (Cox), **un VBQ élevé, une MFI élevée et une SFT basse sont chacun indépendamment associés à une survenue plus précoce et plus fréquente de S-NVF**, sans interaction avec le sexe, le diabète, les antécédents fracturaires ou la fuite de ciment ; le **modèle combiné (VBQ + MFI + SFT)** surpasse chaque indicateur isolé et apporte une valeur prédictive incrémentale aux facteurs cliniques.\n\n[ABSTRACT EN] ObjectiveTo retrospectively analyze the predictive value of vertebral bone quality (VBQ), muscle fat infiltration (MFI), and subcutaneous fat thickness (SFT) for symptomatic new vertebral fractures (S-NVFs) following surgery for osteoporotic vertebral compression fractures (OVCF) in elderly patients.MethodsInitially, 456 elderly OVCF patients undergoing percutaneous vertebroplasty were screened. After screening, 358 patients were ultimately included for analysis. Correlations of preoperative VBQ, MFI, and SFT with BMD (T-score) were assessed. Cox regression models were constructed to examine the relationship of preoperative VBQ, MFI, and SFT with postoperative S-NVFs. ROC curves were plotted and subgroup analysis was conducted.ResultsBMD (T-score) was correlated negatively with VBQ and MFI and positively with SFT. Following covariate adjustment, preoperative VBQ, MFI, and SFT remained independently associated with an increased risk of postoperative S-NVFs. The relationship of preoperative VBQ, MFI, and SFT with postoperative S-NVFs was not significantly modified by sex, diabetes, history of vertebral fractures, or bone cement leakage. Survival curves for patients with high VBQ and high MFI shifted leftward relative to those in the low groups, whereas the survival curve for the low SFT group shifted leftward compared with that for the high SFT group. For predicting postoperative S-NVFs in elderly OVCF patients, the combination model outperformed each single indicator, yielding incremental predictive value beyond clinical factors.ConclusionPreoperative VBQ, MFI, and SFT are independently linked to postoperative S-NVFs in elderly patients with OVCF and add incremental value to clinical models."
+  },
+  {
     "id": "pmid-43144188",
     "type": "article-journal",
     "title": "S53P4 Bioactive Glass Reconstruction of a Pediatric Distal Fibular Aneurysmal Bone Cyst Following Progression after Initial Doxycycline Sclerotherapy: A Case Report",
@@ -1172,6 +1215,124 @@
     "abstract": "[SYNTHÈSE FR] Étude publiée dans *European Spine Journal* (déc. 2026, IF 2,6) analysant **557 patients opérés d'une discectomie lombaire endoscopique transforaminale L4-L5** sans récidive à 3 mois, suivis par IRM et clinique entre 6 et 12 mois (30 récidives ipsilatérales, **5,4 %**) : la comparaison des **changements morphométriques IRM entre le bilan préopératoire et le contrôle à 3 mois** (foramen, récessus latéral, sac dural et canal rachidien) atteint une **AUC de 0,751** (Brier 0,036) et **augmente l'AUC de +0,288 (IC95 % 0,152–0,422)** par rapport aux seules données cliniques et IRM préopératoires statiques. Les patients du tertile de risque supérieur présentent **10,4 % de récidives contre 2,9 %** dans le groupe à bas risque (preuve de concept nécessitant une validation externe multicentrique).\n\n[ABSTRACT EN] Previous studies of recurrent lumbar disc herniation after transforaminal endoscopic lumbar discectomy have focused mainly on preoperative clinical or static imaging factors. We assessed whether preoperative-to-3-month postoperative changes in foraminal, lateral-recess, dural-sac, and spinal-canal morphometry on magnetic resonance imaging (MRI) at the operated L4-5 level add prognostic information for recurrent lumbar disc herniation during 6-12 months after surgery. We included 557 patients who underwent L4-5 transforaminal endoscopic lumbar discectomy, had neither recurrent symptoms nor MRI evidence of recurrent protrusion at the routine 3-month assessment, and remained recurrence-free through 6 months. All patients underwent routine clinical and MRI follow-up during the 6-to-12-month postoperative window. Recurrence was defined as recurrent or worsening disc-related symptoms after an initial symptom-free interval, together with MRI-confirmed ipsilateral reherniation at the operated level diagnosed after 6 and by 12 months. Five L1-penalized logistic models evaluated clinical variables, preoperative MRI features, their combination, preoperative-to-3-month MRI morphometric changes, and all three information domains combined. Performance was assessed using nested stratified fivefold cross-validation, a 1,000-sample bootstrap conditional on fixed cross-fitted predictions, and 100 repeated nested validations. Thirty recurrences occurred (5.4%). The MRI-change model achieved an area under the receiver operating characteristic curve (AUC) of 0.751 (95% confidence interval [CI] 0.625-0.868) and a Brier score of 0.036. Adding MRI change to clinical plus preoperative MRI increased AUC by 0.288 (95% CI 0.152-0.422), whereas adding clinical and preoperative MRI variables to MRI change did not improve discrimination (ΔAUC - 0.009, 95% CI - 0.033 to 0.014). Across 100 repetitions, median AUCs were 0.737 for MRI change and 0.708 for the full combined model. Median recurrence rates were 10.4% in the upper-tertile group and 2.9% in the lower predicted-risk group. Preoperative-to-3-month postoperative MRI morphometric changes added prognostic information beyond clinical and static preoperative MRI features for 6-to-12-month recurrent lumbar disc herniation. Given the limited number of recurrence events, retrospective single-center design, lack of external validation, and instability of individual risk classification, these findings should be considered proof-of-concept rather than a clinically deployable prediction tool. Prospective multicenter validation is needed to determine whether longitudinal MRI can support postoperative surveillance stratification."
   },
   {
+    "id": "pmid-43158863",
+    "type": "article-journal",
+    "title": "Standardized reporting of the rotator cuff (Society of Skeletal Radiology sponsored consensus paper)",
+    "container-title": "Skeletal radiology",
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "DOI": "10.1007/s00256-026-05455-1",
+    "PMID": "43158863",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43158863/",
+    "author": [
+      {
+        "family": "Kresse",
+        "given": "ME"
+      },
+      {
+        "family": "Gaetke-Udager",
+        "given": "K"
+      },
+      {
+        "family": "Atinga",
+        "given": "A"
+      },
+      {
+        "family": "Cantarelli",
+        "given": "T"
+      },
+      {
+        "family": "Fritz",
+        "given": "RC"
+      },
+      {
+        "family": "Isaac",
+        "given": "A"
+      },
+      {
+        "family": "Kumaravel",
+        "given": "M"
+      },
+      {
+        "family": "McGill",
+        "given": "KC"
+      },
+      {
+        "family": "Nazarian",
+        "given": "LN"
+      },
+      {
+        "family": "Tuite",
+        "given": "M"
+      },
+      {
+        "family": "Weaver",
+        "given": "JS"
+      },
+      {
+        "family": "Grogan",
+        "given": "BF"
+      },
+      {
+        "family": "Lau",
+        "given": "B"
+      },
+      {
+        "family": "Shultz",
+        "given": "C"
+      },
+      {
+        "family": "Taljanovic",
+        "given": "MS"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Article de consensus officiel sponsorisé par le *Standards and Guidelines Committee* de la **Society of Skeletal Radiology (SSR)** publié dans *Skeletal Radiology* (déc. 2026, IF 1,9), élaboré par **12 radiologues ostéo-articulaires et 3 chirurgiens orthopédistes du sport** : face à la grande hétérogénéité des termes employés en IRM d'épaule, ce consensus définit et illustre l'**anatomie normale du footprint**, la **terminologie recommandée** pour décrire la **tendinopathie / dégénérescence tendineuse**, les **types et extensions de ruptures** (partielles, transfixiantes, délaminations, rétraction), l'**atrophie et l'infiltration graisseuse musculaires**, la **bursite**, ainsi que les **aspects normaux et pathologiques de la coiffe opérée**.\n\n[ABSTRACT EN] To develop recommendations on standardized MRI reporting of rotator cuff findings. The Standards and Guidelines Committee of the Society of Skeletal Radiology (SSR) selected standardized magnetic resonance imaging (MRI) reporting of the rotator cuff as a consensus paper topic. All SSR members were invited to participate in this project, and 12 musculoskeletal radiologists were selected to form the consensus panel. The panel selected three sports orthopedic surgeons to join the group. This group reviewed published literature on the topic and gathered consensus opinion of the group, particularly in areas of inconsistent literature, to develop recommendations on standardized MRI reporting for rotator cuff pathology. The normal MRI appearance of the rotator cuff, including footprint anatomy, is defined, with illustrations provided. Through review of the literature and group consensus, recommendations for terminology describing tendon degeneration and tear types, muscle atrophy, and bursitis as well as the normal and abnormal post-operative rotator cuff were developed. Examples of pathology are shown through illustrations and clinical images. Shoulder MRI is a very commonly performed examination, with wide variation in terminology used to describe rotator cuff pathology. The authorship panel provides recommended terms to describe commonly encountered rotator cuff pathology, to improve both consistency in reporting and communication with referring clinicians."
+  },
+  {
+    "id": "pmid-43158867",
+    "type": "article-journal",
+    "title": "From clinical question to monitored deployment: a narrative review and phased framework for radiologist-led deep-learning tools in musculoskeletal imaging",
+    "container-title": "Skeletal radiology",
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "DOI": "10.1007/s00256-026-05463-1",
+    "PMID": "43158867",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43158867/",
+    "author": [
+      {
+        "family": "Bahkani",
+        "given": "Y"
+      },
+      {
+        "family": "Cattani",
+        "given": "S"
+      },
+      {
+        "family": "de Maeseneer",
+        "given": "M"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Revue narrative publiée dans *Skeletal Radiology* (déc. 2026, IF 1,9) proposant un **cadre pragmatique en 4 phases piloté par les radiologues** pour évaluer et déployer des outils de Deep Learning en imagerie MSK, à partir de la comparaison de **4 déploiements réussis** (détection opportuniste de fractures vertébrales au scanner reliée à un *Fracture Liaison Service*, âge osseux en essai randomisé multicentrique, détection de fractures sur radiographies d'urgences auditée post-déploiement, priorisation TDM des fractures cervicales) face à **4 échecs documentés** (détection de fracture vertébrale sans filière d'adressage aval, facteurs confondants en fracture de hanche, perte de performance externe en IRM du genou, sensibilité hétérogène inter-centres sur le rachis cervical). Le cadre — **1) Planifier, 2) Bâtir le socle de données, 3) Développer/évaluer, 4) Valider localement, déployer et monitorer** — est condensé en une checklist intégrant les exigences réglementaires UE, US et UK.\n\n[ABSTRACT EN] Deep-learning tools for musculoskeletal (MSK) imaging are commercially available, and radiologists are increasingly asked to evaluate, purchase, deploy or develop them, yet few tools have been followed from clinical question to monitored clinical use. In this narrative review we first describe four published deployments that reached routine use or a prospective trial: opportunistic vertebral fracture detection on computed tomography (CT) linked to a fracture liaison service, skeletal age assessment in a multicentre randomised trial, fracture detection on emergency radiographs audited after deployment, and prioritisation of cervical spine fractures on CT. We then compare them with published failures: a vertebral fracture deployment without a referral pathway, confounding in hip fracture detection, loss of performance on external data in knee magnetic resonance imaging and variable sensitivity of cervical spine fracture detection between institutions. The successful deployments shared a defined clinical action for the output, evaluation in the setting of use, retained human review and measurement of outcomes after go-live. From these cases we derive a four-phase framework (plan; build the data foundation; develop and evaluate; validate, deploy and monitor), condensed into a single checklist, with the governance required in European Union, United States and United Kingdom settings and the failure modes of each phase. A brief negative result from our department is included. Decisions about intended use, reference standard, data partitioning, local validation, routing of results and monitoring determine whether an MSK deep-learning tool is valid and useful, and they depend on clinical expertise."
+  },
+  {
     "id": "pmid-42406393",
     "type": "article-journal",
     "title": "Genicular nerve radiofrequency treatment for chronic knee osteoarthritis pain:a systematic review and meta-analysis of randomized controlled trials utilizing image guidance",
@@ -1626,6 +1787,53 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Série clinique Open Access publiée dans *Acta Ortopédica Brasileira* (2026, IF 0,8, PMC13844076) évaluant l'**infiltration / bloc échoguidé du nerf ilio-hypogastrique** (notamment son rameau cutané latéral) chez **11 patients souffrant de douleurs péri-articulaires réfractaires de hanche** (après exclusion échographique d'une hernie inguinale, suivi ≥ 6 mois) : le bloc local ciblé sous échographie obtient un **taux de succès global supérieur à 80 %** sur l'échelle NRS et **100 % d'excellents résultats (réduction ≥ 70 % de la douleur) chez les patients présentant une douleur inguinale isolée**, sans complication rapportée.\n\n[ABSTRACT EN] Periarticular hip pain is a common complaint in clinical practice. Among the underdiagnosed neuropathic etiologies, iliohypogastric nerve neuralgia-particularly of the lateral cutaneous branch-has emerged as a relevant source of persistent pain, especially when conventional treatments fail. This case series study evaluated the clinical outcomes of ultrasound-guided iliohypogastric nerve blocks in 11 patients with refractory periarticular hip pain. All patients underwent physical examination, exclusion of inguinal hernias via ultrasound, and a minimum follow-up of six months. The nerve block was performed through ultrasound-guided anatomical localization of the nerve, followed by precise injection of a local anesthetic at the target site. Pain intensity was assessed using the Numerical Rating Scale (NRS), with outcomes classified as excellent (≥70% reduction), significant (50-69%), or partial (<50%). The procedure demonstrated high efficacy, with excellent outcomes in 100% of patients presenting isolated inguinal pain and a global success rate above 80%. The findings support the use of ultrasound-guided iliohypogastric nerve block as a safe, low-cost, and effective diagnostic and therapeutic option for neuropathic periarticular hip pain, with potential for broader application in public health settings. Level of evidence IV, case series."
+  },
+  {
+    "id": "pmid-43155208",
+    "type": "article-journal",
+    "title": "Genicular Artery Embolization using Permanent versus Rapid Resorbable Gelatin Microspheres in Osteoarthritis Related Knee Pain",
+    "container-title": "Cardiovascular and interventional radiology",
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "DOI": "10.1007/s00270-026-04711-0",
+    "PMID": "43155208",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43155208/",
+    "author": [
+      {
+        "family": "Taheri Amin",
+        "given": "A"
+      },
+      {
+        "family": "Abu-Gharbieh",
+        "given": "L"
+      },
+      {
+        "family": "Krueselmann",
+        "given": "P"
+      },
+      {
+        "family": "Jannusch",
+        "given": "K"
+      },
+      {
+        "family": "Ziayee",
+        "given": "F"
+      },
+      {
+        "family": "Minko",
+        "given": "P"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude prospective publiée dans *Cardiovascular and Interventional Radiology (CVIR)* (déc. 2026, IF 2,8) comparant chez **150 patients avec gonarthrose réfractaire** (âge moyen 62 ans, suivi complet 12 mois) l'embolisation des artères géniculées (GAE) par **microsphères permanentes tris-acryl gélatine 100–300 µm (TAGM, n = 75)** vs **microsphères de gélatine rapidement résorbables (RRGM, n = 75)** : la non-infériorité des RRGM est démontrée sur le taux cumulé de réponse cliniquement significative (**MCID KOOS-Pain atteint chez 79 % [118/150]**, différence −2,7 % ; **maintenu à 12 mois chez 58 % [87/150]** sans différence entre groupes, p > 0,99) avec **nettement moins de dyschromies cutanées transitoires sous RRGM (24 % vs 67 %, p < 0,001)**. À 12 mois, l'amplitude médiane d'amélioration reste toutefois supérieure sous TAGM (NRS −3,0 vs −1,7 ; KOOS-Pain +16,7 vs +13,9 ; p ≤ 0,05), et la réponse diminue lorsque les lésions structurales IRM (notamment l'œdème osseux sous-chondral MOAKS, ρ = −0,31, p ≤ 0,001) sont sévères.\n\n[ABSTRACT EN] To compare safety and efficacy of genicular artery embolization (GAE) using 100-300 µm permanent tris-acryl gelatin microspheres (TAGM) versus rapid-resorbable gelatin microspheres (RRGM) and to explore outcome by radiographic and MRI knee osteoarthritis (KOA) severity. In this prospective non-randomized study, patients with refractory KOA underwent GAE with TAGM or RRGM. Baseline osteoarthritis severity was graded on MRI using the MRI Osteoarthritis Knee Score. The Knee Injury and Osteoarthritis Outcome Score (KOOS) and Numeric Rating Scale (NRS) were assessed at 6 weeks and 3, 6 and 12 months. The primary endpoint was achievement of the minimal clinically important difference (MCID) in KOOS-Pain at any follow-up, tested for non-inferiority of RRGM. All 150 patients (mean age, 62 ± 7 years; 88 female; 75 per group) completed follow-up. MCID was achieved at any follow-up by 79% (118/150; 95%CI: 71, 85), with non-inferiority of RRGM (difference, - 2.7%; lower 95%CI, - 13.7%; margin, - 16%). At 12 months, MCID was sustained in 58% (87/150), without between-group differences (p > 0.99). At 12 months, median improvement (TAGM/RRGM) was greater with TAGM than RRGM for KOOS-Pain (16.7/13.9), Activities of Daily Living (14.6/8.7), Quality of Life (18.8/6.7) and NRS (- 3.0/-1.7; all p ≤ 0.05). Greater structural damage on MRI was associated with smaller KOOS-Pain improvement, most strongly for bone marrow lesions (ρ, - 0.31; p ≤ 0.001). Transient skin discoloration occurred in 67% (TAGM) and 24% (RRGM) of patients (p < 0.001). GAE with rapid-resorbable microspheres achieved cumulative pain response rates non-inferior to permanent microspheres. Outcome declined with increasing structural damage on MRI."
   },
   {
     "id": "pmid-43132918",
@@ -4679,6 +4887,100 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Recommandations actualisées de l'*American Society of Interventional Pain Physicians (ASIPP)* publiées dans *Pain Physician* (nov. 2026, IF 3,1 ; 40 experts, 15 recommandations validées à 100 % après 3 tours Delphi) : pour la majorité des gestes interventionnels de la douleur (infiltrations rachidiennes, facettaires, sacro-iliaques), **l'anesthésie locale seule ou une sédation minimale est suffisante et préférée** afin d'éviter de masquer une lésion nerveuse iatrogène lors du positionnement de l'aiguille. La **sédation modérée est admise sur nécessité médicale documentée pour la radiofréquence ablative et l'augmentation vertébrale**, avec monitorage standardisé (SpO₂, PA, ECG) et **capnographie quantitative obligatoire en sédation profonde/MAC/AG** (optionnelle en sédation modérée, non requise sous AL seule).\n\n[ABSTRACT EN] Sedation practices for interventional pain procedures vary widely across specialties, practice settings, and geographic regions, ranging from local anesthesia alone to moderate or deep sedation and monitored anesthesia care. Excessive sedation has been associated with masking of neural injury during needle placement, increased cost, and regulatory scrutiny. In contrast, inadequate attention to sedation and monitoring for appropriately selected patients carries its own safety risk. A dedicated, evidence-based, consensus-validated guideline specific to sedation practices in interventional pain management is needed to standardize practice. To develop evidence-based, consensus-validated guidelines, following American Society of Interventional Pain Physicians (ASIPP) methodology, addressing patient selection, fasting status, patient- and drug-related factors modifying sedation requirements, levels of sedation, choice and pharmacology of sedative-analgesic agents, and intraprocedural and postprocedural monitoring for adult patients undergoing interventional techniques for chronic pain. Structured scoping review of the literature with best evidence synthesis and development of evidence-based statements and recommendations, followed by a formal Delphi consensus process. The methodology conformed to ASIPP's established approach for guideline development, incorporating the Institute of Medicine's (National Academy of Medicine) criteria for trustworthy guidelines, a structured scoping literature search with PRISMA 2020-informed reporting, a modified Grading of Recommendations Assessment, Development, and Evaluation (GRADE)/Agency for Healthcare Research and Quality (AHRQ) evidence-grading framework, best evidence synthesis, and a multi-round Delphi survey among a multidisciplinary panel to achieve formal consensus on each statement and recommendation. The literature search, together with existing society statements and prior ASIPP guidance, including the 2019 ASIPP sedation/fasting guidelines and the sedation-specific recommendations of the Updated 2026 ASIPP Facet Joint Interventions Guidelines, informed evidence-based statements and recommendations addressing preprocedural patient assessment and fasting status, appropriate levels of sedation by procedure type, choice and dosing of sedative-analgesic agents, minimum monitoring standards, personnel and equipment requirements, and management of sedation-related adverse events. This update further situates the clinical evidence within the governing Medicare Administrative Contractor Local Coverage Determination (LCD) framework for facet joint, sacroiliac joint, and epidural interventions, which converge on a consistent standard restricting routine moderate/deep sedation, general anesthesia, and monitored anesthesia care for these procedures outside individually documented medical necessity, while permitting moderate sedation for radiofrequency ablation in individual cases with documented medical necessity. Comments are also provided on sedation practice for spinal cord stimulation, peripheral nerve stimulation, percutaneous vertebral augmentation, basivertebral nerve ablation, and minimally invasive spine surgery, for which coverage policy and clinical practice diverge more than for commonly performed spinal injections. The overall body of evidence specific to sedation in interventional pain management is dominated by observational studies, extrapolated evidence from procedural sedation in other specialties, and expert consensus, with few procedure-specific randomized controlled trials; evidence was accordingly graded predominantly as Level III/IV (fair to limited) to Level V (consensus-based) using the modified ASIPP grading scale, with isolated Level I/II evidence available for selected pharmacologic comparisons, monitoring modalities (e.g., capnography), and the ASIPP 2026 facet joint sedation recommendations. Fifteen statements and recommendations were developed by a faculty of 40 authors achieving 100% acceptance after 3 rounds. The evidence base is limited by the paucity of interventional-pain-procedure-specific randomized trials, heterogeneity in sedation practice and outcome reporting, reliance on evidence extrapolated from endoscopic, radiologic, and surgical procedural sedation literature. For the majority of interventional pain procedures, local anesthesia alone or minimal sedation is sufficient and preferred; moderate sedation or monitored anesthesia care should be reserved for selected patients and procedures based on documented medical necessity, with attention to the risk of masking neural injury. Continuous pulse oximetry, blood pressure, and cardiac rhythm monitoring should be standardized for patients receiving sedation; quantitative capnography should be used for deep sedation, monitored anesthesia care, and general anesthesia and may be considered for moderate sedation, but is not considered mandatory for local anesthesia alone or minimal sedation/anxiolysis, a position offered with the acknowledgment that capnography requirements remain genuinely contested among authorities."
+  },
+  {
+    "id": "pmid-43156603",
+    "type": "article-journal",
+    "title": "Effectiveness of basivertebral nerve ablation: A retrospective case series",
+    "container-title": "Interventional pain medicine",
+    "volume": "5",
+    "issue": "4",
+    "page": "100843",
+    "DOI": "10.1016/j.inpm.2026.100843",
+    "PMID": "43156603",
+    "PMCID": "PMC13844454",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43156603/",
+    "author": [
+      {
+        "family": "Chau",
+        "given": "J"
+      },
+      {
+        "family": "Fox",
+        "given": "S"
+      },
+      {
+        "family": "Thomas",
+        "given": "R"
+      },
+      {
+        "family": "Johnson",
+        "given": "M"
+      },
+      {
+        "family": "Smuck",
+        "given": "M"
+      },
+      {
+        "family": "Levin",
+        "given": "J"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Série rétrospective Open Access publiée dans *Interventional Pain Medicine* (déc. 2026, IF 1,8, PMC13844454) évaluant l'**efficacité en pratique courante de l'ablation du nerf basivertébral (BVNA)** chez **63 patients** traités dans un centre universitaire du rachis entre 2022 et 2025 : un **succès thérapeutique (réduction de la douleur ≥ 50 %)** est obtenu chez **61 % des patients à 2–4 semaines**, **62 % à 2–4 mois** et **59 % à ≥ 6 mois**. Seules **6 complications mineures** sont survenues, toutes **spontanément résolutives sous traitement conservateur**, confirmant la stabilité de l'effet antalgique et la sécurité de la BVNA hors essais randomisés.\n\n[ABSTRACT EN] Basivertebral nerve ablation (BVNA) is an effective treatment for vertebrogenic low back pain (vLBP). To evaluate (1) effectiveness of BVNA at 3 weeks, 3 months, and ≥6 months follow up and (2) BVNA-related complications. A retrospective chart review was conducted to identify patients who underwent a single BVNA between January 2022 and August 2025 at an academic spine center. Primary outcomes were the proportion of patients achieving treatment success, defined as ≥50% pain relief, at 3 weeks, 3 months, and ≥6 months. Data on BVNA-related complications was also collected. 63 patients were included in the analysis, with 61% experiencing a successful outcome at 2-4 weeks, 62% at 2-4 months, and 59% at ≥6 months. Six patients experienced BVNA-related complications, all of which were self-limited and treated conservatively. BVNA demonstrated substantial pain relief across short-, intermediate-, and long-term follow-up, with a low incidence of self-limited complications."
+  },
+  {
+    "id": "pmid-43116182",
+    "type": "article-journal",
+    "title": "Distribution of epiphyseal nutrient foramina in the proximal tibia: Implications for inferior knee joint denervation",
+    "container-title": "Interventional pain medicine",
+    "volume": "5",
+    "issue": "4",
+    "page": "100840",
+    "DOI": "10.1016/j.inpm.2026.100840",
+    "PMID": "43116182",
+    "PMCID": "PMC13818889",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43116182/",
+    "author": [
+      {
+        "family": "Nanji",
+        "given": "T"
+      },
+      {
+        "family": "Yu",
+        "given": "P"
+      },
+      {
+        "family": "Lee",
+        "given": "C"
+      },
+      {
+        "family": "McCormick",
+        "given": "ZL"
+      },
+      {
+        "family": "Loh",
+        "given": "E"
+      },
+      {
+        "family": "Tran",
+        "given": "J"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude ostéologique Open Access publiée dans *Interventional Pain Medicine* (déc. 2026, IF 1,8, PMC13818889) cartographiant sur **12 tibias proximaux** la distribution qualitative et quantitative des **foramens nourriciers épiphysaires** par lesquels cheminent les branches nerveuses extrinsèques assurant l'**innervation intrinsèque de l'os sous-chondral** : en **médial**, les foramens se concentrent près du condyle tibial (65,7 % dans les 2 premiers quarts : 27,6 % et 38,2 %) ; en **latéral**, ils siègent majoritairement **en arrière du tubercule de Gerdy et en avant de la facette fibulaire** (52,1 % dans le 2e quart et 29,2 % dans le 3e quart) ; en **antérieur**, en dedans du tubercule de Gerdy au-dessus de la tubérosité tibiale ; et en **postérieur**, au-dessus de la surface poplitée.\n\n[ABSTRACT EN] The concept of targeting the intrinsic innervation of the epiphyseal ends of the distal femur and proximal tibia has emerged as a strategy to improve chronic knee pain relief. Previous anatomical studies have reported that extrinsic innervation courses through epiphyseal nutrient foramina to supply intrinsic innervation to the subchondral bone. Currently, the distribution of epiphyseal nutrient foramina in the proximal tibia has not been analyzed. The objective of this osteological study was to assess the distribution of epiphyseal nutrient foramina in the proximal tibia to inform knee joint denervation strategies. A convenience sample of 12 bony tibiae was used in this study. The proximal end of each specimen was photographed to obtain standardized medial, lateral, anterior, and posterior views. The location and distribution of nutrient foramina were documented qualitatively and analyzed quantitatively. On the medial proximal tibia, epiphyseal nutrient foramina were mostly found in proximity to the tibial condyle. The distribution percentages of the foramina were 27.55%, 38.15%, 23.31%, and 10.99% in the first, second, third, and fourth quarters, respectively. Laterally, nutrient foramina were found posterior to Gerdy's tubercle and anterior to the articular surface of the fibula, with percentages of 16.53%, 52.12%, 29.21%, and 2.14%. On the anterior proximal tibia, nutrient foramina were found medial to Gerdy's tubercle and superior to the tibial tuberosity. The distribution percentages were 22.18%, 28.29%, 31.13%, and 18.40%. Posteriorly, nutrient foramina were found above the popliteal surface, with percentages of 17.26%, 33.06%, 22.57%, and 27.12%. The distribution of nutrient foramina in the proximal tibia was variable. Qualitative and quantitative investigation of this anatomy may provide foundational knowledge to optimize image-guided pain procedures."
   },
   {
     "id": "pmid-43013146",

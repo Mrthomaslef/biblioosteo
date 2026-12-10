@@ -204,6 +204,31 @@ KW  - JAAOS
 ER  - 
 
 TY  - JOUR
+TI  - Predictive value of VBQ, MFI, and SFT for symptomatic new vertebral fractures following OVCF surgery in elderly patients: A retrospective study
+AU  - Chen Z
+AU  - Zhang B
+AU  - Xu Y
+AU  - Tian X
+AU  - Liu W
+JO  - Journal of orthopaedic surgery (Hong Kong)
+PY  - 2026
+VL  - 34
+IS  - 3
+SP  - 10225536261515424
+DO  - 10.1177/10225536261515424
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude rétrospective publiée dans *Journal of Orthopaedic Surgery (Hong Kong)* (2026, IF 1,3) évaluant chez **358 patients âgés traités par vertébroplastie percutanée** (sur 456 patients OVCF dépistés) la valeur prédictive de 3 paramètres mesurables sur l'**IRM lombaire préopératoire** — le **score VBQ (Vertebral Bone Quality)**, l'**infiltration graisseuse musculaire paravertébrale (MFI)** et l'**épaisseur de graisse sous-cutanée (SFT)** — vis-à-vis des **nouvelles fractures vertébrales symptomatiques (S-NVF)** : la DMO (T-score) corrèle négativement avec VBQ et MFI et positivement avec SFT. Après ajustement multivarié (Cox), **un VBQ élevé, une MFI élevée et une SFT basse sont chacun indépendamment associés à une survenue plus précoce et plus fréquente de S-NVF**, sans interaction avec le sexe, le diabète, les antécédents fracturaires ou la fuite de ciment ; le **modèle combiné (VBQ + MFI + SFT)** surpasse chaque indicateur isolé et apporte une valeur prédictive incrémentale aux facteurs cliniques. | Points clés : Sur 358 patients âgés traités par vertébroplastie percutanée, les biomarqueurs IRM préopératoires VBQ (élevé), MFI paravertébrale (élevée) et SFT (basse) prédisent indépendamment les nouvelles fractures vertébrales symptomatiques. ; L'association reste robuste après ajustement et n'est pas modifiée par le sexe, le diabète, les antécédents fracturaires ni la présence d'une fuite de ciment. ; La combinaison VBQ + MFI + SFT surpasse chaque marqueur isolé et enrichit les modèles cliniques sans aucun examen supplémentaire hors IRM pré-procédurale. | Pratique Cochin : Directement exploitable sur l'IRM rachidienne pré-cimentoplastie (`cimento` HDJ Radio B) pour identifier dès la consultation les patients à haut risque de fracture vertébrale symptomatique secondaire et renforcer la prévention anti-ostéoporotique. || [ABSTRACT ORIGINAL - EN] ObjectiveTo retrospectively analyze the predictive value of vertebral bone quality (VBQ), muscle fat infiltration (MFI), and subcutaneous fat thickness (SFT) for symptomatic new vertebral fractures (S-NVFs) following surgery for osteoporotic vertebral compression fractures (OVCF) in elderly patients.MethodsInitially, 456 elderly OVCF patients undergoing percutaneous vertebroplasty were screened. After screening, 358 patients were ultimately included for analysis. Correlations of preoperative VBQ, MFI, and SFT with BMD (T-score) were assessed. Cox regression models were constructed to examine the relationship of preoperative VBQ, MFI, and SFT with postoperative S-NVFs. ROC curves were plotted and subgroup analysis was conducted.ResultsBMD (T-score) was correlated negatively with VBQ and MFI and positively with SFT. Following covariate adjustment, preoperative VBQ, MFI, and SFT remained independently associated with an increased risk of postoperative S-NVFs. The relationship of preoperative VBQ, MFI, and SFT with postoperative S-NVFs was not significantly modified by sex, diabetes, history of vertebral fractures, or bone cement leakage. Survival curves for patients with high VBQ and high MFI shifted leftward relative to those in the low groups, whereas the survival curve for the low SFT group shifted leftward compared with that for the high SFT group. For predicting postoperative S-NVFs in elderly OVCF patients, the combination model outperformed each single indicator, yielding incremental predictive value beyond clinical factors.ConclusionPreoperative VBQ, MFI, and SFT are independently linked to postoperative S-NVFs in elderly patients with OVCF and add incremental value to clinical models.
+N1  - PMID: 43154519 | PMCID:  | Catégorie: Cimentoplastie & Vissage Percutané du Bassin
+UR  - https://pubmed.ncbi.nlm.nih.gov/43154519/
+KW  - Vertébroplastie
+KW  - Cimentoplastie
+KW  - Fracture vertébrale
+KW  - Score VBQ
+KW  - Sarcopénie
+KW  - IRM rachis
+KW  - Pronostic
+ER  - 
+
+TY  - JOUR
 TI  - S53P4 Bioactive Glass Reconstruction of a Pediatric Distal Fibular Aneurysmal Bone Cyst Following Progression after Initial Doxycycline Sclerotherapy: A Case Report
 AU  - Saltzman C
 AU  - Duah KA
@@ -592,6 +617,57 @@ KW  - European Spine Journal
 ER  - 
 
 TY  - JOUR
+TI  - Standardized reporting of the rotator cuff (Society of Skeletal Radiology sponsored consensus paper)
+AU  - Kresse ME
+AU  - Gaetke-Udager K
+AU  - Atinga A
+AU  - Cantarelli T
+AU  - Fritz RC
+AU  - Isaac A
+AU  - Kumaravel M
+AU  - McGill KC
+AU  - Nazarian LN
+AU  - Tuite M
+AU  - Weaver JS
+AU  - Grogan BF
+AU  - Lau B
+AU  - Shultz C
+AU  - Taljanovic MS
+JO  - Skeletal radiology
+PY  - 2026
+DO  - 10.1007/s00256-026-05455-1
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Article de consensus officiel sponsorisé par le *Standards and Guidelines Committee* de la **Society of Skeletal Radiology (SSR)** publié dans *Skeletal Radiology* (déc. 2026, IF 1,9), élaboré par **12 radiologues ostéo-articulaires et 3 chirurgiens orthopédistes du sport** : face à la grande hétérogénéité des termes employés en IRM d'épaule, ce consensus définit et illustre l'**anatomie normale du footprint**, la **terminologie recommandée** pour décrire la **tendinopathie / dégénérescence tendineuse**, les **types et extensions de ruptures** (partielles, transfixiantes, délaminations, rétraction), l'**atrophie et l'infiltration graisseuse musculaires**, la **bursite**, ainsi que les **aspects normaux et pathologiques de la coiffe opérée**. | Points clés : Consensus officiel 2026 de la Society of Skeletal Radiology (12 radiologues MSK + 3 chirurgiens orthopédistes) visant à standardiser les comptes-rendus IRM de la coiffe des rotateurs. ; Uniformise la terminologie de l'anatomie du footprint, de la tendinopathie, des différents types de ruptures, de l'atrophie musculaire et de la bursite. ; Inclut un volet dédié à l'IRM de la coiffe post-opératoire (aspects normaux vs complications/re-ruptures) pour fluidifier la communication radio-chirurgicale. | Pratique Cochin : Référence terminologique officielle de la Society of Skeletal Radiology à intégrer directement dans nos comptes-rendus structurés d'IRM d'épaule et de suivi post-chirurgical de la coiffe des rotateurs en Radiologie B Cochin. || [ABSTRACT ORIGINAL - EN] To develop recommendations on standardized MRI reporting of rotator cuff findings. The Standards and Guidelines Committee of the Society of Skeletal Radiology (SSR) selected standardized magnetic resonance imaging (MRI) reporting of the rotator cuff as a consensus paper topic. All SSR members were invited to participate in this project, and 12 musculoskeletal radiologists were selected to form the consensus panel. The panel selected three sports orthopedic surgeons to join the group. This group reviewed published literature on the topic and gathered consensus opinion of the group, particularly in areas of inconsistent literature, to develop recommendations on standardized MRI reporting for rotator cuff pathology. The normal MRI appearance of the rotator cuff, including footprint anatomy, is defined, with illustrations provided. Through review of the literature and group consensus, recommendations for terminology describing tendon degeneration and tear types, muscle atrophy, and bursitis as well as the normal and abnormal post-operative rotator cuff were developed. Examples of pathology are shown through illustrations and clinical images. Shoulder MRI is a very commonly performed examination, with wide variation in terminology used to describe rotator cuff pathology. The authorship panel provides recommended terms to describe commonly encountered rotator cuff pathology, to improve both consistency in reporting and communication with referring clinicians.
+N1  - PMID: 43158863 | PMCID:  | Catégorie: Imagerie Ostéo-Articulaire Diagnostique & Suivi Post-Geste
+L1  - https://mrthomaslef.github.io/biblioosteo/pdfs/PMID_43158863.pdf
+UR  - https://pubmed.ncbi.nlm.nih.gov/43158863/
+KW  - IRM épaule
+KW  - Coiffe des rotateurs
+KW  - Compte-rendu structuré
+KW  - Consensus SSR
+KW  - Skeletal Radiology
+KW  - Imagerie MSK
+ER  - 
+
+TY  - JOUR
+TI  - From clinical question to monitored deployment: a narrative review and phased framework for radiologist-led deep-learning tools in musculoskeletal imaging
+AU  - Bahkani Y
+AU  - Cattani S
+AU  - de Maeseneer M
+JO  - Skeletal radiology
+PY  - 2026
+DO  - 10.1007/s00256-026-05463-1
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Revue narrative publiée dans *Skeletal Radiology* (déc. 2026, IF 1,9) proposant un **cadre pragmatique en 4 phases piloté par les radiologues** pour évaluer et déployer des outils de Deep Learning en imagerie MSK, à partir de la comparaison de **4 déploiements réussis** (détection opportuniste de fractures vertébrales au scanner reliée à un *Fracture Liaison Service*, âge osseux en essai randomisé multicentrique, détection de fractures sur radiographies d'urgences auditée post-déploiement, priorisation TDM des fractures cervicales) face à **4 échecs documentés** (détection de fracture vertébrale sans filière d'adressage aval, facteurs confondants en fracture de hanche, perte de performance externe en IRM du genou, sensibilité hétérogène inter-centres sur le rachis cervical). Le cadre — **1) Planifier, 2) Bâtir le socle de données, 3) Développer/évaluer, 4) Valider localement, déployer et monitorer** — est condensé en une checklist intégrant les exigences réglementaires UE, US et UK. | Points clés : Compare 4 déploiements réussis d'IA MSK (dont détection opportuniste de fractures vertébrales au TDM reliée à un FLS et triage des fractures) à 4 échecs réels (absence de filière aval, chute de performance externe en IRM genou). ; Les déploiements efficaces reposent sur 4 piliers : action clinique définie pour la sortie IA, validation en conditions réelles, supervision humaine conservée et monitoring post-déploiement. ; Fournit un cadre en 4 phases condensé en checklist opérationnelle intégrant la gouvernance réglementaire européenne, américaine et britannique. | Pratique Cochin : Feuille de route directement applicable en Radiologie B Cochin pour évaluer, valider localement et monitorer les outils d'IA MSK (détection opportuniste des fractures vertébrales au TDM reliée à la filière fracture/cimentoplastie, triage fractures, IRM genou). || [ABSTRACT ORIGINAL - EN] Deep-learning tools for musculoskeletal (MSK) imaging are commercially available, and radiologists are increasingly asked to evaluate, purchase, deploy or develop them, yet few tools have been followed from clinical question to monitored clinical use. In this narrative review we first describe four published deployments that reached routine use or a prospective trial: opportunistic vertebral fracture detection on computed tomography (CT) linked to a fracture liaison service, skeletal age assessment in a multicentre randomised trial, fracture detection on emergency radiographs audited after deployment, and prioritisation of cervical spine fractures on CT. We then compare them with published failures: a vertebral fracture deployment without a referral pathway, confounding in hip fracture detection, loss of performance on external data in knee magnetic resonance imaging and variable sensitivity of cervical spine fracture detection between institutions. The successful deployments shared a defined clinical action for the output, evaluation in the setting of use, retained human review and measurement of outcomes after go-live. From these cases we derive a four-phase framework (plan; build the data foundation; develop and evaluate; validate, deploy and monitor), condensed into a single checklist, with the governance required in European Union, United States and United Kingdom settings and the failure modes of each phase. A brief negative result from our department is included. Decisions about intended use, reference standard, data partitioning, local validation, routing of results and monitoring determine whether an MSK deep-learning tool is valid and useful, and they depend on clinical expertise.
+N1  - PMID: 43158867 | PMCID:  | Catégorie: Imagerie Ostéo-Articulaire Diagnostique & Suivi Post-Geste
+UR  - https://pubmed.ncbi.nlm.nih.gov/43158867/
+KW  - Intelligence artificielle
+KW  - Deep learning
+KW  - Imagerie MSK
+KW  - Fracture vertébrale
+KW  - Validation clinique
+KW  - Skeletal Radiology
+ER  - 
+
+TY  - JOUR
 TI  - Genicular nerve radiofrequency treatment for chronic knee osteoarthritis pain:a systematic review and meta-analysis of randomized controlled trials utilizing image guidance
 AU  - Peng YN
 AU  - Peng YH
@@ -811,6 +887,30 @@ KW  - Douleur hanche
 KW  - Douleur neuropathique
 KW  - Test anesthésique
 KW  - Open Access
+ER  - 
+
+TY  - JOUR
+TI  - Genicular Artery Embolization using Permanent versus Rapid Resorbable Gelatin Microspheres in Osteoarthritis Related Knee Pain
+AU  - Taheri Amin A
+AU  - Abu-Gharbieh L
+AU  - Krueselmann P
+AU  - Jannusch K
+AU  - Ziayee F
+AU  - Minko P
+JO  - Cardiovascular and interventional radiology
+PY  - 2026
+DO  - 10.1007/s00270-026-04711-0
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude prospective publiée dans *Cardiovascular and Interventional Radiology (CVIR)* (déc. 2026, IF 2,8) comparant chez **150 patients avec gonarthrose réfractaire** (âge moyen 62 ans, suivi complet 12 mois) l'embolisation des artères géniculées (GAE) par **microsphères permanentes tris-acryl gélatine 100–300 µm (TAGM, n = 75)** vs **microsphères de gélatine rapidement résorbables (RRGM, n = 75)** : la non-infériorité des RRGM est démontrée sur le taux cumulé de réponse cliniquement significative (**MCID KOOS-Pain atteint chez 79 % [118/150]**, différence −2,7 % ; **maintenu à 12 mois chez 58 % [87/150]** sans différence entre groupes, p > 0,99) avec **nettement moins de dyschromies cutanées transitoires sous RRGM (24 % vs 67 %, p < 0,001)**. À 12 mois, l'amplitude médiane d'amélioration reste toutefois supérieure sous TAGM (NRS −3,0 vs −1,7 ; KOOS-Pain +16,7 vs +13,9 ; p ≤ 0,05), et la réponse diminue lorsque les lésions structurales IRM (notamment l'œdème osseux sous-chondral MOAKS, ρ = −0,31, p ≤ 0,001) sont sévères. | Points clés : Cohorte prospective de 150 patients (75 TAGM vs 75 RRGM) suivis 12 mois : 79 % atteignent la MCID KOOS-Pain au cours du suivi et 58 % la maintiennent à 12 mois (non-infériorité RRGM confirmée). ; Les microsphères rapidement résorbables réduisent fortement la dyschromie cutanée transitoire (24 % vs 67 %, p < 0,001), tandis que les TAGM donnent une amélioration médiane plus marquée à 12 mois (NRS −3,0 vs −1,7 ; KOOS-Pain +16,7 vs +13,9). ; Plus les lésions structurales à l'IRM (en particulier l'œdème osseux sous-chondral MOAKS, ρ = −0,31, p ≤ 0,001) sont importantes, plus le bénéfice antalgique de la GAE est faible. | Pratique Cochin : Référence clé pour positionner l'embolisation des artères géniculées (GAE) en complément ou alternative de la radiofréquence / cryoneurolyse des nerfs géniculés (`rf_genic` à Cochin) dans la gonarthrose réfractaire, et sélectionner les patients sur l'IRM pré-thérapeutique. || [ABSTRACT ORIGINAL - EN] To compare safety and efficacy of genicular artery embolization (GAE) using 100-300 µm permanent tris-acryl gelatin microspheres (TAGM) versus rapid-resorbable gelatin microspheres (RRGM) and to explore outcome by radiographic and MRI knee osteoarthritis (KOA) severity. In this prospective non-randomized study, patients with refractory KOA underwent GAE with TAGM or RRGM. Baseline osteoarthritis severity was graded on MRI using the MRI Osteoarthritis Knee Score. The Knee Injury and Osteoarthritis Outcome Score (KOOS) and Numeric Rating Scale (NRS) were assessed at 6 weeks and 3, 6 and 12 months. The primary endpoint was achievement of the minimal clinically important difference (MCID) in KOOS-Pain at any follow-up, tested for non-inferiority of RRGM. All 150 patients (mean age, 62 ± 7 years; 88 female; 75 per group) completed follow-up. MCID was achieved at any follow-up by 79% (118/150; 95%CI: 71, 85), with non-inferiority of RRGM (difference, - 2.7%; lower 95%CI, - 13.7%; margin, - 16%). At 12 months, MCID was sustained in 58% (87/150), without between-group differences (p > 0.99). At 12 months, median improvement (TAGM/RRGM) was greater with TAGM than RRGM for KOOS-Pain (16.7/13.9), Activities of Daily Living (14.6/8.7), Quality of Life (18.8/6.7) and NRS (- 3.0/-1.7; all p ≤ 0.05). Greater structural damage on MRI was associated with smaller KOOS-Pain improvement, most strongly for bone marrow lesions (ρ, - 0.31; p ≤ 0.001). Transient skin discoloration occurred in 67% (TAGM) and 24% (RRGM) of patients (p < 0.001). GAE with rapid-resorbable microspheres achieved cumulative pain response rates non-inferior to permanent microspheres. Outcome declined with increasing structural damage on MRI.
+N1  - PMID: 43155208 | PMCID:  | Catégorie: Douleur & Neurolyse : Morton, Géniculés, Intercostaux & Clunéal
+L1  - https://mrthomaslef.github.io/biblioosteo/pdfs/PMID_43155208.pdf
+UR  - https://pubmed.ncbi.nlm.nih.gov/43155208/
+KW  - Embolisation artères géniculées
+KW  - GAE
+KW  - Gonarthrose
+KW  - Genou
+KW  - Microsphères résorbables
+KW  - IRM MOAKS
+KW  - CVIR
 ER  - 
 
 TY  - JOUR
@@ -2290,6 +2390,58 @@ KW  - Sécurité péri-procédurale
 KW  - Radiofréquence
 KW  - Cimentoplastie
 KW  - Pain Physician
+ER  - 
+
+TY  - JOUR
+TI  - Effectiveness of basivertebral nerve ablation: A retrospective case series
+AU  - Chau J
+AU  - Fox S
+AU  - Thomas R
+AU  - Johnson M
+AU  - Smuck M
+AU  - Levin J
+JO  - Interventional pain medicine
+PY  - 2026
+VL  - 5
+IS  - 4
+SP  - 100843
+DO  - 10.1016/j.inpm.2026.100843
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Série rétrospective Open Access publiée dans *Interventional Pain Medicine* (déc. 2026, IF 1,8, PMC13844454) évaluant l'**efficacité en pratique courante de l'ablation du nerf basivertébral (BVNA)** chez **63 patients** traités dans un centre universitaire du rachis entre 2022 et 2025 : un **succès thérapeutique (réduction de la douleur ≥ 50 %)** est obtenu chez **61 % des patients à 2–4 semaines**, **62 % à 2–4 mois** et **59 % à ≥ 6 mois**. Seules **6 complications mineures** sont survenues, toutes **spontanément résolutives sous traitement conservateur**, confirmant la stabilité de l'effet antalgique et la sécurité de la BVNA hors essais randomisés. | Points clés : En pratique universitaire courante (63 patients, 2022–2025), une seule procédure de BVNA permet ≥ 50 % de soulagement chez 61 % des patients à 2–4 semaines, 62 % à 2–4 mois et 59 % à ≥ 6 mois. ; Effet antalgique rapide (dès 3 semaines) et remarquablement stable au-delà de 6 mois. ; Excellent profil de sécurité : 6 complications mineures (9,5 %), toutes spontanément résolutives sous prise en charge conservatrice. | Pratique Cochin : Complète directement nos données de vie réelle sur l'ablation du nerf basivertébral (`rf_nerf` / `rf_os` rachis à Cochin) pour informer les patients sur le taux attendu de soulagement ≥ 50 % et le profil de tolérance en pratique courante. || [ABSTRACT ORIGINAL - EN] Basivertebral nerve ablation (BVNA) is an effective treatment for vertebrogenic low back pain (vLBP). To evaluate (1) effectiveness of BVNA at 3 weeks, 3 months, and ≥6 months follow up and (2) BVNA-related complications. A retrospective chart review was conducted to identify patients who underwent a single BVNA between January 2022 and August 2025 at an academic spine center. Primary outcomes were the proportion of patients achieving treatment success, defined as ≥50% pain relief, at 3 weeks, 3 months, and ≥6 months. Data on BVNA-related complications was also collected. 63 patients were included in the analysis, with 61% experiencing a successful outcome at 2-4 weeks, 62% at 2-4 months, and 59% at ≥6 months. Six patients experienced BVNA-related complications, all of which were self-limited and treated conservatively. BVNA demonstrated substantial pain relief across short-, intermediate-, and long-term follow-up, with a low incidence of self-limited complications.
+N1  - PMID: 43156603 | PMCID: PMC13844454 | Catégorie: Douleur & Neurolyse : Morton, Géniculés, Intercostaux & Clunéal
+UR  - https://pubmed.ncbi.nlm.nih.gov/43156603/
+KW  - Nerf basivertébral
+KW  - BVNA
+KW  - Lombalgie vertébrogénique
+KW  - Radiofréquence
+KW  - Rachis
+KW  - Vie réelle
+KW  - Open Access
+ER  - 
+
+TY  - JOUR
+TI  - Distribution of epiphyseal nutrient foramina in the proximal tibia: Implications for inferior knee joint denervation
+AU  - Nanji T
+AU  - Yu P
+AU  - Lee C
+AU  - McCormick ZL
+AU  - Loh E
+AU  - Tran J
+JO  - Interventional pain medicine
+PY  - 2026
+VL  - 5
+IS  - 4
+SP  - 100840
+DO  - 10.1016/j.inpm.2026.100840
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude ostéologique Open Access publiée dans *Interventional Pain Medicine* (déc. 2026, IF 1,8, PMC13818889) cartographiant sur **12 tibias proximaux** la distribution qualitative et quantitative des **foramens nourriciers épiphysaires** par lesquels cheminent les branches nerveuses extrinsèques assurant l'**innervation intrinsèque de l'os sous-chondral** : en **médial**, les foramens se concentrent près du condyle tibial (65,7 % dans les 2 premiers quarts : 27,6 % et 38,2 %) ; en **latéral**, ils siègent majoritairement **en arrière du tubercule de Gerdy et en avant de la facette fibulaire** (52,1 % dans le 2e quart et 29,2 % dans le 3e quart) ; en **antérieur**, en dedans du tubercule de Gerdy au-dessus de la tubérosité tibiale ; et en **postérieur**, au-dessus de la surface poplitée. | Points clés : Les branches nerveuses extrinsèques pénètrent l'os sous-chondral du tibia proximal via des foramens nourriciers épiphysaires dont la densité varie fortement selon les quadrants. ; Concentration maximale en médial près du condyle tibial (65,7 % sur les quarts 1–2) et en latéral en arrière du tubercule de Gerdy / en avant de la facette fibulaire (81,3 % sur les quarts 2–3). ; Base ostéologique utile pour affiner les cibles de radiofréquence ou cryoneurolyse géniculée inférieure (`rf_genic`) tout en préservant le nerf fibulaire commun. | Pratique Cochin : Repères anatomiques directement exploitables pour affiner le placement d'électrodes ou de cryosondes lors des neurolyses des nerfs géniculés inférieurs (`rf_genic` à Cochin) dans la gonarthrose chronique. || [ABSTRACT ORIGINAL - EN] The concept of targeting the intrinsic innervation of the epiphyseal ends of the distal femur and proximal tibia has emerged as a strategy to improve chronic knee pain relief. Previous anatomical studies have reported that extrinsic innervation courses through epiphyseal nutrient foramina to supply intrinsic innervation to the subchondral bone. Currently, the distribution of epiphyseal nutrient foramina in the proximal tibia has not been analyzed. The objective of this osteological study was to assess the distribution of epiphyseal nutrient foramina in the proximal tibia to inform knee joint denervation strategies. A convenience sample of 12 bony tibiae was used in this study. The proximal end of each specimen was photographed to obtain standardized medial, lateral, anterior, and posterior views. The location and distribution of nutrient foramina were documented qualitatively and analyzed quantitatively. On the medial proximal tibia, epiphyseal nutrient foramina were mostly found in proximity to the tibial condyle. The distribution percentages of the foramina were 27.55%, 38.15%, 23.31%, and 10.99% in the first, second, third, and fourth quarters, respectively. Laterally, nutrient foramina were found posterior to Gerdy's tubercle and anterior to the articular surface of the fibula, with percentages of 16.53%, 52.12%, 29.21%, and 2.14%. On the anterior proximal tibia, nutrient foramina were found medial to Gerdy's tubercle and superior to the tibial tuberosity. The distribution percentages were 22.18%, 28.29%, 31.13%, and 18.40%. Posteriorly, nutrient foramina were found above the popliteal surface, with percentages of 17.26%, 33.06%, 22.57%, and 27.12%. The distribution of nutrient foramina in the proximal tibia was variable. Qualitative and quantitative investigation of this anatomy may provide foundational knowledge to optimize image-guided pain procedures.
+N1  - PMID: 43116182 | PMCID: PMC13818889 | Catégorie: Douleur & Neurolyse : Morton, Géniculés, Intercostaux & Clunéal
+UR  - https://pubmed.ncbi.nlm.nih.gov/43116182/
+KW  - Nerfs géniculés
+KW  - Dénervation genou
+KW  - Radiofréquence géniculée
+KW  - Anatomie
+KW  - Tibia proximal
+KW  - Gonarthrose
+KW  - Open Access
 ER  - 
 
 TY  - JOUR
@@ -6792,6 +6944,7 @@ SP  - 106076
 DO  - 10.1016/j.jbspin.2026.106076
 AB  - [RÉSUMÉ CLINique COCHIN - FR] Mise au point de référence (*Joint Bone Spine*, mai 2026, IF 3,8) positionnant la radiologie interventionnelle (RI) comme le « 4e pilier » de l'oncologie osseuse aux côtés de la radiothérapie, de la chirurgie et des traitements systémiques : intégration proactive des biopsies guidées pour profilage moléculaire, de la stabilisation biomécanique hybride (vissage percutané + cimentoplastie) et de l'ablation thermique curative/palliative (cryoablation, RF, micro-ondes), avec analyse de l'effet immunomodulateur « vaccin in situ » et abscopal de la cryoablation combinée aux inhibiteurs de points de contrôle immunitaire (ICI). | Points clés : Consacre la radiologie interventionnelle comme le « 4e pilier » de l'oncologie musculosquelettique, passant du dernier recours palliatif au contrôle local précoce et curatif des oligométastases. ; La stabilisation hybride (vissage percutané + cimentoplastie) restaure immédiatement la résistance aux forces de torsion/cisaillement et de compression sans retarder les thérapies systémiques. ; Contrairement aux ablations hyperthermiques qui dénaturent les protéines, la cryoablation préserve les néo-antigènes tumoraux et agit comme un vaccin in situ potentiel en synergie avec l'immunothérapie. | Pratique Cochin : Synthèse française de référence (*Revue du Rhumatisme / Joint Bone Spine*) correspondant directement au parcours multidisciplinaire « Thermoablation + Vissage percutané / Ostéosynthèse cimentée des métastases osseuses » de l'Hôpital Cochin. || [ABSTRACT ORIGINAL - EN] The skeleton is a frequent site of metastatic spread, leading to skeletal-related events (SREs) such as pathological fractures, spinal cord compression, and refractory pain that profoundly impact patient survival and quality of life. Traditionally managed by a triad of radiotherapy, surgery, and systemic treatments, the landscape of bone metastasis care has undergone a major paradigm shift. Interventional radiology (IR) has emerged as the "fourth pillar" of oncology, evolving from a palliative last-resort tool into a proactive specialty integrated into precision medicine and multidisciplinary decision-making. Through high-resolution image guidance, IR provides critical diagnostic tissue sampling for molecular profiling, immediate mechanical reinforcement via hybrid stabilization - combining percutaneous osteosynthesis and cementoplasty - and local tumor control through thermal ablation and cryoablation. Beyond its mechanical and local effects, an emerging body of research highlights the immunomodulatory potential of cryoablation and thermablation technics. IR-induced tumor necrosis may act as a potent "in situ" vaccine, releasing tumor-associated antigens and damage-associated molecular patterns that could trigger a systemic abscopal effect, especially when synergistic with immune checkpoint inhibitors. This review details the state-of-the-art IR techniques, from devascularization via embolization to advanced cryoablation, emphasizing their strategic integration into modern care pathways. It highlights the transition from simple symptom management to aggressive, curative-intent strategies in the era of personalized oncology, where IR serves as a bridge between conservative medical therapy and invasive surgical intervention.
 N1  - PMID: 42128267 | PMCID:  | Catégorie: Ablation Percutanée Tumorale : Standards, Endométriome & Oncologie
+L1  - https://mrthomaslef.github.io/biblioosteo/pdfs/PMID_42128267.pdf
 UR  - https://pubmed.ncbi.nlm.nih.gov/42128267/
 KW  - Métastases osseuses
 KW  - Cryoablation
