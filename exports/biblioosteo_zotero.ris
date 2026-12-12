@@ -142,6 +142,7 @@ SP  - 1465-1473
 DO  - 10.1302/2046-3758.1512.BJR-2026-0168.R2
 AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude publiée dans *Bone & Joint Research* (déc. 2026, IF 4,7) combinant une cohorte clinique de **97 patients traités par cyphoplastie percutanée (PKP)** pour fracture ostéoporotique monosegmentaire (suivi 1 an) et une **modélisation par éléments finis** : la présence d'une **fente intra-ciment** sur les clichés post-opératoires immédiats est **indépendamment associée à une récidive de la déformation cyphotique à 1 an** (**B = +2,457°**, IC95 % 0,859–4,054 ; p = 0,003 ; **B = +3,351°**, p < 0,001 en analyse de sensibilité). Les simulations biomécaniques montrent qu'une fente intra-ciment génère des **concentrations de contraintes dépassant la limite élastique de l'os spongieux ostéoporotique adjacent** en flexion, inclinaison latérale et rotation axiale. | Points clés : Sur 97 patients suivis 1 an après cyphoplastie percutanée, la présence d'une fente intra-ciment post-opératoire est indépendamment associée à une progression de la cyphose (+2,46° ajusté, p = 0,003 ; +3,35°, p < 0,001 en analyse de sensibilité). ; La modélisation par éléments finis confirme des pics de contraintes supraphysiologiques dépassant le seuil de rupture de l'os spongieux ostéoporotique adjacent en flexion, inclinaison latérale et rotation axiale. ; Cible technique immédiate au bloc de RI : obtenir un remplissage de PMMA continu, homogène et bien ancré aux travées sans clivage intra-ciment. | Pratique Cochin : Directement utile pour optimiser le remplissage de ciment PMMA en cyphoplastie/cimentoplastie vertébrale (`cimento` HDJ Radio B) et identifier dès la radiographie post-opératoire les patients à risque de perte de correction. || [ABSTRACT ORIGINAL - EN] Restoring vertebral alignment is a primary goal of percutaneous kyphoplasty (PKP) for osteoporotic vertebral compression fractures (OVCFs). Recurrent kyphotic deformity can impede functional recovery; intra-cement clefts are frequently observed postoperatively. Given the substantial stiffness mismatch between bone cement and osteoporotic cancellous bone, such clefts may biomechanically promote bone failure. This study investigates the impact of intra-cement clefts on kyphotic recurrence and its underlying biomechanical mechanisms. Clinical data from 97 patients with acute single segment OVCF who underwent PKP between January 2022 and December 2024 were reviewed. Intra-cement clefts was assessed on immediate postoperative radiographs. Kyphosis recurrence was defined as an increase in the kyphotic angle measured on lateral radiographs obtained immediately postoperatively and at the one-year follow-up. Linear regression with prespecified covariate adjustment, model diagnostics, HC3 robust standard errors, and a sensitivity analysis excluding influential observations was used to assess the independent association between intra-cement cleft status and kyphosis progression. Furthermore, validated finite element models were constructed, simulating PKP with and without intra-cement clefts of varying sizes. Stress distributions within the cancellous bone were calculated under multiple physiological loading conditions. The presence of an intra-cement cleft was independently associated with greater kyphosis progression after adjustment for all prespecified covariates (B = 2.457° (95% CI 0.859 to 4.054); p = 0.003), and the association remained significant using HC3 robust standard errors (95% CI 0.526 to 4.388; p = 0.013) and after excluding high-influence observations (B = 3.351° (95% CI 1.992 to 4.711); p < 0.001). This finding was corroborated by biomechanical simulations, which revealed that stress concentrations in the cancellous bone adjacent to the cleft exceeded the yield strength of osteoporotic bone under flexion, lateral bending, and axial rotation. The intra-cement cleft contributes to kyphotic deformity recurrence in PKP-treated OVCF patients by inducing supraphysiological stress concentration in the adjacent cancellous bone, thereby precipitating loss of correction.
 N1  - PMID: 43144713 | PMCID:  | Catégorie: Cimentoplastie & Vissage Percutané du Bassin
+L1  - https://mrthomaslef.github.io/biblioosteo/pdfs/PMID_43144713.pdf
 UR  - https://pubmed.ncbi.nlm.nih.gov/43144713/
 KW  - Cyphoplastie
 KW  - Cimentoplastie
@@ -229,6 +230,33 @@ KW  - Pronostic
 ER  - 
 
 TY  - JOUR
+TI  - The frail-paraspinal myosteatosis phenotype: a combined frailty and paraspinal muscle model for predicting 5-year outcomes after vertebroplasty
+AU  - Zhang Q
+AU  - Wu Y
+AU  - Fan Y
+AU  - Wang J
+AU  - Lai Y
+AU  - Guo R
+AU  - Tong S
+AU  - Fan X
+AU  - Zhang Q
+AU  - Xu X
+JO  - European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society
+PY  - 2026
+DO  - 10.1007/s00586-026-10513-2
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Cohorte bicentrique publiée dans *European Spine Journal* (déc. 2026, IF 2,6) suivant **536 patients âgés sur 5 ans après vertébroplastie percutanée (PVP)** pour évaluer l'impact combiné de la **fragilité clinique (mFI-5)** et de l'**infiltration graisseuse musculaire paravertébrale (FI)** : trois trajectoires douloureuses à 5 ans émergent (amélioration rapide durable **40,5 %**, amélioration lente avec douleur résiduelle **36,6 %**, douleur sévère persistante **22,9 %**). Le **phénotype « fragilité + myostéatose paravertébrale » (fragile + FI ≥ 25 %)** multiplie significativement le risque de **douleur sévère persistante (OR = 5,21, IC95 % 2,65–10,23)**, de **fracture vertébrale adjacente (HR = 3,41, IC95 % 2,02–5,77)** et de **mortalité toutes causes à 5 ans (HR = 2,92, IC95 % 1,96–4,35)** ; la qualité musculaire paravertébrale explique statistiquement **53,4 %** de l'effet de la fragilité sur le risque de fracture adjacente (nomogramme Fine-Gray C-index 0,74 ; XGBoost AUC 0,91 en validation interne). | Points clés : Sur 536 patients âgés suivis 5 ans après vertébroplastie, 40,5 % obtiennent une amélioration rapide durable, 36,6 % une amélioration lente et 22,9 % gardent une douleur sévère persistante. ; Le phénotype fragilité (mFI-5) + myostéatose paravertébrale (FI ≥ 25 %) majore massivement les risques de douleur persistante (OR 5,21), de fracture adjacente (HR 3,41) et de mortalité à 5 ans (HR 2,92). ; La myostéatose paravertébrale explique statistiquement 53,4 % du sur-risque fracturaire lié à la fragilité, offrant une cible concrète de réhabilitation post-cimentoplastie. | Pratique Cochin : Outil pronostique directement applicable en consultation pré-cimentoplastie (`cimento` HDJ Radio B) : l'association fragilité clinique (mFI-5) + infiltration graisseuse musculaire paravertébrale ≥ 25 % en IRM identifie un sous-groupe à très haut risque de douleur persistante (OR 5,2) et de fracture adjacente (HR 3,4) à 5 ans. || [ABSTRACT ORIGINAL - EN] To explore whether combined assessment of the modified Frailty Index‑5 (mFI‑5) and paraspinal muscle fat infiltration (FI) identifies a frail‑paraspinal myosteatosis phenotype predictive of 5‑year pain trajectories, adjacent vertebral fractures (AVF), and all‑cause mortality after vertebroplasty, and to perform an exploratory mediation analysis quantifying the proportion of the frailty‑AVF association statistically explained by paraspinal muscle quality. A total of 536 elderly patients undergoing percutaneous vertebroplasty (PVP) were enrolled from two spine centres. Latent class growth modelling identified 5‑year pain trajectories. Cox regression and Fine-Gray competing‑risk models analysed predictors of AVF and all‑cause mortality. An exploratory mediation analysis, explicitly acknowledging the cross‑sectional nature of exposure and mediator measurement, was performed to decompose the frailty‑AVF association. LASSO‑selected features were used to build an XGBoost model and a Fine-Gray competing-risk nomogram, with SHAP analysis applied for model interpretation. Model performance was assessed via a held-out test set and internal bootstrap validation. Three 5‑year pain trajectories were identified: rapid sustained improvement (40.5%), slow improvement with residual pain (36.6%), and persistent severe pain (22.9%). The frail-paraspinal myosteatosis phenotype (frail + FI ≥ 25%) was associated with substantially higher risks of persistent pain (OR 5.21, 95% CI 2.65-10.23), AVF (HR 3.41, 95% CI 2.02-5.77), and 5‑year mortality (HR 2.92, 95% CI 1.96-4.35). Paraspinal muscle quality statistically explained 53.4% (95% CI 38.2-68.6%) of the frailty-associated AVF risk on the log-HR scale. Concurrent low BMD and high FI further increased AVF risk. In internal validation, the XGBoost model achieved an apparent AUC of 0.91 (95% CI 0.86-0.94), while the Fine-Gray nomogram yielded a corrected C-index of 0.74 (95% CI 0.70-0.78); DeLong's test on paired predictions from the same untouched 30% test set showed a statistically significant difference (P = 0.03). Pending external validation, the simpler nomogram remains a transparent option for clinical use, but the XGBoost model may offer higher discrimination at the cost of interpretability. Preoperative combined assessment of mFI‑5 frailty and paraspinal FI defines a high‑risk phenotype that is associated with 5-year pain, refracture, and mortality. The 5-year pain trajectories are survivor-conditioned and may underestimate the true pain burden in the full inception cohort. The internally validated nomogram enables bedside risk stratification, while the exploratory mediation analysis suggests muscle quality as a potential target for prehabilitation. These findings support integrating frailty and paraspinal muscle assessment into routine preoperative evaluation for individualized risk management.
+N1  - PMID: 43170969 | PMCID:  | Catégorie: Cimentoplastie & Vissage Percutané du Bassin
+UR  - https://pubmed.ncbi.nlm.nih.gov/43170969/
+KW  - Vertébroplastie
+KW  - Cimentoplastie
+KW  - Myostéatose
+KW  - Fragilité
+KW  - Fracture adjacente
+KW  - Suivi 5 ans
+KW  - European Spine Journal
+ER  - 
+
+TY  - JOUR
 TI  - S53P4 Bioactive Glass Reconstruction of a Pediatric Distal Fibular Aneurysmal Bone Cyst Following Progression after Initial Doxycycline Sclerotherapy: A Case Report
 AU  - Saltzman C
 AU  - Duah KA
@@ -278,6 +306,46 @@ KW  - Open Access
 ER  - 
 
 TY  - JOUR
+TI  - Clinical outcomes and patterns of failure following definitive radiotherapy and regional hyperthermia in unresectable soft tissue sarcoma: a retrospective cohort analysis
+AU  - Zuber RL
+AU  - Di Gioia D
+AU  - Burkhard-Meier A
+AU  - Jurinovic V
+AU  - Hoberger M
+AU  - Völkl M
+AU  - Güler SE
+AU  - Albertsmeier M
+AU  - Klein A
+AU  - Dürr HR
+AU  - Mansoorian S
+AU  - Schmidt-Hegemann NS
+AU  - Rogowski P
+AU  - Knösel T
+AU  - Kunz WG
+AU  - Stutz E
+AU  - von Bergwelt-Baildon M
+AU  - Belka C
+AU  - Lindner LH
+AU  - Berclaz LM
+JO  - Radiation oncology (London, England)
+PY  - 2026
+VL  - 21
+IS  - 1
+DO  - 10.1186/s13014-026-02971-1
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Cohorte rétrospective Open Access publiée dans *Radiation Oncology* (déc. 2026, IF 3,6, PMC13853784) évaluant **42 patients présentant un sarcome des parties molles (STS) non résécable** traités par **radiothérapie définitive (dose médiane 60,0 Gy) combinée à une hyperthermie régionale bi-hebdomadaire (médiane 8,3 séances)**, avec ou sans ifosfamide à dose réduite : la faisabilité est élevée (**93 % complètent la RT, 90 % l'hyperthermie**), avec **14 % de toxicités radiques tardives ≥ grade 2**. Le **taux de contrôle local (DCR locale) atteint 79 %** (ORR 22 %, DCR globale 75 %), avec des médianes de **LPFS de 21,6 mois**, **OS de 31,2 mois** et **DMFS de 13,2 mois**. La progression à distance dépasse la récidive locale au cours du suivi, la maladie métastatique initiale est un facteur pronostique péjoratif indépendant (OS HR 3,63, p = 0,0054), et l'ajout d'ifosfamide à dose réduite n'apporte aucun bénéfice significatif sur LPFS, OS ou DMFS. | Points clés : Chez 42 patients atteints de sarcome des parties molles non résécable, l'association RT définitive (60 Gy) + hyperthermie régionale obtient 79 % de contrôle local (LPFS médiane 21,6 mois ; OS 31,2 mois). ; Bonne faisabilité (90–93 %) et toxicité radique tardive ≥ grade 2 modérée (14 %) ; l'ajout d'ifosfamide radiosensibilisant à dose réduite n'améliore aucun critère de survie. ; La progression métastatique à distance (DMFS 13,2 mois) demeure le principal mode d'échec, soulignant l'importance de la sélection multidisciplinaire en RCP Sarcomes. | Pratique Cochin : Référence utile en RCP Sarcomes (Cochin) pour situer les résultats du contrôle local non chirurgical (RT définitive + hyperthermie régionale) face aux indications de cryoablation percutanée ou d'électrochimiothérapie des récidives de sarcomes des parties molles. || [ABSTRACT ORIGINAL - EN] Definitive radiotherapy (defRT) combined with regional hyperthermia (RHT) is a promising approach to improve local tumor control in unresectable soft tissue sarcoma (STS). Multimodal strategies incorporating defRT, RHT, and ifosfamide-based chemotherapy (CT) have shown encouraging results in small studies but lack validation in larger cohorts. We retrospectively analyzed 42 patients with unresectable STS treated with defRT plus RHT, with or without concurrent dose-reduced ifosfamide CT as a radiosensitizer. Endpoints included feasibility, toxicity, and survival outcomes such as local progression-free survival (LPFS), overall survival (OS) and distant metastasis-free survival (DMFS). Treatment response (overall response rate [ORR], disease control rate [DCR]) was assessed according to RECIST v1.1. Median RT dose was 60.0 Gy [38.5-117.04]. RHT was administered twice weekly (median 8.3 sessions [1-14]). Treatment feasibility was high: 93% of patients completed RT, and RHT was completed in 90% discontinued in 10%. Late radiation-related toxicities ≥ grade 2 occurred in 14% of patients. Median LPFS, OS and DMFS were 21.6, 31.2 and 13.2, months, respectively. ORR was 22%, while overall and local DCR were 75% and 79%. Metastatic disease at treatment initiation was an independent adverse factor for LPFS (HR 2.24, p = 0.063), OS (HR 3.63, p = 0.0054) and DMFS (HR 3.63, p = 0.0023). Distant progression exceeded local failure over time. The addition of dose-reduced ifosfamide CT was not significantly associated with a benefit for LPFS, OS as well as DMFS. DefRT combined with RHT is a feasible treatment approach with durable local control and encouraging survival in unresectable STS. The addition of dose-reduced ifosfamide CT did not confer a survival benefit. Not applicable.
+N1  - PMID: 43167889 | PMCID: PMC13853784 | Catégorie: Cryoablation des Tumeurs Desmoïdes & Parties Molles
+L1  - https://mrthomaslef.github.io/biblioosteo/pdfs/PMID_43167889.pdf
+UR  - https://pubmed.ncbi.nlm.nih.gov/43167889/
+KW  - Sarcome parties molles
+KW  - Hyperthermie
+KW  - Radiothérapie
+KW  - Tumeur non résécable
+KW  - RCP Sarcomes
+KW  - Contrôle local
+KW  - Open Access
+ER  - 
+
+TY  - JOUR
 TI  - Concordance of Microbiological and Histopathological Examination of Bone Biopsies in Diagnosing Diabetic Foot Osteomyelitis, a Systematic Review
 AU  - Kadiri L
 AU  - Maher A
@@ -320,6 +388,35 @@ KW  - Méthylation ADN
 KW  - ctDNA
 KW  - Imagerie quantitative
 KW  - RCP Sarcomes
+ER  - 
+
+TY  - JOUR
+TI  - A rare case of distal femoral metastasis mimicking osteoarticular infection, revealing lung adenocarcinoma: Case report and literature review
+AU  - Chaouche I
+AU  - Ouazzani H
+AU  - Akammar A
+AU  - Bouardi N
+AU  - Haloua M
+AU  - Lamrani MA
+AU  - Boubbou M
+AU  - Maaroufi M
+AU  - Alami B
+JO  - Radiology case reports
+PY  - 2026
+VL  - 22
+IS  - 1-2
+SP  - 79-85
+DO  - 10.1016/j.radcr.2026.11.023
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Cas clinique Open Access publié dans *Radiology Case Reports* (2027/2026, IF 1,0, PMC13854355) illustrant une **métastase osseuse du fémur distal révélant un adénocarcinome pulmonaire occulte** chez une femme de 45 ans, initialement prise pendant **3 mois pour une infection ostéo-articulaire** (œdème médullaire des condyles fémoraux, infiltration péri-articulaire et épanchement sur échographie et IRM initiale ; ponctions articulaires répétées et GeneXpert négatifs ; échec de 15 jours d'antibiothérapie empirique). Une IRM de contrôle mettant en évidence une lésion infiltrative agressive avec irrégularité corticale et érosion articulaire a conduit à une **biopsie osseuse guidée par TDM**, posant le diagnostic d'adénocarcinome pulmonaire métastatique (IHC CK19+, Napsin A+, TTF-1+) et identifiant une **délétion EGFR exon 19** permettant l'initiation rapide d'une thérapie ciblée (géfitinib + acide zolédronique). | Points clés : Une métastase juxta-articulaire du fémur distal peut mimer pendant plusieurs mois une arthrite septique (œdème condylien, épanchement, infiltration péri-articulaire). ; Des ponctions articulaires répétées négatives et l'échec d'une antibiothérapie empirique doivent déclencher sans délai une IRM dédiée et une biopsie osseuse guidée par TDM. ; La biopsie osseuse TDM fournit à la fois le diagnostic d'origine (IHC TTF-1/Napsin A) et le tissu indispensable au génotypage tumoral actionnable (délétion EGFR exon 19). | Pratique Cochin : Illustration clinique directe d'un piège fréquent de nos demandes de ponction/biopsie ostéo-articulaire (`biopsie_os` / `ponction` à Cochin) : devant une mono-arthrite / ostéopathie traînante à ponctions microbiologiques négatives sous antibiotiques, passer sans délai à la biopsie osseuse guidée par TDM avec envoi histologique + moléculaire. || [ABSTRACT ORIGINAL - EN] Metastatic involvement of the knee as the first manifestation of an occult lung cancer is rare and may closely mimic osteoarticular infection. We report a 45-year-old woman with right knee pain and swelling that progressed over approximately 3 months. Ultrasound and initial MRI showed periarticular infiltration, marrow oedema of the femoral condyles and joint effusion, suggesting osteoarticular infection or inflammatory arthritis. Repeated joint aspirations and microbiological tests, including GeneXpert, were negative, and 15 days of empirical antibiotic therapy produced no improvement. Repeat MRI at a tertiary center showed an infiltrative distal femoral lesion with cortical irregularity, erosion of the articular surfaces, patellar involvement, soft-tissue infiltration and heterogeneous enhancement. CT-guided bone biopsy with immunohistochemistry (CK19, Napsin A and TTF-1 positive; GATA3 and thyroglobulin negative) confirmed metastatic adenocarcinoma of pulmonary origin. Staging CT and FDG PET/CT showed a 52-mm right upper-lobe mass infiltrating the fissure and the upper-lobe bronchus, mediastinal and hilar lymph nodes, bilateral pulmonary nodules and multiple bone metastases (cT3 N2a M1c1, TNM ninth edition), with no other suspicious primary focus. An EGFR exon 19 deletion was identified and first-line gefitinib with zoledronic acid was started, with a favorable clinical response; however, a vascular complication related to implantable port placement and pulmonary embolism led to death about 2 months after treatment initiation, before any response-evaluation imaging. Persistent symptoms, repeatedly negative microbiology and aggressive imaging features should prompt early image-guided biopsy.
+N1  - PMID: 43169541 | PMCID: PMC13854355 | Catégorie: Biopsies Ostéo-Articulaires, Synoviales & Sarcomes
+UR  - https://pubmed.ncbi.nlm.nih.gov/43169541/
+KW  - Biopsie osseuse
+KW  - Guidage TDM
+KW  - Métastase osseuse
+KW  - Arthrite septique
+KW  - Piège diagnostique
+KW  - EGFR
+KW  - Open Access
 ER  - 
 
 TY  - JOUR
@@ -1009,6 +1106,29 @@ KW  - Hernie discale
 KW  - Pronostic
 KW  - Rachis lombaire
 KW  - European Spine Journal
+ER  - 
+
+TY  - JOUR
+TI  - Peering beneath the waterline: using opportunistic imaging to detect subclinical hematoma formation following peripheral nerve blocks
+AU  - Fink A
+AU  - Bhalla PI
+AU  - Bentov I
+AU  - Halliday P
+AU  - Powelson EB
+AU  - Walters AM
+JO  - Regional anesthesia and pain medicine
+PY  - 2026
+DO  - 10.1136/rapm-2026-108084
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude rétrospective majeure publiée dans *Regional Anesthesia & Pain Medicine* (déc. 2026, IF 5,1) croisant **17 248 blocs nerveux périphériques (PNB)** — dont **18 % (3 056) réalisés chez des patients anticoagulés** selon les fenêtres ASRA/ESRA — avec **745 scanners ou IRM opportunistes** couvrant la région du bloc dans les 30 jours (259 anticoagulés, 486 non anticoagulés) : après relecture séquentielle et adjudication par un radiologue senior, **aucun hématome avéré imputable au bloc** n'est retrouvé (un seul cas chez un patient non anticoagulé jugé peu probable car trajet d'aiguille intact sans sang périphérique). La borne supérieure de l'IC à 95 % (UCL) du risque d'hématome infraclinique est de **0,75 % au total**, **1,14 % chez les non anticoagulés** et **1,41 % chez les patients anticoagulés** (1,49 % en anticoagulation prophylactique ; puissance insuffisante pour isoler l'anticoagulation thérapeutique sur blocs profonds non compressibles). | Points clés : Sur 17 248 blocs nerveux périphériques (18 % sous anticoagulants ASRA/ESRA) et 745 TDM/IRM opportunistes dans les 30 jours, aucun hématome certain attribuable au bloc n'a été identifié. ; Borne supérieure IC95 % du risque d'hématome infraclinique : 0,75 % global, 1,14 % sans anticoagulant et 1,41 % sous anticoagulants (1,49 % en prophylactique). ; Confirme l'excellente tolérance hémorragique des blocs périphériques courants, tout en rappelant la limite de puissance pour les blocs profonds non compressibles sous anticoagulation curative. | Pratique Cochin : Données de sécurité rassurantes de premier plan pour nos blocs tests anesthésiques (`test_anesth`) et neurolyses périphériques superficielles/compressibles (`cryo_neuro` / `rf_nerf`) chez les patients sous anticoagulation (gestion `ANTICOAG_PROCEDURES` à Cochin). || [ABSTRACT ORIGINAL - EN] Peripheral nerve blocks (PNBs) are increasingly performed in patients who are anticoagulated for chronic conditions or venous thromboembolism prophylaxis, raising concern for block-site bleeding. Reported incidence of post-PNB hematoma is less than 1%, but prior studies are limited and rely on hematomas apparent on clinical exam. We hypothesized that clinically evident hematomas represent only a subset of all hematomas occurring after PNBs, that subclinical hematomas identifiable on imaging are more common, and that they occur more frequently in anticoagulated patients. In this single-center, retrospective study (University of Washington IRB 00008464; consent waived), patients receiving PNBs at Harborview Medical Center between January 14, 2014, and June 13, 2023 were identified from the Regional Anesthesia Registry and linked to CT and MRI scans performed within 30 days after block placement and to medication administration records. Only opportunistic imaging (obtained for reasons unrelated to the block) that captured the block's anatomical region was used. Anticoagulation status at the time of the block was defined by ASRA/ESRA (American Society of Regional Anesthesia/European Society of Regional Anesthesia) therapeutic window criteria. Radiology reports were text-searched for hematoma and screened sequentially by a research assistant, a senior anesthesia resident, and two regional anesthesiologists, with an attending radiologist adjudicating discordant or plausible cases. Hematoma occurrence and 95% upper confidence limits (UCL) were calculated using the Clopper-Pearson exact method. Of 17 248 PNBs placed, 18% (n=3056) were in anticoagulated patients and 82% (n=14 192) in non-anticoagulated patients. Postblock imaging covering the block region was available for 745 blocks (4.3%): 259 in anticoagulated, and 486 in non-anticoagulated patients. Among these 745 scans, 466 reports mentioned "hematoma; sequential review excluded 465 as unrelated to the block, leaving a single hematoma in a non-anticoagulated patient deemed only possibly attributable to the PNB (the attending panel considered causation unlikely, as an intact needle tract without surrounding blood was visualized). The 95% UCL for block-site hematoma was 0.75% overall, 1.14% in non-anticoagulated patients, 1.41% in anticoagulated patients, and 1.49% in prophylactically anticoagulated patients; the study was underpowered to estimate the UCL for therapeutically anticoagulated patients. Using opportunistic CT and MRI, the occurrence of subclinical post-PNB hematoma was not higher than previously reported rates of clinically apparent hematoma, and did not materially differ between anticoagulated and non-anticoagulated patients. These findings did not support the hypothesis that subclinical hematomas are common or driven by anticoagulation. Limitations include the retrospective single-center design, potential underdetection on imaging not obtained to assess for hematoma, selection biases from a level 1 trauma center, few deep/non-compressible blocks, and predominance of chest/abdomen/pelvis imaging.
+N1  - PMID: 43172885 | PMCID:  | Catégorie: Douleur & Neurolyse : Morton, Géniculés, Intercostaux & Clunéal
+UR  - https://pubmed.ncbi.nlm.nih.gov/43172885/
+KW  - Bloc nerveux
+KW  - Anticoagulants
+KW  - Hématome
+KW  - Sécurité
+KW  - ASRA/ESRA
+KW  - Imagerie opportuniste
+KW  - Reg Anesth Pain Med
 ER  - 
 
 TY  - JOUR

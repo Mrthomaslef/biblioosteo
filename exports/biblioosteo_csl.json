@@ -483,6 +483,69 @@
     "abstract": "[SYNTHÈSE FR] Étude rétrospective publiée dans *Journal of Orthopaedic Surgery (Hong Kong)* (2026, IF 1,3) évaluant chez **358 patients âgés traités par vertébroplastie percutanée** (sur 456 patients OVCF dépistés) la valeur prédictive de 3 paramètres mesurables sur l'**IRM lombaire préopératoire** — le **score VBQ (Vertebral Bone Quality)**, l'**infiltration graisseuse musculaire paravertébrale (MFI)** et l'**épaisseur de graisse sous-cutanée (SFT)** — vis-à-vis des **nouvelles fractures vertébrales symptomatiques (S-NVF)** : la DMO (T-score) corrèle négativement avec VBQ et MFI et positivement avec SFT. Après ajustement multivarié (Cox), **un VBQ élevé, une MFI élevée et une SFT basse sont chacun indépendamment associés à une survenue plus précoce et plus fréquente de S-NVF**, sans interaction avec le sexe, le diabète, les antécédents fracturaires ou la fuite de ciment ; le **modèle combiné (VBQ + MFI + SFT)** surpasse chaque indicateur isolé et apporte une valeur prédictive incrémentale aux facteurs cliniques.\n\n[ABSTRACT EN] ObjectiveTo retrospectively analyze the predictive value of vertebral bone quality (VBQ), muscle fat infiltration (MFI), and subcutaneous fat thickness (SFT) for symptomatic new vertebral fractures (S-NVFs) following surgery for osteoporotic vertebral compression fractures (OVCF) in elderly patients.MethodsInitially, 456 elderly OVCF patients undergoing percutaneous vertebroplasty were screened. After screening, 358 patients were ultimately included for analysis. Correlations of preoperative VBQ, MFI, and SFT with BMD (T-score) were assessed. Cox regression models were constructed to examine the relationship of preoperative VBQ, MFI, and SFT with postoperative S-NVFs. ROC curves were plotted and subgroup analysis was conducted.ResultsBMD (T-score) was correlated negatively with VBQ and MFI and positively with SFT. Following covariate adjustment, preoperative VBQ, MFI, and SFT remained independently associated with an increased risk of postoperative S-NVFs. The relationship of preoperative VBQ, MFI, and SFT with postoperative S-NVFs was not significantly modified by sex, diabetes, history of vertebral fractures, or bone cement leakage. Survival curves for patients with high VBQ and high MFI shifted leftward relative to those in the low groups, whereas the survival curve for the low SFT group shifted leftward compared with that for the high SFT group. For predicting postoperative S-NVFs in elderly OVCF patients, the combination model outperformed each single indicator, yielding incremental predictive value beyond clinical factors.ConclusionPreoperative VBQ, MFI, and SFT are independently linked to postoperative S-NVFs in elderly patients with OVCF and add incremental value to clinical models."
   },
   {
+    "id": "pmid-43170969",
+    "type": "article-journal",
+    "title": "The frail-paraspinal myosteatosis phenotype: a combined frailty and paraspinal muscle model for predicting 5-year outcomes after vertebroplasty",
+    "container-title": "European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society",
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "DOI": "10.1007/s00586-026-10513-2",
+    "PMID": "43170969",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43170969/",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Q"
+      },
+      {
+        "family": "Wu",
+        "given": "Y"
+      },
+      {
+        "family": "Fan",
+        "given": "Y"
+      },
+      {
+        "family": "Wang",
+        "given": "J"
+      },
+      {
+        "family": "Lai",
+        "given": "Y"
+      },
+      {
+        "family": "Guo",
+        "given": "R"
+      },
+      {
+        "family": "Tong",
+        "given": "S"
+      },
+      {
+        "family": "Fan",
+        "given": "X"
+      },
+      {
+        "family": "Zhang",
+        "given": "Q"
+      },
+      {
+        "family": "Xu",
+        "given": "X"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Cohorte bicentrique publiée dans *European Spine Journal* (déc. 2026, IF 2,6) suivant **536 patients âgés sur 5 ans après vertébroplastie percutanée (PVP)** pour évaluer l'impact combiné de la **fragilité clinique (mFI-5)** et de l'**infiltration graisseuse musculaire paravertébrale (FI)** : trois trajectoires douloureuses à 5 ans émergent (amélioration rapide durable **40,5 %**, amélioration lente avec douleur résiduelle **36,6 %**, douleur sévère persistante **22,9 %**). Le **phénotype « fragilité + myostéatose paravertébrale » (fragile + FI ≥ 25 %)** multiplie significativement le risque de **douleur sévère persistante (OR = 5,21, IC95 % 2,65–10,23)**, de **fracture vertébrale adjacente (HR = 3,41, IC95 % 2,02–5,77)** et de **mortalité toutes causes à 5 ans (HR = 2,92, IC95 % 1,96–4,35)** ; la qualité musculaire paravertébrale explique statistiquement **53,4 %** de l'effet de la fragilité sur le risque de fracture adjacente (nomogramme Fine-Gray C-index 0,74 ; XGBoost AUC 0,91 en validation interne).\n\n[ABSTRACT EN] To explore whether combined assessment of the modified Frailty Index‑5 (mFI‑5) and paraspinal muscle fat infiltration (FI) identifies a frail‑paraspinal myosteatosis phenotype predictive of 5‑year pain trajectories, adjacent vertebral fractures (AVF), and all‑cause mortality after vertebroplasty, and to perform an exploratory mediation analysis quantifying the proportion of the frailty‑AVF association statistically explained by paraspinal muscle quality. A total of 536 elderly patients undergoing percutaneous vertebroplasty (PVP) were enrolled from two spine centres. Latent class growth modelling identified 5‑year pain trajectories. Cox regression and Fine-Gray competing‑risk models analysed predictors of AVF and all‑cause mortality. An exploratory mediation analysis, explicitly acknowledging the cross‑sectional nature of exposure and mediator measurement, was performed to decompose the frailty‑AVF association. LASSO‑selected features were used to build an XGBoost model and a Fine-Gray competing-risk nomogram, with SHAP analysis applied for model interpretation. Model performance was assessed via a held-out test set and internal bootstrap validation. Three 5‑year pain trajectories were identified: rapid sustained improvement (40.5%), slow improvement with residual pain (36.6%), and persistent severe pain (22.9%). The frail-paraspinal myosteatosis phenotype (frail + FI ≥ 25%) was associated with substantially higher risks of persistent pain (OR 5.21, 95% CI 2.65-10.23), AVF (HR 3.41, 95% CI 2.02-5.77), and 5‑year mortality (HR 2.92, 95% CI 1.96-4.35). Paraspinal muscle quality statistically explained 53.4% (95% CI 38.2-68.6%) of the frailty-associated AVF risk on the log-HR scale. Concurrent low BMD and high FI further increased AVF risk. In internal validation, the XGBoost model achieved an apparent AUC of 0.91 (95% CI 0.86-0.94), while the Fine-Gray nomogram yielded a corrected C-index of 0.74 (95% CI 0.70-0.78); DeLong's test on paired predictions from the same untouched 30% test set showed a statistically significant difference (P = 0.03). Pending external validation, the simpler nomogram remains a transparent option for clinical use, but the XGBoost model may offer higher discrimination at the cost of interpretability. Preoperative combined assessment of mFI‑5 frailty and paraspinal FI defines a high‑risk phenotype that is associated with 5-year pain, refracture, and mortality. The 5-year pain trajectories are survivor-conditioned and may underestimate the true pain burden in the full inception cohort. The internally validated nomogram enables bedside risk stratification, while the exploratory mediation analysis suggests muscle quality as a potential target for prehabilitation. These findings support integrating frailty and paraspinal muscle assessment into routine preoperative evaluation for individualized risk management."
+  },
+  {
     "id": "pmid-43144188",
     "type": "article-journal",
     "title": "S53P4 Bioactive Glass Reconstruction of a Pediatric Distal Fibular Aneurysmal Bone Cyst Following Progression after Initial Doxycycline Sclerotherapy: A Case Report",
@@ -565,6 +628,109 @@
     "abstract": "[SYNTHÈSE FR] Étude comparative Open Access publiée dans *Vascular Health and Risk Management* (2026, IF 2,6, PMC13843509) évaluant l'évolution péri-procédurale des **D-dimères et du fibrinogène** chez **39 patients traités par sclérothérapie à l'éthanol absolu pour malformation veineuse (MV)** : les **D-dimères augmentent significativement après embolisation/sclérothérapie** (sans variation significative du fibrinogène), avec une **élévation significativement plus importante dans les MV intramusculaires profondes que dans les MV sous-cutanées** ; la **localisation intramusculaire est un facteur indépendant** d'augmentation relative plus marquée des D-dimères, justifiant une surveillance biologique prolongée en l'absence d'anticoagulation.\n\n[ABSTRACT EN] D-dimer and fibrinogen levels are two characterized markers of localized intravascular coagulation (LIC) in venous malformation (VM). The age of anticoagulation and progression of LIC in children with VM has not been reported. To investigate the perioperative progression of LIC, we compared the level of D-dimer and fibrinogen before and after the embolization with absolute ethanol and analysed the differences. We performed a retrospective, comparative study of 39 VM patients of Nanjing children hospital from 2023 to 2024. The level of D-dimer and fibrinogen before and after the embolization were collected. The patient was divided into different groups by lesion depth, lesion location and treatment method. The data was analysed by SPSS and GraphPad Prism. The level of D-dimer increased after embolization while there is no statistical difference of fibrinogen level. The difference of D-dimer level between subcutaneous and muscular lesion is significant. There is no statistical difference between different location or treatment. Muscular lesion was independently associated with a greater relative increase in D-dimer level. Embolization therapy will increase the level of D-dimer especially in VM patients with deep lesions. VM patients with deep lesions should be monitored with D-dimer and fibrinogen levels for a long time after sclerotherapy with ethanol and without anti-coagulation treatment."
   },
   {
+    "id": "pmid-43167889",
+    "type": "article-journal",
+    "title": "Clinical outcomes and patterns of failure following definitive radiotherapy and regional hyperthermia in unresectable soft tissue sarcoma: a retrospective cohort analysis",
+    "container-title": "Radiation oncology (London, England)",
+    "volume": "21",
+    "issue": "1",
+    "page": "",
+    "DOI": "10.1186/s13014-026-02971-1",
+    "PMID": "43167889",
+    "PMCID": "PMC13853784",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43167889/",
+    "author": [
+      {
+        "family": "Zuber",
+        "given": "RL"
+      },
+      {
+        "family": "Di Gioia",
+        "given": "D"
+      },
+      {
+        "family": "Burkhard-Meier",
+        "given": "A"
+      },
+      {
+        "family": "Jurinovic",
+        "given": "V"
+      },
+      {
+        "family": "Hoberger",
+        "given": "M"
+      },
+      {
+        "family": "Völkl",
+        "given": "M"
+      },
+      {
+        "family": "Güler",
+        "given": "SE"
+      },
+      {
+        "family": "Albertsmeier",
+        "given": "M"
+      },
+      {
+        "family": "Klein",
+        "given": "A"
+      },
+      {
+        "family": "Dürr",
+        "given": "HR"
+      },
+      {
+        "family": "Mansoorian",
+        "given": "S"
+      },
+      {
+        "family": "Schmidt-Hegemann",
+        "given": "NS"
+      },
+      {
+        "family": "Rogowski",
+        "given": "P"
+      },
+      {
+        "family": "Knösel",
+        "given": "T"
+      },
+      {
+        "family": "Kunz",
+        "given": "WG"
+      },
+      {
+        "family": "Stutz",
+        "given": "E"
+      },
+      {
+        "family": "von Bergwelt-Baildon",
+        "given": "M"
+      },
+      {
+        "family": "Belka",
+        "given": "C"
+      },
+      {
+        "family": "Lindner",
+        "given": "LH"
+      },
+      {
+        "family": "Berclaz",
+        "given": "LM"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Cohorte rétrospective Open Access publiée dans *Radiation Oncology* (déc. 2026, IF 3,6, PMC13853784) évaluant **42 patients présentant un sarcome des parties molles (STS) non résécable** traités par **radiothérapie définitive (dose médiane 60,0 Gy) combinée à une hyperthermie régionale bi-hebdomadaire (médiane 8,3 séances)**, avec ou sans ifosfamide à dose réduite : la faisabilité est élevée (**93 % complètent la RT, 90 % l'hyperthermie**), avec **14 % de toxicités radiques tardives ≥ grade 2**. Le **taux de contrôle local (DCR locale) atteint 79 %** (ORR 22 %, DCR globale 75 %), avec des médianes de **LPFS de 21,6 mois**, **OS de 31,2 mois** et **DMFS de 13,2 mois**. La progression à distance dépasse la récidive locale au cours du suivi, la maladie métastatique initiale est un facteur pronostique péjoratif indépendant (OS HR 3,63, p = 0,0054), et l'ajout d'ifosfamide à dose réduite n'apporte aucun bénéfice significatif sur LPFS, OS ou DMFS.\n\n[ABSTRACT EN] Definitive radiotherapy (defRT) combined with regional hyperthermia (RHT) is a promising approach to improve local tumor control in unresectable soft tissue sarcoma (STS). Multimodal strategies incorporating defRT, RHT, and ifosfamide-based chemotherapy (CT) have shown encouraging results in small studies but lack validation in larger cohorts. We retrospectively analyzed 42 patients with unresectable STS treated with defRT plus RHT, with or without concurrent dose-reduced ifosfamide CT as a radiosensitizer. Endpoints included feasibility, toxicity, and survival outcomes such as local progression-free survival (LPFS), overall survival (OS) and distant metastasis-free survival (DMFS). Treatment response (overall response rate [ORR], disease control rate [DCR]) was assessed according to RECIST v1.1. Median RT dose was 60.0 Gy [38.5-117.04]. RHT was administered twice weekly (median 8.3 sessions [1-14]). Treatment feasibility was high: 93% of patients completed RT, and RHT was completed in 90% discontinued in 10%. Late radiation-related toxicities ≥ grade 2 occurred in 14% of patients. Median LPFS, OS and DMFS were 21.6, 31.2 and 13.2, months, respectively. ORR was 22%, while overall and local DCR were 75% and 79%. Metastatic disease at treatment initiation was an independent adverse factor for LPFS (HR 2.24, p = 0.063), OS (HR 3.63, p = 0.0054) and DMFS (HR 3.63, p = 0.0023). Distant progression exceeded local failure over time. The addition of dose-reduced ifosfamide CT was not significantly associated with a benefit for LPFS, OS as well as DMFS. DefRT combined with RHT is a feasible treatment approach with durable local control and encouraging survival in unresectable STS. The addition of dose-reduced ifosfamide CT did not confer a survival benefit. Not applicable."
+  },
+  {
     "id": "pmid-42826126",
     "type": "article-journal",
     "title": "Concordance of Microbiological and Histopathological Examination of Bone Biopsies in Diagnosing Diabetic Foot Osteomyelitis, a Systematic Review",
@@ -633,6 +799,65 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Revue de référence publiée dans *Seminars in Radiation Oncology* (déc. 2026, IF 4,5) faisant le point sur les **biomarqueurs guidant la stratification pronostique, le choix thérapeutique et l'évaluation de réponse dans les sarcomes des tissus mous (STM)** : les nomogrammes clinico-pathologiques (**Sarculator**) restent l'outil pronostique le plus mature, tandis que le **profilage moléculaire et les classifieurs par méthylation de l'ADN** affinent le diagnostic histologique sur biopsie et identifient les cibles thérapeutiques. Les auteurs proposent une **stratégie intégrative longitudinale** combinant risque clinico-moléculaire initial, microenvironnement tumoral, **réponse anatomopathologique**, **ADN tumoral circulant (ctDNA)** et **imagerie quantitative (IRM/radiomique)** pour personnaliser radiothérapie, traitements systémiques et désescalade de morbidité.\n\n[ABSTRACT EN] Soft tissue sarcomas are a heterogeneous group of mesenchymal malignancies with marked differences in natural history and treatment response. Despite this heterogeneity, decisions regarding radiation and systemic therapy remain driven largely by histology, grade, tumor size, anatomic site, and resectability. In this review, we discuss biomarkers that may improve risk stratification, guide treatment selection, or measure response in soft tissue sarcomas, with particular emphasis on radiation therapy. Clinicopathologic models such as Sarculator currently provide the most mature approach to prognostication. Molecular alterations and DNA methylation classifiers have improved diagnosis and, in selected settings, can identify patients eligible for targeted therapy. More recent studies suggest that the sarcoma microenvironment is associated with prognosis or immunotherapy outcomes. Pathologic response, circulating tumor DNA, and quantitative imaging offer complementary measures of treatment effect and residual disease. We propose that the most useful strategy will combine baseline clinical and molecular risk with longitudinal assessment using tissue, blood, and imaging. Prospective studies are needed to determine whether acting on these biomarkers improves outcomes or reduces treatment-related morbidity."
+  },
+  {
+    "id": "pmid-43169541",
+    "type": "article-journal",
+    "title": "A rare case of distal femoral metastasis mimicking osteoarticular infection, revealing lung adenocarcinoma: Case report and literature review",
+    "container-title": "Radiology case reports",
+    "volume": "22",
+    "issue": "1-2",
+    "page": "79-85",
+    "DOI": "10.1016/j.radcr.2026.11.023",
+    "PMID": "43169541",
+    "PMCID": "PMC13854355",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43169541/",
+    "author": [
+      {
+        "family": "Chaouche",
+        "given": "I"
+      },
+      {
+        "family": "Ouazzani",
+        "given": "H"
+      },
+      {
+        "family": "Akammar",
+        "given": "A"
+      },
+      {
+        "family": "Bouardi",
+        "given": "N"
+      },
+      {
+        "family": "Haloua",
+        "given": "M"
+      },
+      {
+        "family": "Lamrani",
+        "given": "MA"
+      },
+      {
+        "family": "Boubbou",
+        "given": "M"
+      },
+      {
+        "family": "Maaroufi",
+        "given": "M"
+      },
+      {
+        "family": "Alami",
+        "given": "B"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Cas clinique Open Access publié dans *Radiology Case Reports* (2027/2026, IF 1,0, PMC13854355) illustrant une **métastase osseuse du fémur distal révélant un adénocarcinome pulmonaire occulte** chez une femme de 45 ans, initialement prise pendant **3 mois pour une infection ostéo-articulaire** (œdème médullaire des condyles fémoraux, infiltration péri-articulaire et épanchement sur échographie et IRM initiale ; ponctions articulaires répétées et GeneXpert négatifs ; échec de 15 jours d'antibiothérapie empirique). Une IRM de contrôle mettant en évidence une lésion infiltrative agressive avec irrégularité corticale et érosion articulaire a conduit à une **biopsie osseuse guidée par TDM**, posant le diagnostic d'adénocarcinome pulmonaire métastatique (IHC CK19+, Napsin A+, TTF-1+) et identifiant une **délétion EGFR exon 19** permettant l'initiation rapide d'une thérapie ciblée (géfitinib + acide zolédronique).\n\n[ABSTRACT EN] Metastatic involvement of the knee as the first manifestation of an occult lung cancer is rare and may closely mimic osteoarticular infection. We report a 45-year-old woman with right knee pain and swelling that progressed over approximately 3 months. Ultrasound and initial MRI showed periarticular infiltration, marrow oedema of the femoral condyles and joint effusion, suggesting osteoarticular infection or inflammatory arthritis. Repeated joint aspirations and microbiological tests, including GeneXpert, were negative, and 15 days of empirical antibiotic therapy produced no improvement. Repeat MRI at a tertiary center showed an infiltrative distal femoral lesion with cortical irregularity, erosion of the articular surfaces, patellar involvement, soft-tissue infiltration and heterogeneous enhancement. CT-guided bone biopsy with immunohistochemistry (CK19, Napsin A and TTF-1 positive; GATA3 and thyroglobulin negative) confirmed metastatic adenocarcinoma of pulmonary origin. Staging CT and FDG PET/CT showed a 52-mm right upper-lobe mass infiltrating the fissure and the upper-lobe bronchus, mediastinal and hilar lymph nodes, bilateral pulmonary nodules and multiple bone metastases (cT3 N2a M1c1, TNM ninth edition), with no other suspicious primary focus. An EGFR exon 19 deletion was identified and first-line gefitinib with zoledronic acid was started, with a favorable clinical response; however, a vascular complication related to implantable port placement and pulmonary embolism led to death about 2 months after treatment initiation, before any response-evaluation imaging. Persistent symptoms, repeatedly negative microbiology and aggressive imaging features should prompt early image-guided biopsy."
   },
   {
     "id": "pmid-42640825",
@@ -2042,6 +2267,53 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Étude rétrospective publiée dans *European Spine Journal* (déc. 2026, IF 2,6) évaluant chez **300 patients opérés d'une discectomie lombaire endoscopique percutanée (PELD) pour hernie discale calcifiée** la valeur pronostique du **taux d'amélioration immédiate de l'EVA radiculaire (VIR)** après un **bloc radiculaire transforaminal ciblé préopératoire (TFNRB)** : un résultat favorable (MacNab Excellent/Bon à 12 mois, obtenu chez **54,7 % [164/300]**) est très fortement corrélé au VIR (**OR ajusté = 3,32 par tranche de +10 % d'amélioration EVA**, p < 0,001). En validation croisée, l'**AUC passe de 0,498** (modèle clinique/imagerie conventionnel à 7 variables) à **0,826 avec le VIR seul** et **0,837 avec le modèle combiné** (**gain ΔAUC = +0,339**, p < 0,001 ; réduction du score de Brier de −0,090).\n\n[ABSTRACT EN] To develop and internally evaluate a 12-month outcome prediction model for calcified lumbar disc herniation (CLDH) after percutaneous endoscopic lumbar discectomy (PELD), focusing on preoperative target-level transforaminal nerve root block (TFNRB) response. This retrospective cohort included 300 patients who underwent standardized TFNRB followed by PELD. Visual analog scale improvement rate (VIR) was calculated from pain scores before and after TFNRB at the clinically identified responsible level. Favorable outcome was an Excellent or Good modified MacNab rating at 12 months. We compared a seven-variable conventional model, a VIR-only model, and a combined model using five repeats of stratified 10-fold cross-validation. Favorable outcome occurred in 164/300 patients (54.7%). Each 10-percentage-point VIR increase was associated with higher odds of favorable outcome (adjusted OR 3.316, 95% CI 2.534-4.339; P < 0.001). Cross-validated AUCs were 0.498 for the conventional model, 0.826 for VIR alone, and 0.837 for the combined model. Adding VIR increased AUC by 0.339 (95% CI 0.262-0.415; P < 0.001) and reduced Brier score by 0.090 (95% CI 0.065-0.114; P < 0.001) versus the conventional model. Adding conventional predictors to VIR produced only a small AUC increase and slightly worsened Brier score. No evidence of VIR nonlinearity was detected (P = 0.206). Preoperative target-level TFNRB response, particularly VIR, was associated with 12-month outcome after PELD in CLDH and showed internally validated prognostic value. These findings support prognostic stratification and expectation management rather than surgical decision-making; independent external validation and prospective assessment of clinical utility are required before routine use."
+  },
+  {
+    "id": "pmid-43172885",
+    "type": "article-journal",
+    "title": "Peering beneath the waterline: using opportunistic imaging to detect subclinical hematoma formation following peripheral nerve blocks",
+    "container-title": "Regional anesthesia and pain medicine",
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "DOI": "10.1136/rapm-2026-108084",
+    "PMID": "43172885",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43172885/",
+    "author": [
+      {
+        "family": "Fink",
+        "given": "A"
+      },
+      {
+        "family": "Bhalla",
+        "given": "PI"
+      },
+      {
+        "family": "Bentov",
+        "given": "I"
+      },
+      {
+        "family": "Halliday",
+        "given": "P"
+      },
+      {
+        "family": "Powelson",
+        "given": "EB"
+      },
+      {
+        "family": "Walters",
+        "given": "AM"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude rétrospective majeure publiée dans *Regional Anesthesia & Pain Medicine* (déc. 2026, IF 5,1) croisant **17 248 blocs nerveux périphériques (PNB)** — dont **18 % (3 056) réalisés chez des patients anticoagulés** selon les fenêtres ASRA/ESRA — avec **745 scanners ou IRM opportunistes** couvrant la région du bloc dans les 30 jours (259 anticoagulés, 486 non anticoagulés) : après relecture séquentielle et adjudication par un radiologue senior, **aucun hématome avéré imputable au bloc** n'est retrouvé (un seul cas chez un patient non anticoagulé jugé peu probable car trajet d'aiguille intact sans sang périphérique). La borne supérieure de l'IC à 95 % (UCL) du risque d'hématome infraclinique est de **0,75 % au total**, **1,14 % chez les non anticoagulés** et **1,41 % chez les patients anticoagulés** (1,49 % en anticoagulation prophylactique ; puissance insuffisante pour isoler l'anticoagulation thérapeutique sur blocs profonds non compressibles).\n\n[ABSTRACT EN] Peripheral nerve blocks (PNBs) are increasingly performed in patients who are anticoagulated for chronic conditions or venous thromboembolism prophylaxis, raising concern for block-site bleeding. Reported incidence of post-PNB hematoma is less than 1%, but prior studies are limited and rely on hematomas apparent on clinical exam. We hypothesized that clinically evident hematomas represent only a subset of all hematomas occurring after PNBs, that subclinical hematomas identifiable on imaging are more common, and that they occur more frequently in anticoagulated patients. In this single-center, retrospective study (University of Washington IRB 00008464; consent waived), patients receiving PNBs at Harborview Medical Center between January 14, 2014, and June 13, 2023 were identified from the Regional Anesthesia Registry and linked to CT and MRI scans performed within 30 days after block placement and to medication administration records. Only opportunistic imaging (obtained for reasons unrelated to the block) that captured the block's anatomical region was used. Anticoagulation status at the time of the block was defined by ASRA/ESRA (American Society of Regional Anesthesia/European Society of Regional Anesthesia) therapeutic window criteria. Radiology reports were text-searched for hematoma and screened sequentially by a research assistant, a senior anesthesia resident, and two regional anesthesiologists, with an attending radiologist adjudicating discordant or plausible cases. Hematoma occurrence and 95% upper confidence limits (UCL) were calculated using the Clopper-Pearson exact method. Of 17 248 PNBs placed, 18% (n=3056) were in anticoagulated patients and 82% (n=14 192) in non-anticoagulated patients. Postblock imaging covering the block region was available for 745 blocks (4.3%): 259 in anticoagulated, and 486 in non-anticoagulated patients. Among these 745 scans, 466 reports mentioned \"hematoma; sequential review excluded 465 as unrelated to the block, leaving a single hematoma in a non-anticoagulated patient deemed only possibly attributable to the PNB (the attending panel considered causation unlikely, as an intact needle tract without surrounding blood was visualized). The 95% UCL for block-site hematoma was 0.75% overall, 1.14% in non-anticoagulated patients, 1.41% in anticoagulated patients, and 1.49% in prophylactically anticoagulated patients; the study was underpowered to estimate the UCL for therapeutically anticoagulated patients. Using opportunistic CT and MRI, the occurrence of subclinical post-PNB hematoma was not higher than previously reported rates of clinically apparent hematoma, and did not materially differ between anticoagulated and non-anticoagulated patients. These findings did not support the hypothesis that subclinical hematomas are common or driven by anticoagulation. Limitations include the retrospective single-center design, potential underdetection on imaging not obtained to assess for hematoma, selection biases from a level 1 trauma center, few deep/non-compressible blocks, and predominance of chest/abdomen/pelvis imaging."
   },
   {
     "id": "pmid-43132918",
