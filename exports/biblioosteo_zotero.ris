@@ -257,6 +257,31 @@ KW  - European Spine Journal
 ER  - 
 
 TY  - JOUR
+TI  - Fracture sites and orthopaedic management in multiple myeloma: A single-centre retrospective study
+AU  - Hayakawa K
+AU  - Amikura T
+AU  - Fujita M
+AU  - Ikezawa H
+AU  - Inokuchi W
+JO  - Journal of orthopaedic surgery (Hong Kong)
+PY  - 2026
+VL  - 34
+IS  - 3
+SP  - 10225536261517065
+DO  - 10.1177/10225536261517065
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude rétrospective publiée dans *Journal of Orthopaedic Surgery (Hong Kong)* (2026, IF 1,3) analysant la distribution squelettique des fractures avérées ou menaçantes et leur prise en charge locale chez **56 patients atteints de myélome multiple** (âge médian 73,5 ans, 2018–2023) : **94,6 % (53/56) présentaient des fractures vertébrales** (y compris des patients enregistrés uniquement pour une lésion périphérique !), attribuées en **IRM** directement au myélome chez **47 patients** et à une ostéoporose associée chez **6 patients**. Parmi les 47 atteintes vertébrales myélomateuses, **68 % (32/47) comportaient au moins 3 vertèbres fracturées**. Malgré cette charge fracturaire rachidienne majeure, la prise en charge locale s'est majoritairement limitée à un corset (60,4 %), avec **un seul patient traité par cyphoplastie par ballonnet** (2 niveaux) et 3 par radiothérapie ; 7 patients présentaient une lésion des os longs (dont 2 fractures fémorales avérées et 1 fracture menaçante stabilisées par enclouage). | Points clés : Chez 56 patients atteints de myélome multiple avec fracture, 94,6 % (53/56) avaient des fractures vertébrales — y compris chez des patients adressés uniquement pour un os long. ; L'IRM distingue les fractures vertébrales myélomateuses (47/53, dont 32 avec ≥ 3 vertèbres fracturées) des fractures ostéoporotiques intercurrentes (6/53). ; Souligne la forte sous-utilisation de la cyphoplastie/cimentoplastie (1 seul patient traité) et l'importance d'une filière active hématologie–radiologie interventionnelle. | Pratique Cochin : Illustre directement le poids massif des fractures vertébrales multi-étagées dans le myélome multiple (94,6 % des patients fracturés) et la nécessité d'une évaluation systématique par IRM rachidienne + discussion précoce de cimentoplastie / cyphoplastie (`cimento`) et consolidation fémorale (`vissage`) en RCP hémato-RI à Cochin. || [ABSTRACT ORIGINAL - EN] PurposeTo describe the skeletal distribution of fractures and impending fractures in patients with multiple myeloma (MM) and the local treatment recorded at each site.MethodsWe reviewed patients treated for MM at one centre between February 2018 and March 2023 who had a fracture-related registration and a documented skeletal site. Two orthopaedic surgeons independently counted fractured vertebrae on available images. One assessed fracture cause on MRI. Sites and treatments were counted per patient.ResultsAmong 56 patients (median age 73.5 years), 53 (94.6%) had vertebral fractures, including two registered only for a limb lesion. MRI assessment attributed vertebral fractures to myeloma in 47 patients and to osteoporosis in six. Of the 47, 32 had at least three myeloma-related fractured vertebrae. Agreement on 1-2 versus ≥3 fractured vertebrae of any cause was 83.3% (40/48, κ = 0.67). Spinal support was documented in 32/53 patients with vertebral fractures (60.4%). Three patients had received radiotherapy, with palliative spinal fields confirmed in two. One patient underwent two-level balloon kyphoplasty during the study period. Seven patients had long-bone or clavicular lesions. Two completed femoral fractures and one impending femoral fracture were treated with intramedullary nailing. The four fractures of the humerus, clavicle or radius were managed nonoperatively.ConclusionIn this fracture-selected cohort, spinal image review revealed multilevel involvement even in patients registered only for a limb lesion. Spinal support was the most frequent local treatment, and femoral stabilisation included one impending fracture.
+N1  - PMID: 43177893 | PMCID:  | Catégorie: Cimentoplastie & Vissage Percutané du Bassin
+UR  - https://pubmed.ncbi.nlm.nih.gov/43177893/
+KW  - Myélome multiple
+KW  - Fracture vertébrale
+KW  - Cyphoplastie
+KW  - Cimentoplastie
+KW  - IRM rachis
+KW  - Consolidation osseuse
+KW  - RCP Hématologie
+ER  - 
+
+TY  - JOUR
 TI  - S53P4 Bioactive Glass Reconstruction of a Pediatric Distal Fibular Aneurysmal Bone Cyst Following Progression after Initial Doxycycline Sclerotherapy: A Case Report
 AU  - Saltzman C
 AU  - Duah KA
@@ -809,6 +834,34 @@ KW  - Reconstruction DLR
 KW  - Accélération IRM
 KW  - Méta-analyse
 KW  - European Journal of Radiology
+ER  - 
+
+TY  - JOUR
+TI  - Comparison of FDG PET and MRI in Adult Soft Tissue Sarcomas: A Structured Literature Review
+AU  - Strauss D
+AU  - Schmitz F
+AU  - Voigtlaender H
+AU  - Sedaghat S
+AU  - Sachpekidis C
+AU  - Pan L
+AU  - Dimitrakopoulou-Strauss A
+JO  - Diagnostics (Basel, Switzerland)
+PY  - 2026
+VL  - 16
+IS  - 23
+SP  - 4152
+DO  - 10.3390/diagnostics16234152
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Revue structurée Gold Open Access publiée dans *Diagnostics* (déc. 2026, IF 3,0) comparant directement l'**IRM et la TEP-FDG dans les mêmes cohortes de sarcomes des parties molles (STS)** à travers **32 études originales** (jusqu'à novembre 2026) : l'**IRM demeure l'examen de référence pour le bilan local** (résolution spatiale, contraste tissulaire, absence d'irradiation), mais la **TEP-FDG apporte un gain décisif dans des situations ciblées** — détection d'une **dédifférenciation dans les liposarcomes rétropéritonéaux** (SUVmax **AUC = 0,865** alors que l'IRM peine à distinguer bien différencié vs dédifférencié), caractérisation de sarcomes utérins (AUC = 0,953 au seuil SUVmax 7,5), et **évaluation de la réponse thérapeutique** (**précision 82 % pour PERCIST vs 60 % pour Choi et 49 % pour RECIST** après perfusion de membre isolé). Pour la **surveillance de récidive loco-régionale** (cohorte appariée n = 152), IRM et TEP-FDG montrent des performances élevées et comparables (**Se 90,0 % / Sp 97,7 % pour l'IRM vs Se 95,0 % / Sp 95,5 % pour la TEP-FDG**). | Points clés : Revue structurée de 32 études originales comparant directement IRM et TEP-FDG chez les mêmes patients atteints de sarcome des parties molles (littérature jusqu'à nov. 2026). ; Dans les liposarcomes rétropéritonéaux, le SUVmax TEP-FDG prédit la dédifférenciation (AUC 0,865) là où l'IRM seule est souvent prise en défaut — utile pour cibler la biopsie (`biopsie_pm`). ; Pour la récidive loco-régionale (n = 152), IRM (Se 90 %, Sp 97,7 %) et TEP-FDG (Se 95 %, Sp 95,5 %) sont comparables ; pour la réponse thérapeutique, PERCIST (82 %) surpasse nettement Choi (60 %) et RECIST (49 %). | Pratique Cochin : Synthèse de référence pour optimiser le couple IRM + TEP-FDG en RCP Sarcomes (Cochin) — notamment pour cibler une zone dédifférenciée avant biopsie (`biopsie_pm`), détecter une récidive locale et évaluer la réponse post-traitement (PERCIST vs RECIST). || [ABSTRACT ORIGINAL - EN] Imaging of soft tissue sarcomas (STS) remains challenging, with magnetic resonance imaging (MRI) being the preferred imaging modality for local assessment in particular due to its high spatial resolution, excellent soft-tissue contrast and lack of radiation exposure. However, additional imaging methods are needed in unclear findings and to assess tumor viability, aggressiveness, and response to therapy, like {18F}Fluorodeoxyglucose (FDG) positron emission tomography-computed tomography (PET-CT). In this literature review the impact and limitations of both imaging modalities used in STS for primary and recurrent diagnosis, staging and therapy monitoring in a direct comparison in the same patient population for a comparable clinical indication are discussed. PubMed and Scopus were searched until November 2026 using the keywords "PET", "soft tissue sarcoma", and "MRI" to identify original studies comparing MRI and FDG-based PET imaging in soft tissue sarcomas in the same patient population. Thirty-two original studies were included; most were retrospective and heterogeneous regarding histological subtype, clinical indication, reference standard, and technique. Individual studies for the initial evaluation of uterine lesions demonstrated that FDG PET-CT achieved an AUC of 0.953 for differentiating uterine sarcoma from leiomyoma using an SUVmax cutoff of 7.5, with 80.8% sensitivity and 100% specificity. In individual studies in retroperitoneal liposarcoma, SUVmax predicted dedifferentiation with an AUC of 0.865 between well-differentiated and dedifferentiated liposarcomas, whereas MRI did not reliably differentiate dedifferentiated from well-differentiated tumors. In postoperative surveillance, MRI and FDG PET-CT showed comparable performance for loco-regional recurrence, with sensitivities of 90.0% and 95.0% and specificities of 97.7% and 95.5%, respectively, in an individual study with 152 patients. For therapy response assessment after isolated limb perfusion, reported accuracies were 49% for RECIST, 60% for Choi criteria, and 82% for PERCIST in individual studies. Overall, MRI remained the principal modality for local assessment, due to its excellent spatial resolution, availability and lack of radiation exposure, whereas chest CT plays a central role in pulmonary staging. FDG-based PET imaging provided complementary information in selected diagnostic, staging, recurrence, and treatment-response settings.
+N1  - PMID: 43174547 | PMCID:  | Catégorie: Imagerie Ostéo-Articulaire Diagnostique & Suivi Post-Geste
+L1  - https://mrthomaslef.github.io/biblioosteo/pdfs/PMID_43174547.pdf
+UR  - https://pubmed.ncbi.nlm.nih.gov/43174547/
+KW  - Sarcome parties molles
+KW  - IRM MSK
+KW  - TEP-FDG
+KW  - Liposarcome
+KW  - Récidive locale
+KW  - Réponse thérapeutique
+KW  - Open Access
 ER  - 
 
 TY  - JOUR
@@ -2081,6 +2134,39 @@ KW  - Rev Med Interne 2026
 ER  - 
 
 TY  - JOUR
+TI  - Diagnostic Performance of CT Bone-RADS in a Cohort of CT-Guided Bone Biopsies
+AU  - Topaloglu OF
+AU  - Tasci V
+AU  - Tekin AF
+AU  - Saglam F
+AU  - Erten RA
+AU  - Durmus MA
+AU  - Ozer I
+AU  - Tamer MF
+AU  - Ozdemir M
+AU  - Terzioglu E
+AU  - Senturk A
+AU  - Taydas O
+JO  - Diagnostics (Basel, Switzerland)
+PY  - 2026
+VL  - 16
+IS  - 23
+SP  - 3948
+DO  - 10.3390/diagnostics16233948
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude Gold Open Access publiée dans *Diagnostics* (nov. 2026, IF 3,0) évaluant la **performance diagnostique du score CT Bone-RADS** (initialement conçu pour les incidentalomes osseux) chez **80 adultes consécutifs adressés pour biopsie osseuse au trocart guidée par TDM** (double lecture indépendante par 2 radiologues MSK, histopathologie comme gold standard) : sur 73 biopsies contributives (**9 % non diagnostiques**), **45 % (33/73) étaient malignes**, avec un taux de malignité de **78 % (IC95 % 63–89) en Bone-RADS 4** contre **8–15 % en catégories 1–3** (**AUC = 0,85** ; seuil catégorie 4 : **sensibilité 88 %, spécificité 80 %**) et une **concordance inter-lecteurs quasi parfaite (κ pondéré = 0,93)**. Sans antécédent cancéreux connu, **0/24 lésions Bone-RADS 1–3 étaient malignes**, contre **24/25 lésions Bone-RADS 4 malignes** chez les patients porteurs d'un cancer connu. | Points clés : Sur 80 biopsies osseuses guidées par TDM consécutives (9 % non contributives, 45 % de malignité), CT Bone-RADS atteint une AUC de 0,85 (Se 88 %, Sp 80 % au seuil catégorie 4) avec un accord inter-lecteurs quasi parfait (κ = 0,93). ; Taux de malignité fortement modulé par le contexte oncologique : 0/24 en Bone-RADS 1–3 sans cancer connu vs 24/25 en Bone-RADS 4 avec cancer connu. ; Outil de compte-rendu structuré très reproductible, mais qui ne doit pas seul suffire à écarter une biopsie osseuse en cas de suspicion clinique persistante. | Pratique Cochin : Directement exploitable lors de la validation de nos demandes de biopsies osseuses sous TDM (`biopsie_os` à Cochin) : CT Bone-RADS stratifie efficacement le risque de malignité (78 % en catégorie 4, κ = 0,93), tout en confirmant qu'une catégorie 1–3 ne suffit pas seule à récuser une biopsie en cas de doute clinique. || [ABSTRACT ORIGINAL - EN] Background/Objectives: Structured reporting is increasingly used to standardize the assessment of focal bone lesions, but the CT Bone Reporting and Data System (Bone-RADS) was designed for incidental lesions, and its behavior in lesions referred for biopsy is less well defined. We assessed how CT Bone-RADS categories relate to histopathological malignancy, how reproducible they are, how their performance depends on cancer history, and whether they relate to biopsy yield in lesions referred for CT-guided biopsy. Methods: In this single-center retrospective study, 80 consecutive adults who underwent CT-guided core biopsy of a focal bone lesion were analyzed. Two musculoskeletal radiologists independently assigned a CT Bone-RADS category (1-4) on the pre-biopsy CT; reader 1 was the primary reader. Histopathology was the reference standard. Results: Of 73 lesions with a definitive diagnosis, 33 (45%) were malignant; seven biopsies (9%) were non-diagnostic. The malignancy rate was 8-15% in categories 1-3 and 78% (95% CI 63-89) in category 4; the AUC was 0.85 (0.76-0.93), and the category 4 cut-off had a sensitivity of 88% and a specificity of 80% (75% and 80% when non-diagnostic biopsies were counted as malignant). Inter-reader agreement was near-perfect (weighted κ = 0.93). No category 1-3 lesion was malignant in patients without a known malignancy (0/24; 10 further lesions in this stratum had no definitive result), whereas 24 of 25 category 4 lesions were malignant in patients with one. Conclusions: In this biopsy-selected cohort, two musculoskeletal radiologists from one institution agreed closely on the CT Bone-RADS category, and malignancy was concentrated in category 4; the malignancy rates differed according to cancer history, largely as expected from the difference in pre-test probability, and these subgroup estimates are imprecise and descriptive. These findings do not support using the category alone to withhold biopsy.
+N1  - PMID: 43174343 | PMCID:  | Catégorie: Biopsies Ostéo-Articulaires, Synoviales & Sarcomes
+L1  - https://mrthomaslef.github.io/biblioosteo/pdfs/PMID_43174343.pdf
+UR  - https://pubmed.ncbi.nlm.nih.gov/43174343/
+KW  - Biopsie osseuse
+KW  - Bone-RADS
+KW  - Guidage TDM
+KW  - Tumeur osseuse
+KW  - Compte-rendu structuré
+KW  - Reproductibilité
+KW  - Open Access
+ER  - 
+
+TY  - JOUR
 TI  - Quantitative imaging-pathology correlation in nodular fasciitis and diagnostic discrimination from sarcoma
 AU  - Yuan J
 AU  - Fang S
@@ -2717,6 +2803,31 @@ KW  - Open Access
 ER  - 
 
 TY  - JOUR
+TI  - Percutaneous Cryoneurolysis for Pediatric Spasticity: A Retrospective Cohort Study of Effectiveness and Safety
+AU  - Vova JA
+AU  - Ehrhardt N
+AU  - Leung E
+AU  - Maitre NL
+JO  - Journal of clinical medicine
+PY  - 2026
+VL  - 15
+IS  - 23
+SP  - 9179
+DO  - 10.3390/jcm15239179
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Cohorte rétrospective Gold Open Access publiée dans *Journal of Clinical Medicine* (nov. 2026, IF 3,0) évaluant l'efficacité et la tolérance de la **cryoneurolyse percutanée** chez **83 enfants avec spasticité focale** (97,6 % en échec ou échappement à la toxine botulique, 2023–2025) : une **amélioration clinique documentée est obtenue chez 83,8 % (62/74 évaluables)**, avec baisse significative du score d'Ashworth modifié (MAS) sur 6 groupes musculaires, gain d'amplitude articulaire passive sur 4 groupes et une **durée médiane avant nouveau geste ou dernier suivi de 7,0 mois (IQR 5,0–10,25)**. Aucun événement indésirable grave n'est rapporté ; des effets mineurs surviennent chez 20,5 % (17/83), incluant **7,2 % (6/83) de douleurs neuropathiques transitoires** — touchant notamment **les 3 patients chez qui un tronc mixte sensitivo-moteur avait été intentionnellement ciblé** — toutes **intégralement résolues en ≤ 12 semaines**. | Points clés : Sur 83 patients traités par cryoneurolyse percutanée (97,6 % réfractaires/échappant à la toxine botulique), 83,8 % présentent une amélioration clinique documentée avec une durée médiane d'effet de 7,0 mois (IQR 5,0–10,25). ; Aucun événement indésirable grave (0 %) ; 20,5 % d'effets mineurs dominés par une douleur post-procédurale. ; Douleur neuropathique transitoire chez 7,2 % (6/83), incluant 3/3 cas de ciblage d'un tronc mixte sensitivo-moteur, avec résolution complète en ≤ 12 semaines dans 100 % des cas. | Pratique Cochin : Données de cohorte précieuses sur la durabilité (~7 mois) et la sécurité de la cryoneurolyse percutanée (`cryo_neuro` à Cochin), confirmant en particulier le risque spécifique de douleur neuropathique transitoire (100 % résolutive ≤ 12 semaines) lorsque l'on cible un tronc nerveux mixte sensitivo-moteur. || [ABSTRACT ORIGINAL - EN] Background/Objectives: Cryoneurolysis is an emerging focal treatment for spasticity that may benefit children with an inadequate or waning response to botulinum toxin. This study evaluated its effectiveness and safety in children. Methods: This single-center retrospective cohort study (2023-2025) assessed Modified Ashworth Scale (MAS) scores, passive range of motion (ROM), time to documented need for further tone management, documented clinical improvement, and complications. The child was the unit of analysis, and follow-up-window and casting sensitivity analyses were performed. Results: Of 83 children, 81 (97.6%) had prior botulinum toxin exposure. MAS decreased in six muscle groups and passive ROM increased in four; these findings were consistent in sensitivity analyses. Clinical improvement was documented in 62 of 74 evaluable children (83.8%). Among 68 children with duration data, the median time to further tone management or last follow-up was 7.0 months (IQR 5.0-10.25), including censored observations. Adverse events occurred in 17 children (20.5%), mainly post-procedural pain. Neuropathic pain occurred in 6 (7.2%), including all 3 children in whom a mixed sensorimotor nerve trunk was intentionally targeted; symptoms resolved within 12 weeks in all 6 children; no serious adverse events were documented. Conclusions: In this uncontrolled cohort, cryoneurolysis was associated with short-term, impairment-level reductions in spasticity and gains in passive ROM. Function was not measured, durability remains uncertain, and prospective controlled studies are needed.
+N1  - PMID: 43175135 | PMCID:  | Catégorie: Douleur & Neurolyse : Morton, Géniculés, Intercostaux & Clunéal
+L1  - https://mrthomaslef.github.io/biblioosteo/pdfs/PMID_43175135.pdf
+UR  - https://pubmed.ncbi.nlm.nih.gov/43175135/
+KW  - Cryoneurolyse
+KW  - Spasticité
+KW  - Sécurité
+KW  - Douleur neuropathique
+KW  - Échographie interventionnelle
+KW  - Durabilité
+KW  - Open Access
+ER  - 
+
+TY  - JOUR
 TI  - Local Control Options for Metastatic Disease in Sarcoma
 AU  - Foppele GF
 AU  - Gelderblom H
@@ -2831,6 +2942,33 @@ KW  - Radiofréquence pulsée
 KW  - Bloc nerveux
 KW  - Douleur pelvi-périnéale
 KW  - Pain Ther 2026
+ER  - 
+
+TY  - JOUR
+TI  - Perineural Dexmedetomidine Added to Dexamethasone in Ultrasound-Guided Pudendal Nerve Block: A Randomized Controlled Trial of Block Duration and Neurological Outcomes
+AU  - Deng Y
+AU  - Pan M
+AU  - Zhi Y
+AU  - Fang Q
+AU  - Meng M
+AU  - Li W
+JO  - Journal of clinical medicine
+PY  - 2026
+VL  - 15
+IS  - 23
+SP  - 9262
+DO  - 10.3390/jcm15239262
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Essai randomisé en double aveugle Gold Open Access publié dans *Journal of Clinical Medicine* (nov. 2026, IF 3,0) évaluant chez **70 patients** recevant un **bloc bilatéral échoguidé du nerf pudendal** (ropivacaïne 26,25 mg + dexaméthasone 5 mg par côté) l'ajout de **dexmédétomidine périneurale (25 µg/côté)** vs dexaméthasone seule : la combinaison double la durée du bloc sensitif (**médiane 26,9 h vs 12,6 h**, HR 0,326, p < 0,001), mais **sans bénéfice cliniquement significatif sur la douleur au repos** ni les spasmes vésicaux. En revanche, l'ajout de dexmédétomidine s'accompagne à ≥ 24 h d'une forte augmentation d'**engourdissements dans les territoires nerveux adjacents (40,6 % [13/32] vs 3,3 % [1/30])** et de **déficits sensitifs prolongés (12,5 % [4/32] vs 0 %, récupération en 14 à 90 jours)**, conduisant les auteurs à déconseiller son usage en routine. | Points clés : Essai randomisé en double aveugle (n = 70) évaluant l'ajout de dexmédétomidine (25 µg/côté) à ropivacaïne + dexaméthasone en bloc bilatéral échoguidé du nerf pudendal. ; Prolonge le bloc sensitif (26,9 h vs 12,6 h, p < 0,001) sans gain antalgique cliniquement pertinent sur la douleur au repos. ; Signal de tolérance neurologique net : 40,6 % d'engourdissements de territoires adjacents (vs 3,3 %) et 12,5 % de déficits sensitifs prolongés (14–90 j) vs 0 % — usage en routine non recommandé. | Pratique Cochin : Message pharmacologique de sécurité directement utile pour nos blocs tests anesthésiques échoguidés/TDM du nerf pudendal (`test_anesth` / `infil_art` / bilan pré-`cryo_neuro` pudendal à Cochin) : ne pas ajouter de dexmédétomidine périneurale en routine à la ropivacaïne + dexaméthasone. || [ABSTRACT ORIGINAL - EN] Background/Objectives: We assessed whether adding perineural dexmedetomidine to dexamethasone prolongs pudendal sensory block and improves comfort after transurethral prostate enucleation. Methods: In this randomized, double-blind trial, 70 patients received bilateral ultrasound-guided pudendal nerve blocks with ropivacaine 26.25 mg and dexamethasone 5 mg per side, with or without dexmedetomidine 25 μg per side. The primary outcome, the effective duration of sensory block, was the time from completion of bilateral injection to the first near-complete unilateral sensory recovery (cold-score sum ≥ 5/6) and was analyzed using an interval-censored Weibull proportional-hazards model. The trial was prospectively registered (Chinese Clinical Trial Registry, ChiCTR2500105754). Results: The as-randomized analysis included 70 patients; 68 contributed informative data. Sensory recovery was slower with the combination than with dexamethasone alone (hazard ratio [HR] 0.326, 95% confidence interval [CI] 0.195-0.547; p < 0.001), with Turnbull-estimated medians of 26.9 versus 12.6 h. Complete bilateral recovery was also slower (HR 0.234, 95% CI 0.110-0.498). The combination modestly reduced movement-evoked pain and bladder discomfort, but no between-group differences were detected in resting pain or bladder spasm. Among 62 patients with neurological assessment data, numbness in adjacent neural territories was detected from 24 h onward in 13/32 combination-group patients (40.6%) versus 1/30 dexamethasone-group patients (3.3%); prolonged sensory deficits were recorded in 4/32 (12.5%) versus 0/30 (0%), respectively. All four recovered completely (recovery times, 14-90 days); extended neurological outcomes were unknown for the other eight without protocol-scheduled follow-up data. Conclusions: Adding perineural dexmedetomidine to dexamethasone prolonged pudendal sensory block without clinically meaningful analgesic benefit; routine use is therefore not supported in this setting. The prolonged sensory deficits warrant further study but do not establish causation.
+N1  - PMID: 43175217 | PMCID:  | Catégorie: Cryoneurolyse du Nerf Pudendal & Névralgie Pelvi-Périnéale
+L1  - https://mrthomaslef.github.io/biblioosteo/pdfs/PMID_43175217.pdf
+UR  - https://pubmed.ncbi.nlm.nih.gov/43175217/
+KW  - Nerf pudendal
+KW  - Bloc pudendal
+KW  - Échographie interventionnelle
+KW  - Essai randomisé
+KW  - Dexmédétomidine
+KW  - Tolérance neurologique
+KW  - Open Access
 ER  - 
 
 TY  - JOUR
