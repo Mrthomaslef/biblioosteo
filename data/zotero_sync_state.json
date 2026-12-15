@@ -1,13 +1,13 @@
 {
-  "last_sync": "2026-12-14T06:11:24.821332+00:00",
+  "last_sync": "2026-12-15T06:06:51.876516+00:00",
   "user_id": 10722826,
   "username": "Mrthomaslef",
   "collection_key": "P8GXSZX2",
   "collection_name": "BiblioOstéo Cochin — RI & Imagerie",
-  "total_articles": 374,
+  "total_articles": 377,
   "subcollections": 10,
-  "pdfs_attached": 145,
-  "total_articles_synced": 374,
+  "pdfs_attached": 146,
+  "total_articles_synced": 377,
   "synced_pmids": [
     "12773675",
     "18635627",
@@ -382,7 +382,10 @@
     "43177893",
     "43179108",
     "43179391",
-    "43180384"
+    "43180384",
+    "43182528",
+    "43186693",
+    "43186721"
   ],
   "item_keys": {
     "40185927": "BH5BUMCA",
@@ -503,7 +506,10 @@
     "43179391": "XCNN9DUH",
     "43167506": "KSTPGT9W",
     "43179108": "PDIT3UF8",
-    "43180384": "4SAVPDVX"
+    "43180384": "4SAVPDVX",
+    "43186721": "5M4EBZPX",
+    "43186693": "72KB6UHP",
+    "43182528": "2JHX9FA8"
   },
   "total_synced": 365
 }

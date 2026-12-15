@@ -1,5 +1,60 @@
 [
   {
+    "id": "pmid-43186721",
+    "type": "article-journal",
+    "title": "Percutaneous cryoablation for local recurrence of surgically treated giant cell tumors of bone: a retrospective case series",
+    "container-title": "Journal of vascular and interventional radiology : JVIR",
+    "volume": "",
+    "issue": "",
+    "page": "109238",
+    "DOI": "10.1016/j.jvir.2026.109238",
+    "PMID": "43186721",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43186721/",
+    "author": [
+      {
+        "family": "Kanan",
+        "given": "A"
+      },
+      {
+        "family": "Bouhamama",
+        "given": "A"
+      },
+      {
+        "family": "Grillet",
+        "given": "F"
+      },
+      {
+        "family": "Stacoffe",
+        "given": "N"
+      },
+      {
+        "family": "Vaz",
+        "given": "G"
+      },
+      {
+        "family": "Bourbotte-Salmon",
+        "given": "F"
+      },
+      {
+        "family": "Gouin",
+        "given": "F"
+      },
+      {
+        "family": "Pilleul",
+        "given": "F"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Série rétrospective à long terme publiée dans *Journal of Vascular and Interventional Radiology (JVIR)* (Déc. 2026, IF 2,6) évaluant la **cryoablation percutanée guidée par l'image** chez **7 patients** (âge médian **45 ans**, extrêmes 21–66) présentant une **récidive locale post-chirurgicale de tumeur à cellules géantes osseuse (TCG)**. Avec un **suivi médian prolongé de 5,4 ans** (extrêmes 1,3–7 ans), une **disparition complète de la douleur** a été obtenue chez 100 % des patients symptomatiques (2/2) dans les 6 mois, et une **réponse radiologique** (ré-ossification progressive ou disparition du rehaussement) a été observée chez **6/7 patients (86 %)**. Une seule récidive asymptomatique a nécessité une chirurgie de rattrapage à 24 mois, et une complication d'ostéonécrose du scaphoïde est survenue.\n\n[ABSTRACT EN] Giant cell tumors of bone (GCTB) are benign but locally aggressive lesions with high recurrence rates after standard surgical procedures. This study evaluated the safety and long-term efficacy of percutaneous image-guided cryoablation in 7 patients (median age 45 years [range, 21-66]) with postoperative recurrent GCTB. Over a median follow-up of 5.4 years (range, 1.3-7), complete pain relief was achieved in all symptomatic patients (n=2) within 6 months. Radiological response, characterized by re-ossification or loss of enhancement, was observed in 6/7 patients (86%). One asymptomatic recurrence required salvage surgery at 24 months, and one case of scaphoid osteonecrosis occurred. Percutaneous cryoablation offered a viable minimally invasive alternative to repeated surgical interventions, providing durable local control for recurrent GCTB while minimizing treatment-related morbidity."
+  },
+  {
     "id": "pmid-42592941",
     "type": "article-journal",
     "title": "Vertically Unstable Pelvic Ring Injuries: Impact of Multilevel and Transsacral Fixation Strategy on Failure Rate",
@@ -587,6 +642,57 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Étude rétrospective publiée dans *Journal of Orthopaedic Surgery (Hong Kong)* (2026, IF 1,3) analysant la distribution squelettique des fractures avérées ou menaçantes et leur prise en charge locale chez **56 patients atteints de myélome multiple** (âge médian 73,5 ans, 2018–2023) : **94,6 % (53/56) présentaient des fractures vertébrales** (y compris des patients enregistrés uniquement pour une lésion périphérique !), attribuées en **IRM** directement au myélome chez **47 patients** et à une ostéoporose associée chez **6 patients**. Parmi les 47 atteintes vertébrales myélomateuses, **68 % (32/47) comportaient au moins 3 vertèbres fracturées**. Malgré cette charge fracturaire rachidienne majeure, la prise en charge locale s'est majoritairement limitée à un corset (60,4 %), avec **un seul patient traité par cyphoplastie par ballonnet** (2 niveaux) et 3 par radiothérapie ; 7 patients présentaient une lésion des os longs (dont 2 fractures fémorales avérées et 1 fracture menaçante stabilisées par enclouage).\n\n[ABSTRACT EN] PurposeTo describe the skeletal distribution of fractures and impending fractures in patients with multiple myeloma (MM) and the local treatment recorded at each site.MethodsWe reviewed patients treated for MM at one centre between February 2018 and March 2023 who had a fracture-related registration and a documented skeletal site. Two orthopaedic surgeons independently counted fractured vertebrae on available images. One assessed fracture cause on MRI. Sites and treatments were counted per patient.ResultsAmong 56 patients (median age 73.5 years), 53 (94.6%) had vertebral fractures, including two registered only for a limb lesion. MRI assessment attributed vertebral fractures to myeloma in 47 patients and to osteoporosis in six. Of the 47, 32 had at least three myeloma-related fractured vertebrae. Agreement on 1-2 versus ≥3 fractured vertebrae of any cause was 83.3% (40/48, κ = 0.67). Spinal support was documented in 32/53 patients with vertebral fractures (60.4%). Three patients had received radiotherapy, with palliative spinal fields confirmed in two. One patient underwent two-level balloon kyphoplasty during the study period. Seven patients had long-bone or clavicular lesions. Two completed femoral fractures and one impending femoral fracture were treated with intramedullary nailing. The four fractures of the humerus, clavicle or radius were managed nonoperatively.ConclusionIn this fracture-selected cohort, spinal image review revealed multilevel involvement even in patients registered only for a limb lesion. Spinal support was the most frequent local treatment, and femoral stabilisation included one impending fracture."
+  },
+  {
+    "id": "pmid-43186693",
+    "type": "article-journal",
+    "title": "Combined fixation with sacroiliac screw and retrograde S2 alar iliac screw for Day II pelvic crescent fractures : a finite element analysis and clinical study",
+    "container-title": "Bone & joint research",
+    "volume": "15",
+    "issue": "12",
+    "page": "1502-1511",
+    "DOI": "10.1302/2046-3758.1512.BJR-2026-0159.R2",
+    "PMID": "43186693",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43186693/",
+    "author": [
+      {
+        "family": "Liu",
+        "given": "G"
+      },
+      {
+        "family": "Chen",
+        "given": "Z"
+      },
+      {
+        "family": "Chen",
+        "given": "Z"
+      },
+      {
+        "family": "Guo",
+        "given": "H"
+      },
+      {
+        "family": "Dou",
+        "given": "M"
+      },
+      {
+        "family": "Li",
+        "given": "M"
+      },
+      {
+        "family": "Chen",
+        "given": "H"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude biomécanique (modélisation par éléments finis 3D sous charge verticale de **600 N** sur S1) et clinique publiée dans *Bone & Joint Research* (Déc. 2026, IF 4,7, Gold Open Access) introduisant une fixation percutanée combinée associant une **vis sacro-iliaque (SI)** et une **vis rétrograde S2 alaire-iliaque (retro-S2AI)** (Modèle D) pour les fractures en croissant du bassin de type Day II, comparée à 3 autres montages percutanés (double vis LC II [A], LC II + retro-S2AI [B], SI + LC II [C]) : le montage **SI + retro-S2AI** procure le **déplacement pelvien minimal** (**0,253 mm** vs 0,267 mm [C], 0,510 mm [B] et 0,546 mm [A]) avec une contrainte mécanique modérée sur les vis (**66,07 MPa** vs 70,03 MPa [C] et 143,33 MPa [B]). Dans la cohorte clinique, cette fixation combinée obtient une **consolidation fracturaire significativement supérieure** par rapport aux montages sans vis retro-S2AI (**p = 0,020**), tout en permettant la pose des deux vis en **décubitus dorsal**.\n\n[ABSTRACT EN] To enable more Day II crescent fractures to be addressed via percutaneous screw fixation, we introduced a retrograde S2 alar iliac (retro-S2AI) screw and proposed a novel combined fixation using sacroiliac (SI) screw and retro-S2AI screw. A 3D finite element model of Day II crescent fracture was simulated and assembled with four fixation models: model A fixation with double lateral compression (LC) II screws, model B fixation with a LC II screw and a retro-S2AI screw, model C fixation with a SI screw and a LC II screw, and the combined fixation with a SI screw and a retro-S2AI screw (model D). A vertical load of 600 N was applied to the upper endplate of the S1 vertebra. The displacement distribution of the pelvis, the stress distribution of the pelvis and screws were recorded and analyzed. Subsequently, the clinical practicality of the combined fixation was evaluated in the management of Day II crescent fractures. Under a load of 600 N, the maximum displacement of the pelvis was ranked as follows: model D (0.253 mm), model C (0.267 mm), model B (0.510 mm), and model A (0.546 mm). The maximum stress of screws was ranked as follows: model A (21.28 Mpa), model D (66.07 Mpa), model C (70.03 Mpa), and model B (143.33 Mpa). Model D can provide optimal biomechanical support while reducing screw stress distribution effectively. In the clinical study, the combined fixation revealed superior fracture healing compared with fixation without a retro-S2AI screw (p = 0.020). The retro-S2AI screw can achieve percutaneous screw fixation for Day II crescent fractures acting as a variant of SI screw. The novel combined fixation can provide superior biomechanical stability and promote fracture healing. Both screws were inserted with the patient in the supine position, which facilitated the concurrent management of associated anterior pelvic ring injuries."
   },
   {
     "id": "pmid-43144188",
@@ -2616,6 +2722,57 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Étude transversale en vie réelle publiée dans *Orthopedic Reviews* (2026, IF 1,4, Open Access) évaluant le devenir à long terme de **476 patients** ayant présenté une réponse ≥ 50 % à la fin d'un traitement par **stimulation nerveuse périphérique (PNS) temporaire de 60 jours** ciblant les nerfs innervant le genou pour gonalgie chronique (suivi moyen **19 ± 13 mois**, étendue **6 à 63 mois**) : **75 % des patients (358/476, IC 95 % 71–79 %)** n'ont nécessité **aucune intervention ultérieure** (ni radiofréquence géniculée, ni neurostimulation permanente, ni chirurgie). Parmi ces patients sans réintervention, **81 % (IC 95 % 76–84 %)** maintenaient un soulagement ≥ 50 % et/ou une amélioration cliniquement significative de la qualité de vie, de la fonction, de l'humeur ou du sommeil. Dans le sous-groupe naïf de chirurgie souhaitant différer une prothèse, **74 % (127/172)** n'avaient toujours pas été opérés au suivi.\n\n[ABSTRACT EN] Background Chronic knee pain affects approximately 25% of US adults and impairs function and quality of life (QoL). Sixty-day peripheral nerve stimulation (PNS) has reduced knee pain in randomized controlled trials and real-world studies. Objective To evaluate long-term patient-reported outcomes and progression to subsequent interventions among patients who used 60-day PNS for chronic knee pain and responded at end of treatment (EOT). Methods This real-world, IRB-approved, cross-sectional survey was conducted among adults who previously received 60-day PNS used for chronic knee pain and reported ≥50% pain relief at EOT. Leads targeted peripheral nerves innervating the knee. Outcomes included percent pain relief (Brief Pain Inventory-Short Form [BPI-SF] #8), reported use of subsequent interventions (radiofrequency ablation, permanent neurostimulation, or surgery), average pain (BPI-SF #5), worst pain (BPI-SF #3); patient global impression of change (PGIC) across QoL, function, mood, sleep, work productivity, and work attendance. Results The survey was completed by 476 participants an average of 19 months after start of 60-day PNS (SD 13; range 6-63). Overall, 75% of participants (n=358/476; 95% confidence intervals [CI]=[71%, 79%]) reported avoiding subsequent interventions after 60-day PNS, and among these participants, 81% (CI=[76%, 84%]) had ≥50% pain relief and/or clinically meaningful improvement in QoL, function, mood, and/or sleep. Among surgery-naïve participants who reported a goal of deferring knee surgery, 74% (n=127/172; CI=[67%, 80%]) did not report knee surgery through the time of survey follow-up. Conclusion Sixty-day PNS may produce durable, multi-domain improvements in patients who respond at EOT following treatment for chronic knee pain."
+  },
+  {
+    "id": "pmid-43182528",
+    "type": "article-journal",
+    "title": "Virtual reality simulation for training in genicular nerve radiofrequency ablation: A pilot comparative study",
+    "container-title": "Interventional pain medicine",
+    "volume": "5",
+    "issue": "4",
+    "page": "100848",
+    "DOI": "10.1016/j.inpm.2026.100848",
+    "PMID": "43182528",
+    "PMCID": "PMC13863946",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43182528/",
+    "author": [
+      {
+        "family": "Martin-Pinnell",
+        "given": "E"
+      },
+      {
+        "family": "Viana",
+        "given": "R"
+      },
+      {
+        "family": "Allison",
+        "given": "D"
+      },
+      {
+        "family": "Macaluso",
+        "given": "S"
+      },
+      {
+        "family": "Ngo",
+        "given": "G"
+      },
+      {
+        "family": "Reardon",
+        "given": "R"
+      },
+      {
+        "family": "Winberg",
+        "given": "L"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Essai pilote randomisé prospectif 1:1 publié dans *Interventional Pain Medicine* (Déc. 2026, IF 1,8, Open Access) comparant une séance de **30 minutes de simulation interactive en réalité virtuelle (VR)** à une formation conventionnelle de 30 minutes (diaporama, articles, planches anatomiques et vidéo procédurale) pour l'apprentissage de la **radiofréquence des nerfs géniculés (RFA)** chez **24 apprenants** : après ajustement sur les scores initiaux, le groupe **VR** a rapporté une **confiance procédurale**, une **préparation perçue**, une **efficacité d'apprentissage** et un **réalisme procédural** significativement supérieurs, avec une excellente tolérance (symptômes de cybercinétose absents ou minimes, 0 sévère). En revanche, le groupe conventionnel a obtenu de meilleurs scores sur le second quiz théorique d'anatomie, soulignant la complémentarité des deux approches.\n\n[ABSTRACT EN] Virtual reality (VR) simulation has emerged as a promising educational tool for procedural training, offering immersive, interactive environments in which learners can practice technical skills without risk to patients. Despite growing evidence supporting VR in medical education, its integration into interventional pain medicine training remains limited. To assess the feasibility and learner perceptions of a VR simulation-based training program for the genicular nerve radiofrequency ablation (RFA) procedure among medical trainees, comparing VR-based training to conventional teaching methods. This was a prospective, two-arm, randomized, non-blinded pilot study. Twenty-four medical students were randomized in a 1:1 allocation ratio to either interactive VR simulation training, in which participants could virtually perform the genicular nerve RFA procedure, or conventional training consisting of instructional slides, research articles, anatomical images, and a procedural video. Both training interventions were 30 minutes in duration. Outcomes included feasibility and acceptability, anatomy knowledge, procedural confidence, perceived preparedness, learning efficiency, perceived procedural realism, and simulator tolerability. All participants completed the study. In exploratory analyses adjusting for baseline scores, participants in the VR group reported greater confidence in performing the procedure, perceived preparedness for future procedures, perceived learning efficiency, and perceived procedural realism compared with the conventional training group. Findings for confidence in anatomy, confidence in needle technique, and Anatomy Quiz 1 were inconclusive, while participants in the conventional training group demonstrated higher scores on Anatomy Quiz 2. Simulator sickness symptoms were predominantly reported as none or mild, and no participants reported severe symptoms. VR simulation for genicular nerve RFA is a feasible and acceptable educational tool. Exploratory findings suggest that VR simulation may improve learner confidence, preparedness, and learning efficiency. VR may be a valuable comparator to conventional interventional pain training. Larger randomized trials are needed to confirm these findings and determine whether these benefits translate into improved objective procedural performance."
   },
   {
     "id": "pmid-43132918",
