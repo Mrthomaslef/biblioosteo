@@ -2005,6 +2005,108 @@
     "abstract": "[SYNTHÈSE FR] Étude rétrospective monocentrique publiée dans *EJNMMI Reports* (Déc. 2026, IF 1,7) évaluant les paramètres quantitatifs d'une **TEP/IRM 18F-FDG hybride** réalisée avant tout traitement chez **38 adultes porteurs d'un sarcome osseux** (âge médian 46 ans) avec ROI tumorale complète reportée sur les cartographies ADC : une corrélation inverse modérée existe entre activité métabolique et cellularité (**SUVmax/ADCmean** ρ = **-0,433**, p = 0,008 ; **SUVmean/ADCmean** ρ = **-0,438**, p = 0,006). Les SUV initiaux sont associés à la réponse histologique néoadjuvante de **Salzer-Kuntschik** (SUVmean ρ = 0,442, p = 0,039) et à la survie globale (**SUVmax HR = 7,8**, p = 0,004 ; **SUVmean HR = 6,5**, p = 0,007). Les **ratios intégrés SUV/ADC** obtiennent les meilleures performances pronostiques : **SUVmean/ADCmean** prédit à la fois la réponse histologique (ρ = **0,489**, p = 0,021) et surtout la **survie globale (HR = 18,5**, IC 95 % 4,5–76,1).\n\n[ABSTRACT EN] Background Bone sarcomas (BS) are a heterogeneous group of osseous malignancies affecting juvenile as well as adult patients. Due to their commonly aggressive character, predictive imaging parameters would be beneficial for patient risk stratification. Here, integrated 18 F-FDG-PET/MRI allows for the simultaneous acquisition of functional MRI information by diffusion-weighted imaging and metabolic data by 18 F-FDG-PET which may offer valuable predictive information for treatment response and survival. Thus, we assessed correlations between ADC and SUV as established parameters for tumour cellularity and metabolic activity and Salzer-Kuntschik scale (SKS) for treatment response as well as overall survival (OS) in adult BS. Results In a monocentric retrospective study, 38 adult patients with BS who underwent 18 F-FDG-PET/MRI before therapy start were evaluated (16 female, median age 46yrs [IQR: 26.5-61.3]). A polygonal ROI was drawn encompassing the entire tumour mass on fused PET/MR images to determine SUV max and SUV mean and copied onto the ADC maps to quantify ADC mean and ADC min . Dependencies between these parameters and SKS were analysed by Spearman's correlation coefficients and Hazard ratio for OS. Moderate inverse correlations between SUV max and ADC mean (ρ=-0.433, p = 0.008) and SUV mean and ADC mean (ρ=-0.438, p = 0.006) were observed. Furthermore, moderate correlations between SKS and SUV max (ρ = 0.427, p = 0.047), SUV mean (ρ = 0.442, p = 0.039) were seen as well as correlations between OS and SUV max (HR:7.8 95%-CI 1.915-32.04, p = 0.004) and SUV mean (HR:6.5, 95%-CI 1.7-25.7, p = 0.007). SUV/ADC-ratios showed strongest correlations (SUV max /ADC mean and SKS [ρ = 0.469, p = 0.028], SUV mean /ADC mean and SKS [ρ = 0.489, p = 0.021], SUV mean /ADC mean and OS [HR: 18.5, 95%-CI 4.5-76.1]). Conclusions Hence, our study demonstrates a moderate correlation between metabolic activity (SUV) and tumour cellularity (ADC) in BS and proposes SUV max and SUV mean as prognostic markers for neoadjuvant treatment response and OS. Additional SUV and ADC ratios increased the predictive correlations and underlined the complementary benefit of integrated PET/MRI."
   },
   {
+    "id": "pmid-43190791",
+    "type": "article-journal",
+    "title": "Sclerosing epithelioid fibrosarcoma of soft tissues: imaging features of an aggressive and radiologically underexplored sarcoma",
+    "container-title": "Skeletal radiology",
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "DOI": "10.1007/s00256-026-05469-9",
+    "PMID": "43190791",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43190791/",
+    "author": [
+      {
+        "family": "Ali",
+        "given": "N"
+      },
+      {
+        "family": "D'Agostino",
+        "given": "V"
+      },
+      {
+        "family": "Bigonzi",
+        "given": "B"
+      },
+      {
+        "family": "Toscano",
+        "given": "A"
+      },
+      {
+        "family": "Romagnoli",
+        "given": "C"
+      },
+      {
+        "family": "Righi",
+        "given": "A"
+      },
+      {
+        "family": "Crombé",
+        "given": "A"
+      },
+      {
+        "family": "Donati",
+        "given": "DM"
+      },
+      {
+        "family": "Spinnato",
+        "given": "P"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Série rétrospective de centre expert publiée dans *Skeletal Radiology* (Déc. 2026, IF 1,9) caractérisant les aspects IRM et TDM du **fibrosarcome épithélioïde sclérosant (SEF)** des parties molles chez **13 patients** (âge moyen **42,7 ans**, 16–75 ans) : **100 % des tumeurs étaient profondes**, préférentiellement à la **cuisse (53,8 %, 7/13)**. Sur les **10 IRM disponibles**, toutes (**10/10, 100 %**) montraient un **« triple sign » en T2** (coexistence d'aires en franc hyposignal fibreux, signal intermédiaire et franc hypersignal), associé à un **œdème péritumoral étendu** et des **remaniements kystiques**. Sur les **7 TDM disponibles**, **100 % (7/7)** mettaient en évidence des **calcifications intratumorales**. Des **métastases** étaient présentes au diagnostic ou au cours du suivi chez **53,8 % des patients (7/13)**, confirmant l'agressivité de ce sarcome rare.\n\n[ABSTRACT EN] To describe the imaging characteristics and clinical outcomes of a retrospective series of patients affected by Sclerosing Epithelioid Fibrosarcoma (SEF) of the soft tissues. A retrospective analysis including all the patients diagnosed with soft-tissue SEF in our sarcoma center (time range 2006-2023) was performed. Clinical records and available imaging examinations (with a particular focus on MRI and CT) were analyzed. Imaging studies available were reviewed according to an analysis grid incorporating features from the latest research on soft-tissue sarcoma. Presence of metastatic disease (at diagnosis and/or follow-up) and clinical outcomes data were also reviewed. The final cohort included 13 patients (7F, 6M, mean age = 42.7 years, range, 16-75 years). All tumors were deeply located soft-tissue masses, most commonly involving the thigh (7/13, 53.8%). Among the 10 patients with available MRI studies, the \"triple sign\" (simultaneous presence in T2w sequences of areas with low-, hypo-, and hyper-signal intensity), together with extensive peritumoral edema and cystic degeneration, was observed in all cases (10/10, 100%). Calcifications were identified in all 7 patients with CT available (7/7, 100%). Metastatic disease was observed in 7/13 (53.8%) patients, either at diagnosis or during follow-up. In our cohort, SEF demonstrates a prevalent imaging phenotype consisting of deep soft-tissue location, marked internal heterogeneity with a \"triple sign\" appearance, and internal calcifications."
+  },
+  {
+    "id": "pmid-43192824",
+    "type": "article-journal",
+    "title": "Top Five Arthropathies at the Elbow and their Imaging Appearances",
+    "container-title": "Seminars in musculoskeletal radiology",
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "DOI": "10.1055/a-3013-1666",
+    "PMID": "43192824",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43192824/",
+    "author": [
+      {
+        "family": "Koglin",
+        "given": "T"
+      },
+      {
+        "family": "Beyersdorf",
+        "given": "C"
+      },
+      {
+        "family": "Soussahn",
+        "given": "S"
+      },
+      {
+        "family": "Barger",
+        "given": "R"
+      },
+      {
+        "family": "Faraji",
+        "given": "N"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Revue didactique publiée dans *Seminars in Musculoskeletal Radiology* (Déc. 2026, IF 1,8) détaillant la sémiologie multimodale (**radiographie, TDM, TDM double énergie [DECT], IRM et échographie**) et l'évolution temporelle (de la phase précoce active aux séquelles évoluées) des **cinq arthropathies les plus fréquentes du coude** : **arthrose**, **polyarthrite rhumatoïde**, **goutte**, **chondrocalcinose (CPPD)** et **rhumatisme psoriasique**, complétée par les diagnostics différentiels critiques (**arthrite septique**, arthrite réactionnelle, arthropathie hémophilique et arthropathie neuropathique). L'article propose un **cadre diagnostique systématique** et un **algorithme d'imagerie** pour optimiser la caractérisation initiale et le suivi de la réponse thérapeutique.\n\n[ABSTRACT EN] Arthropathies of the elbow encompass a spectrum of degenerative, inflammatory, crystalline, infectious, and neuropathic conditions, each with characteristic imaging features that guide diagnosis, staging, and treatment monitoring. This review focuses on five arthropathies commonly encountered at the elbow-osteoarthritis, rheumatoid arthritis, gout, calcium pyrophosphate deposition disease, and psoriatic arthritis-with additional discussion of septic arthritis, reactive arthritis, hemophilic arthropathy, and neuropathic arthropathy. The pathophysiology, clinical correlates, and multimodality imaging features of each condition are presented, emphasizing temporal evolution from early and active disease to end-stage sequelae. Emphasis is placed on distinguishing imaging features across modalities, including radiography, computed tomography (CT), dual-energy CT (DECT), magnetic resonance imaging (MRI), and ultrasound. A systematic differential diagnosis framework and algorithmic imaging approach are provided to aid the radiologist in accurate interpretation and treatment response monitoring."
+  },
+  {
     "id": "pmid-42406393",
     "type": "article-journal",
     "title": "Genicular nerve radiofrequency treatment for chronic knee osteoarthritis pain:a systematic review and meta-analysis of randomized controlled trials utilizing image guidance",
@@ -2820,6 +2922,69 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Revue stratégique française publiée dans *Skeletal Radiology* (déc. 2026, IF 1,9 ; N. Stacoffe, J.-B. Pialat, T. Le Corroller et coll.) offrant un **algorithme décisionnel complet pour l'ablation percutanée des tumeurs rachidiennes bénignes et métastatiques** (antalgie, cytoréduction ou contrôle local durable en situation oligométastatique/oligoprogressive) : elle compare **modalités chaudes (RF bipolaire / MWA), froide (cryoablation avec suivi en temps réel de la boule de glace)** et **non-thermique (électrochimiothérapie / ECT)** en fonction de la topographie intravertebrale, du mur postérieur, de la proximité médullaire/radiculaire et des techniques de thermoprotection. Les auteurs insistent sur la **combinaison systématique avec une cimentoplastie ou une ostéosynthèse percutanée** dès qu'existe un risque mécanique, au sein d'une planification multidisciplinaire (chirurgie, radiothérapie stéréotaxique, traitements systémiques).\n\n[ABSTRACT EN] Image-guided percutaneous ablation of spinal tumors is increasingly used to achieve pain palliation, cytoreduction, or even durable local tumor control. Here, a precise knowledge of the local anatomy, and careful consideration of neural structures and vertebral stability are mandatory. This narrative review shows how local constraints specific to the spine guide the use of thermal and non-thermal ablation techniques for the management of both benign tumors and vertebral metastases. We emphasize the importance of the lesion location within the vertebra and its proximity to the neural structures for the decision making and ablation technique selection. We discuss the respective advantages of different ablation modalities and related compatibility with thermal protection, from the intraprocedural visualization of the ice ball during cryoablation to the promising role of electrochemotherapy in selected patients. In addition, because ablation does not address mechanical instability, we review the indications for vertebral augmentation or percutaneous fixation combined with ablation. In the spine, treatment intents now range from pain relief to long-term local tumor control in patients with oligometastatic or oligoprogressive disease. Therefore, we aim at proposing a practical algorithm that integrates the tumor type and dimensions, anatomical location, neurological risk, spinal stability, and treatment intent. Multidisciplinary planning remains essential to coordinate percutaneous ablation with surgery, external radiation, stereotactic radiation surgery, or systemic therapy while preserving neurological function and spine mobility."
+  },
+  {
+    "id": "pmid-43190893",
+    "type": "article-journal",
+    "title": "Feasibility of fascial space-based hydrodissection during cryoablation for early-stage breast cancer: a preliminary study",
+    "container-title": "La Radiologia medica",
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "DOI": "10.1007/s11547-026-02333-7",
+    "PMID": "43190893",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43190893/",
+    "author": [
+      {
+        "family": "Cao",
+        "given": "SL"
+      },
+      {
+        "family": "Zhao",
+        "given": "ZL"
+      },
+      {
+        "family": "Wei",
+        "given": "Y"
+      },
+      {
+        "family": "Cai",
+        "given": "WJ"
+      },
+      {
+        "family": "Yu",
+        "given": "N"
+      },
+      {
+        "family": "Wu",
+        "given": "J"
+      },
+      {
+        "family": "Peng",
+        "given": "LL"
+      },
+      {
+        "family": "Li",
+        "given": "Y"
+      },
+      {
+        "family": "Li",
+        "given": "SQ"
+      },
+      {
+        "family": "Yu",
+        "given": "MA"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude technique préliminaire publiée dans *La Radiologia Medica* (Déc. 2026, IF 8,9) décrivant et évaluant la faisabilité de l'**hydrodissection ciblée dans les espaces fasciaux** (objectif d'isolation ≥ **5 mm** en avant et en arrière de la lésion) au cours de la **cryoablation percutanée** de 19 tumeurs superficielles (cancer du sein précoce, 18 patientes) : l'hydrodissection fasciale a réussi dans **100 % des cas en avant (19/19)** avec une distance d'isolation moyenne de **1,0 ± 0,3 cm**, et dans **94,7 % des cas en arrière (18/19)** avec une distance de **1,1 ± 0,9 cm**. Aucune **brûlure cutanée**, aucun hématome ni déformation n'est survenu (ecchymoses cutanées transitoires 44,4 %) ; un seul cas (**5,6 %**) de lésion froide asymptomatique du muscle grand pectoral a été observé, directement corrélé à une hydrodissection postérieure insuffisante. Aucune récidive locale n'a été constatée sur 15 lésions suivies (médiane 11 mois) et 4/4 pièces de mastectomie ont confirmé l'absence de tumeur résiduelle viable.\n\n[ABSTRACT EN] This preliminary study aimed to describe the technical approach, imaging characteristics, feasibility, and short-term clinical outcomes of fascial space-based hydrodissection during cryoablation for early-stage breast cancer. This retrospective, single-center study included 18 patients with 19 breast cancer lesions. The technical details and imaging characteristics of hydrodissection and clinical outcomes were assessed. Successful hydrodissection was defined as an isolation distance ≥ 5 mm in both fascial spaces. Hydrodissection was successful for all the lesions (100%) in the anterior space, with an isolation distance of 1.0 ± 0.3 cm, and for 18 of the 19 lesions (94.7%) in the posterior space, with an isolation distance of 1.1 ± 0.9 cm. No local recurrence was observed among the 15 lesions during a median follow-up of 11 months, and four patients who subsequently underwent mastectomy had no residual viable tumors. No skin burns, hematomas, or breast shape distortion occurred. Skin bruising occurred in 8 of the 18 patients (44.4%), whereas transient breast edema and procedural pain occurred in all patients. One patient (5.6%) developed asymptomatic cold injury to the pectoralis major muscle, which was associated with inadequate posterior hydrodissection. This preliminary study provides the first description of technical details and imaging characteristics of fascial space-based hydrodissection during cryoablation. Hydrodissection appeared feasible and contributed to procedural safety, and by protecting the surrounding normal tissues, it may allow for a larger ablation zone. Given the retrospective, single-center design and limited sample size, these findings should be regarded as preliminary, and further studies are warranted."
   },
   {
     "id": "pmid-43052493",
@@ -10543,6 +10708,41 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Revue de synthèse experte publiée dans le numéro spécial de *Radiologic Clinics of North America* (sept. 2026, IF 2,6) dédiée aux **interventions musculo-squelettiques guidées par scanner (MSK-CTg-IR)** — englobant **l'ablation thermique tumorale, l'ostéosynthèse percutanée, la cimentoplastie/vertébroplastie, les biopsies osseuses/parties molles profondes et les procédures antalgiques rachidiennes** : formalise les règles d'**optimisation balistique** (voies d'abord obliques, double inclinaison, techniques coaxiales), de **protection thermique et mécanique des structures nobles** (hydrodissection, carbodissection, neuromonitoring), de **réduction de la dose d'irradiation** (acquisitions séquentielles ultra-basse dose, collimation étroite) et de résolution des difficultés per-procédurales (franchissement d'un os condensant, contrôle de fuite de ciment).\n\n[ABSTRACT EN] Computed tomography (CT)-guided musculoskeletal interventions (MSK-CTg-IR) are integral to modern interventional radiology, offering precise anatomic visualization, reproducibility, and accuracy for complex osseous and deep soft tissue procedures. These include biopsies, spinal pain interventions, vertebral augmentation, cementoplasty, osteosynthesis, and thermal ablation. Outcomes rely not only on imaging but also on lesion characteristics, workflow, radiation optimization, technical strategy, and patient interaction. Many practical insights remain underreported. This expert framework bridges theory and real-world practice, emphasizing planning, technical nuances, anatomic challenges, and troubleshooting. Success depends on anticipating procedural difficulties and adapting techniques dynamically to ensure safety, efficacy, and optimal patient outcomes."
+  },
+  {
+    "id": "pmid-43188186",
+    "type": "article-journal",
+    "title": "Risk factors for postoperative recurrence of abdominal wall endometriosis: a meta-analysis and a 24-year clinical cohort study",
+    "container-title": "BMC women's health",
+    "volume": "26",
+    "issue": "1",
+    "page": "",
+    "DOI": "10.1186/s12905-026-04902-4",
+    "PMID": "43188186",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43188186/",
+    "author": [
+      {
+        "family": "Liao",
+        "given": "J"
+      },
+      {
+        "family": "Han",
+        "given": "R"
+      },
+      {
+        "family": "Zhu",
+        "given": "H"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude combinée publiée dans *BMC Women's Health* (2026, IF 3,3, Gold Open Access) associant une **cohorte institutionnelle sur 24 ans de 259 patientes** opérées d'une **endométriose pariétale abdominale (AWE)** (suivi complet chez 202 patientes, taux de récidive **3,47 %**, 7/202) à une **méta-analyse globale de 8 études** (2020–2026) : trois facteurs sont significativement associés à la récidive — un **délai de latence court** entre la césarienne et les symptômes (**DM = -12,98 mois**, IC 95 % -20,71 à -5,24, p < 0,01 ; facteur le plus robuste en analyse de sensibilité), la **multifocalité lésionnelle** (**OR = 2,33**, IC 95 % 1,45–3,77, p < 0,01) et la **localisation sous-cutanée de Type I** (**OR = 1,87**, IC 95 % 1,16–3,01, p = 0,01). L'âge, l'IMC, la taille nodulaire, le nombre de césariennes, le type d'incision et l'hormonothérapie post-opératoire n'étaient pas significativement associés à la récidive (p > 0,05).\n\n[ABSTRACT EN] Abdominal wall endometriosis (AWE) is a common iatrogenic condition following cesarean delivery, yet robust evidence on factors associated with its recurrence remains limited. This study utilizes an integrated evidence synthesis design, combining a primary single-center institutional cohort with a systematic review and meta-analysis. The study employed a dual-axis complementary design. A retrospective cohort of 259 consecutive AWE patients from Peking University People's Hospital (2001-2025, with complete follow-up in 202 patients) was analyzed. A systematic meta-analysis of global literature (January 2020 to March 2026, 7 external studies plus the institutional dataset) was performed. Pooled odds ratios (OR) or mean differences (MD) with 95% confidence intervals (CI) were calculated using fixed- or random-effects models as appropriate. Sensitivity analyses (leave-one-out and model comparison) assessed robustness. The meta-analysis identified three factors associated with recurrence: short latent period (MD = -12.98 months, 95% CI: -20.71 to -5.24, P 0.05). The institutional recurrence rate was 3.47% (7/202). Short latent period was the most consistently associated factor with recurrence across sensitivity analyses. Type I localization and multifocality also showed associations in the pooled analysis, but these findings were sensitive to exclusion of individual studies (significance lost after omitting Zang et al. and Song et al., respectively). Short latent period was the most consistently associated factor with recurrence. Type I localization and multifocality showed associations in the pooled analysis, but these associations were sensitive to individual study exclusion. Our findings suggest that complete excision with an adequate surgical margin appears favorable, whereas limited excision may be associated with higher recurrence risk."
   },
   {
     "id": "pmid-42671500",
