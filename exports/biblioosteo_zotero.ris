@@ -516,6 +516,30 @@ KW  - Open Access
 ER  - 
 
 TY  - JOUR
+TI  - Lower-limb fibroadipose vascular anomaly: Clinical case report and literature review
+AU  - He Y
+AU  - Bai L
+AU  - Chen X
+AU  - Chen S
+AU  - Guo Y
+JO  - Vascular medicine (London, England)
+PY  - 2026
+VL  - 31
+IS  - 6
+SP  - 876-883
+DO  - 10.1177/1358863x261468722
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Cas clinique et revue narrative publiés dans *Vascular Medicine* (Déc. 2026, IF 2,2) synthétisant la présentation clinique, la corrélation radio-pathologique et les options thérapeutiques de l'**anomalie vasculaire fibro-adipeuse (FAVA)** des membres inférieurs, une malformation veino-lymphatique intramusculaire rare et souvent méconnue. L'**IRM** constitue l'examen de première intention pour identifier l'infiltration intralésionnelle caractéristique associant composantes **graisseuse, fibreuse, vasculaire et tissulaire**, tandis que l'**échographie haute résolution avec étude dynamique** joue un rôle irremplaçable pour détecter une **érosion corticale osseuse précoce** et l'extension aux plans adjacents. En l'absence de protocole standardisé, la prise en charge symptomatique repose sur un arsenal combinant **cryoablation percutanée**, **sclérothérapie**, **sirolimus oral** et **résection chirurgicale**, dont les indications et limites reposent directement sur la cartographie pré-procédurale multimodale. | Points clés : Revue radio-pathologique et thérapeutique de la FAVA des membres inférieurs publiée dans Vascular Medicine (Déc. 2026, IF 2,2). ; L'IRM (composantes graisseuse, fibreuse et vasculaire) et l'échographie haute résolution dynamique (détection précoce des érosions corticales) guident le diagnostic et les marges thérapeutiques. ; Arsenal thérapeutique individualisé associant cryoablation percutanée, sclérothérapie, sirolimus oral et chirurgie — la cryoablation étant particulièrement adaptée au stroma fibro-adipeux peu sensible à la sclérothérapie isolée. | Pratique Cochin : Directement pertinent pour nos cryoablations des parties molles (`cryo`) et bilans IRM de malformations vasculaires musculaires douloureuses à Cochin : la FAVA (anomalie vasculaire fibro-adipeuse, souvent mutée PIK3CA) répond classiquement mieux à la **cryoablation percutanée** qu'à la sclérothérapie seule en raison de sa forte composante fibro-graisseuse solide. || [ABSTRACT ORIGINAL - EN] Fibroadipose vascular anomaly (FAVA) is an extremely rare vascular malformation affecting the venous and lymphatic systems. Its rarity and overlapping features with other vascular anomalies make its diagnosis and management highly challenging. Magnetic resonance imaging (MRI) represents the first-line imaging modality for identifying intralesional fat, vascular, and soft tissue components, whereas high-resolution ultrasound with real-time dynamic imaging plays an irreplaceable role in detecting early cortical bone erosion and adjacent soft tissue invasion. To date, no standardized treatment protocol has been established, and clinical management is primarily symptomatic, including sclerotherapy, percutaneous cryoablation, oral sirolimus, and surgical resection. Importantly, surgical indications, resection boundaries, and procedural selection rely heavily on precise preoperative multimodal imaging evaluation. This narrative review summarizes the clinical, imaging, pathological, and therapeutic characteristics of FAVA, aiming to further clarify its typical imaging-pathological correlation, deepen the understanding of FAVA, and provide a reference for accurate clinical diagnosis and optimized individualized treatment of FAVA.
+N1  - PMID: 43200675 | PMCID:  | Catégorie: Cryoablation des Tumeurs Desmoïdes & Parties Molles
+UR  - https://pubmed.ncbi.nlm.nih.gov/43200675/
+KW  - FAVA
+KW  - Anomalie vasculaire fibro-adipeuse
+KW  - Cryoablation
+KW  - Sclérothérapie
+KW  - IRM parties molles
+KW  - Sirolimus
+ER  - 
+
+TY  - JOUR
 TI  - Concordance of Microbiological and Histopathological Examination of Bone Biopsies in Diagnosing Diabetic Foot Osteomyelitis, a Systematic Review
 AU  - Kadiri L
 AU  - Maher A
@@ -1139,6 +1163,29 @@ KW  - Polyarthrite rhumatoïde
 ER  - 
 
 TY  - JOUR
+TI  - Preoperative CT assessment of muscle health and early outcomes after robotic total hip arthroplasty
+AU  - Nasser E
+AU  - Chen AF
+AU  - Pan I
+AU  - Lan Z
+AU  - Mandell JC
+AU  - Wu JS
+JO  - Skeletal radiology
+PY  - 2026
+DO  - 10.1007/s00256-026-05466-y
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude rétrospective consécutive publiée dans *Skeletal Radiology* (Déc. 2026, IF 1,9) évaluant l'association entre les biomarqueurs musculaires extraits par **segmentation IA automatisée (TotalSegmentator)** sur le **scanner TDM de planification préopératoire** et les suites précoces après **prothèse totale de hanche (PTH) robot-assistée** chez **141 patients** arthrosiques (2020–2024). L'indice de masse musculaire squelettique (**SMI**) et la densité musculaire (**SMD**, reflet de la myostéatose) des muscles paraspinaux, iliopsoas et fessiers ont été analysés en régression linéaire multivariée ajustée sur l'âge, le sexe, l'IMC et le côté. Un **SMI plus élevé du moyen fessier** était indépendamment associé à une **plus grande distance de marche** dès la première séance de kinésithérapie (β = +15,71, p = 0,002), à des **pertes sanguines moindres** (β = -28,92, p = 0,002) et à une **durée d'hospitalisation réduite** (β = -0,25 jour, p = 0,007). Une **densité (SMD) plus élevée du moyen fessier** (moins d'infiltration graisseuse) prédisait également un moindre saignement (β = -4,63, p = 0,002), de même que le SMI paraspinal (β = -32,60, p = 0,02), alors qu'aucune mesure de l'iliopsoas n'était prédictive. | Points clés : Étude de 141 patients publiée dans Skeletal Radiology (Déc. 2026, IF 1,9) utilisant l'outil IA open-source TotalSegmentator sur le TDM préopératoire de PTH robot-assistée. ; Le moyen fessier est le meilleur prédicteur musculaire : SMI plus élevé → meilleure marche précoce (p = 0,002), moindre saignement (p = 0,002) et séjour plus court (p = 0,007) ; SMD plus élevée → moindre saignement (p = 0,002). ; Aucune mesure de l'iliopsoas n'était prédictive — confirme la spécificité biomécanique du moyen fessier en imagerie opportuniste de la hanche. | Pratique Cochin : Directement exploitable sur nos scanners préopératoires de hanche / bassin à Cochin (`msk_imaging`) : illustre la valeur pronostique opportuniste de la segmentation IA open-source (**TotalSegmentator**) pour quantifier la sarcopénie (SMI) et la dégénérescence graisseuse (SMD) du muscle moyen fessier sans surcoût d'acquisition ni irradiation supplémentaire. || [ABSTRACT ORIGINAL - EN] To evaluate the association between preoperative computed tomography (CT) measures of muscle health and early outcomes after robotic-assisted total hip arthroplasty (THA). This retrospective study included 141 consecutive patients with osteoarthritis who underwent planning CT and primary robotic-assisted THA by one surgeon (2020-2024). The open-source artificial intelligence medical image segmentation tool, TotalSegmentator, was used to segment paraspinal, iliopsoas, and gluteal muscles with automated slice selection. Skeletal muscle index (SMI) and skeletal muscle density (SMD) were calculated for each muscle and modeled against estimated blood loss, admission duration, and ambulation distance at the first postoperative physical therapy session with multivariable linear regression adjusted for age, sex, body mass index, and operative side. Adverse events were reported. Higher gluteus medius SMI was associated with greater ambulation distance (β = 15.71, 95% CI 5.98-25.44, P = 0.002), lower blood loss (β = - 28.92, 95% CI - 47.14 to - 10.71, P = 0.002; and shorter admission duration (β = - 0.25 days, P = 0.007). Higher gluteus medius SMD was associated with lower blood loss (β = - 4.63, P = 0.002). Paraspinal SMI was associated with lower blood loss (β = - 32.60, P = 0.02), and no iliopsoas measure was associated with any outcome. There were no deaths, one venous thromboembolism, and two readmissions. In this exploratory cohort, a larger gluteus medius on the preoperative planning CT was associated with greater early postoperative ambulation, and a less fatty gluteus medius with lower intraoperative blood loss, after robotic total hip arthroplasty.
+N1  - PMID: 43203332 | PMCID:  | Catégorie: Imagerie Ostéo-Articulaire Diagnostique & Suivi Post-Geste
+UR  - https://pubmed.ncbi.nlm.nih.gov/43203332/
+KW  - TDM hanche
+KW  - Intelligence artificielle
+KW  - TotalSegmentator
+KW  - Moyen fessier
+KW  - Sarcopénie
+KW  - Myostéatose
+KW  - PTH
+ER  - 
+
+TY  - JOUR
 TI  - Genicular nerve radiofrequency treatment for chronic knee osteoarthritis pain:a systematic review and meta-analysis of randomized controlled trials utilizing image guidance
 AU  - Peng YN
 AU  - Peng YH
@@ -1513,6 +1560,57 @@ KW  - Open Access
 ER  - 
 
 TY  - JOUR
+TI  - Genicular Artery Embolization for Inflammatory-Hypervascular Knee Osteoarthritis Pain: Translational Rationale, Evidence, and Clinical Boundaries
+AU  - Chen J
+AU  - He J
+AU  - He Y
+AU  - Yi H
+AU  - Liu Y
+AU  - He C
+JO  - Journal of inflammation research
+PY  - 2026
+VL  - 19
+SP  - 638273
+DO  - 10.2147/jir.s638273
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Revue critique approfondie publiée dans *Journal of Inflammation Research* (Déc. 2026, IF 4,6, Gold Open Access, PDF intégral disponible) analysant les bases biologiques, les phénotypes d'imagerie, les paramètres techniques, les preuves cliniques et les limites de sécurité de l'**embolisation des artères géniculées (GAE)** dans la **gonarthrose douloureuse**. La douleur arthrosique ne se résume pas à la perte cartilagineuse mais implique synovite, néo-angiogenèse aberrante, sensibilisation neuro-immune et anomalies osseuses sous-chondrales. Si les données mécanistiques, d'imagerie et les cohortes non contrôlées rapportent de façon répétée une amélioration antalgique et fonctionnelle à court et moyen terme après GAE, les **essais contrôlés randomisés versus procédure factice (sham)** et le suivi à long terme imposent une interprétation prudente : aucun effet modificateur de la maladie (DMOAD) ni algorithme de sélection des répondeurs validé en externe n'est encore établi. Les auteurs définissent les priorités méthodologiques (essais sham enrichis par biomarqueurs/IRM inflammatoire, standardisation des agents emboliques et surveillance structurale prolongée) requises avant une diffusion en pratique courante. | Points clés : Revue critique de référence publiée dans Journal of Inflammation Research (Déc. 2026, IF 4,6, Gold Open Access, PDF intégral disponible). ; Cible physiopathologique de la GAE : la synovite hypervasculaire et la néo-angiogenèse douloureuse (distincte de la dénervation directe par RF des nerfs géniculés `rf_genic`). ; Bilan nuancé des essais sham-contrôlés : pas encore de preuve d'effet structural modificateur de la maladie ni d'algorithme validé de sélection des répondeurs ; nécessité d'essais enrichis par IRM inflammatoire. | Pratique Cochin : Mise au point de référence essentielle pour positionner l'embolisation des artères géniculées (GAE) par rapport à nos procédures de **radiofréquence des nerfs géniculés (`rf_genic`)** et d'infiltration articulaire (`infil_art`) à Cochin : clarifie les phénotypes IRM inflammatoires candidats et rappelle avec rigueur les limites des essais contrôlés versus sham avant adoption systématique. || [ABSTRACT ORIGINAL - EN] Knee osteoarthritis pain is not explained by cartilage loss alone. Synovitis, aberrant angiogenesis, neuroimmune sensitization, subchondral bone abnormalities, mechanical overload, and central pain amplification may coexist in different proportions. Genicular artery embolization (GAE) has emerged as an image-guided vascular intervention intended to attenuate synovitis-associated hypervascularity and inflammatory-neurovascular pain signaling rather than to correct structural joint failure. This narrative critical review evaluates the inflammatory rationale, candidate imaging phenotypes, technical variables, clinical evidence, safety boundaries, and future research priorities for GAE in knee osteoarthritis pain. Mechanistic, animal, and imaging studies support the plausibility of targeting a synovial hypervascular pain phenotype, and uncontrolled cohorts repeatedly report short- to mid-term improvements in pain and function. However, sham-controlled trials and long-term controlled data require a more cautious interpretation of procedure-specific benefit and do not establish disease modification or validated responder selection. MRI and angiographic findings may inform phenotype reporting and trial enrichment, but no externally validated responder algorithm currently exists. Future progress requires biomarker-enriched sham-controlled and comparative trials, standardized embolic and safety reporting, paired inflammatory imaging and clinical endpoints, long-term structural surveillance, and externally validated prediction models before routine clinical adoption can be justified.
+N1  - PMID: 43195395 | PMCID: PMC13870676 | Catégorie: Douleur & Neurolyse : Morton, Géniculés, Intercostaux & Clunéal
+L1  - https://mrthomaslef.github.io/biblioosteo/pdfs/PMID_43195395.pdf
+UR  - https://pubmed.ncbi.nlm.nih.gov/43195395/
+KW  - Artères géniculées
+KW  - GAE
+KW  - Gonarthrose
+KW  - Embolisation
+KW  - Synovite
+KW  - RF géniculée
+KW  - Open Access
+ER  - 
+
+TY  - JOUR
+TI  - Psychosocial prognostic factors for pain and disability following minimally invasive interventional procedures in chronic low back pain: a systematic review and meta-analysis
+AU  - HajAli T
+AU  - Aouad M
+AU  - El Bcherawi N
+AU  - Rizk L
+AU  - Nseir M
+AU  - Naalbandian S
+AU  - Al-Jazzar M
+AU  - Paul Wolff A
+AU  - Soer R
+JO  - European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society
+PY  - 2026
+DO  - 10.1007/s00586-026-10589-w
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Revue systématique et méta-analyse enregistrée PROSPERO (GRADE / QUIPS) publiée dans *European Spine Journal* (Déc. 2026, IF 2,6) incluant **20 études (2 123 patients)** ayant subi un **geste interventionnel rachidien mini-invasif** pour lombalgie chronique (**infiltrations épidurales, radiculaires, facettaires, sacro-iliaques et radiofréquence de branche médiale**). Les symptômes dépressifs initiaux (évalués dans 14 études) étaient significativement associés à une **moindre amélioration de la douleur** à **≤ 1 mois** (**SMD = -0,74**, IC 95 % [-1,04 ; -0,45], I² = 0 %, soit **-1,63 point sur EVA 0–10**), à **3 mois** (**SMD = -0,26**, certitude modérée, soit **-0,57 point EVA**) et à **12 mois** (**SMD = -0,51**, certitude modérée, soit **-1,12 point EVA**), ainsi qu'à une **moindre amélioration fonctionnelle (ODI) à 3 mois** (**SMD = -0,45**, soit **-7,79 points sur 100**). Les données restaient insuffisantes ou très incertaines pour l'anxiété isolée à 6 mois et les autres facteurs psychosociaux. | Points clés : Méta-analyse PROSPERO / GRADE publiée dans European Spine Journal (Déc. 2026, IF 2,6) regroupant 20 études et 2 123 patients traités par infiltrations rachidiennes ou RF facettaire. ; Les symptômes dépressifs initiaux réduisent significativement le gain antalgique à ≤ 1 mois (-1,63 pt EVA), 3 mois (-0,57 pt) et 12 mois (-1,12 pt ; certitude modérée, I² = 0 %). ; Moindre amélioration fonctionnelle à 3 mois (-7,79 points ODI) — plaide pour un dépistage psychosocial systématique en amont des gestes rachidiens (`infil_rachis` / `rf_nerf`). | Pratique Cochin : Directement utile pour la consultation pré-geste de nos **infiltrations rachidiennes (`infil_rachis`)**, blocs tests (`test_anesth`) et **radiofréquences nerveuses (`rf_nerf`)** à Cochin : quantifie l'impact clinique réel des symptômes dépressifs sur la réponse antalgique (jusqu'à -1,63 point EVA à 1 mois et -1,12 point à 12 mois) et incite à dépister et co-traiter la composante anxio-dépressive avant les gestes itératifs. || [ABSTRACT ORIGINAL - EN] Introduction Response to minimally invasive interventional procedures for chronic low back pain (CLBP), including epidural, nerve root, facet, medial branch, sacroiliac and radiofrequency-based procedures is variable, and anatomical pathology alone doesn't fully explain outcomes. Psychosocial factors may contribute to this variability, but their prognostic value remains unclear. We conducted a systematic review and meta-analysis to evaluate psychosocial prognostic factors for pain and disability following these procedures for CLBP. Methods Seven databases and Google Scholar were searched on September 2, 2025 (PROSPERO CRD420251136453). Cohort studies and randomized trials of adults with CLBP undergoing minimally invasive interventional procedures were included. Risk of bias was assessed using the Quality in Prognosis Studies (QUIPS) tool. Random-effects meta-analyses were performed using standardized mean differences (SMDs), and certainty of evidence was evaluated using GRADE. Results Twenty studies (2,123 patients) were included; depressive symptoms were most frequently studied (n = 14). In unadjusted analyses, higher baseline depressive symptoms were associated with less pain improvement at ≤ 1 month (k = 4; SMD = -0.74; 95%CI [-1.04, -0.45]; I² = 0%; low-certainty evidence), 3 months (k = 2; SMD = -0.26; 95%CI [-0.44, -0.08]; I² = 0%; moderate-certainty evidence) and 12 months (k = 2; SMD = -0.51; 95%CI [-0.89, -0.12]; I² = 0%; moderate-certainty evidence), and with less functional improvement at 3 months (k = 2; SMD = -0.45; 95%CI [-0.70, -0.19]; low-certainty evidence). There was no association with functional improvement at 1.5 months (k = 2; SMD = -0.12; 95%CI [-0.46, 0.21]; low-certainty evidence). Evidence was very uncertain for depressive symptoms at all other time points and for anxiety symptoms at 6 months. Back-translation indicated that patients with higher versus lower baseline depressive symptoms, as defined within the included studies, experienced less improvement of 1.63 points (95%CI [0.99, 2.29]), 0.57 points (95%CI [0.18, 0.97]), and 1.12 points (95%CI [0.26, 1.96]) on the 0-10 pain scale at ≤ 1, 3, and 12 months, respectively, and 7.79 points (95%CI [3.29, 12.11]) on the 0-100 ODI at 3 months. Conclusion Only depression and anxiety could be meta-analyzed; data for other psychosocial domains were insufficient. Results were based on unadjusted estimates. Further high-quality prospective studies are needed to clarify the independent prognostic contribution of psychosocial factors and determine whether their assessment improves outcomes.
+N1  - PMID: 43197056 | PMCID:  | Catégorie: Douleur & Neurolyse : Morton, Géniculés, Intercostaux & Clunéal
+UR  - https://pubmed.ncbi.nlm.nih.gov/43197056/
+KW  - Infiltration rachidienne
+KW  - Radiofréquence facettaire
+KW  - Lombalgie chronique
+KW  - Facteurs psychosociaux
+KW  - Dépression
+KW  - Méta-analyse
+ER  - 
+
+TY  - JOUR
 TI  - Spine tumor ablation: hot, cold or non-thermal? A French perspective
 AU  - Stacoffe N
 AU  - Chalamet B
@@ -1704,6 +1802,7 @@ SP  - 21925682261505813
 DO  - 10.1177/21925682261505813
 AB  - [RÉSUMÉ CLINique COCHIN - FR] Analyse rétrospective de 204 fractures vertébrales thoraco-lombaires (176 patients, 119 fractures ostéoporotiques OVF d'âge moyen 72,5 ans et 85 fractures traumatiques à haute énergie VCF d'âge moyen 50,0 ans) traitées par implants d'expansion titane **SpineJack®** (*Global Spine Journal*, nov. 2026, IF 2,6, Open-Access) avec IRM pré-opératoire : prévalence élevée des lésions discales adjacentes (disque supérieur 68,1 %, disque inférieur 58,3 %, combinées 53,9 % selon la classification de Sander), la sévérité de l'atteinte discale n'étant pas prédite par la seule classification osseuse AOSpine/OF et n'empêchant pas la restauration anatomique par SpineJack. | Points clés : Sur 204 fractures traitées par SpineJack®, 68,1 % présentent une anomalie IRM du disque supérieur et 58,3 % du disque inférieur. ; La classification TDM de la fracture (AOSpine ou OF) ne prédit pas à elle seule la sévérité des lésions discales adjacentes, confirmant le caractère indispensable de l'IRM pré-opératoire. ; La présence de remaniements discaux fréquents chez le sujet ostéoporotique ne contre-indique pas la réduction anatomique par implants SpineJack® sous couvert d'un ciment PMMA haute viscosité. | Pratique Cochin : Directement lié au bilan IRM pré-thérapeutique et aux « Cimentoplasties / Kyphoplasties armées par implants SpineJack pour fractures vertébrales ostéoporotiques et traumatiques » réalisées à Cochin. || [ABSTRACT ORIGINAL - EN] Study DesignRetrospective secondary analysis.ObjectivesTo describe the frequency of concomitant disc abnormality on preoperative MRI in SpineJack®-treated thoracolumbar fractures and its association with fracture type and clinical parameters.MethodsFrom our published SpineJack® cohort (310 fractures, 2014-2022), 204 fractures in 176 patients with preoperative MRI were analyzed. Discs were graded (Sander et al.) by two readers independently, then by consensus; fractures by AOSpine or OF type. Analyses used exact tests, Spearman correlation and Firth logistic regression; the OVF-versus-VCF comparison was adjusted for age and sex. Other analyses were exploratory.Results119 fractures (58.3%) were OVFs (mean age 72.5 years) and 85 were VCFs (50.0 years). Superior, inferior and combined disc abnormality occurred in 68.1%, 58.3% and 53.9%. Superior abnormality was more frequent in OVFs than VCFs (73.9% vs 60.0%; crude OR 1.89, 95% CI 1.04-3.44), but not after adjustment (OR 1.29, 0.57-2.91). AOSpine type correlated with inferior disc grade in VCFs (ρ=0.247, p=0.023); OF type did not correlate with disc grade. Exploratory: higher inferior disc grade was associated with neurological deficit (7 events; OR per grade 1.93, 1.01-4.18) and less cement leakage (OR 0.59, 0.36-0.90).ConclusionsDisc abnormality is frequent in SpineJack®-treated thoracolumbar fractures. The higher frequency in OVFs is largely explained by age. Associations with neurological deficit and cement leakage are exploratory. Fracture classification alone does not predict disc abnormality severity.
 N1  - PMID: 42987922 | PMCID: PMC13739877 | Catégorie: Cimentoplastie & Vissage Percutané du Bassin
+L1  - https://mrthomaslef.github.io/biblioosteo/pdfs/PMID_42987922.pdf
 UR  - https://pubmed.ncbi.nlm.nih.gov/42987922/
 KW  - SpineJack
 KW  - Fracture vertébrale
@@ -4674,6 +4773,33 @@ KW  - Open Access
 ER  - 
 
 TY  - JOUR
+TI  - Development and validation of a machine learning model for predicting refracture risk in older adults with osteoporotic vertebral compression fractures
+AU  - Zhou Y
+AU  - Deng S
+AU  - He J
+AU  - Bao L
+AU  - Zhao X
+AU  - Wang A
+JO  - BMC geriatrics
+PY  - 2026
+VL  - 26
+IS  - 1
+SP  - 1623
+DO  - 10.1186/s12877-026-08308-7
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude multicentrique (3 hôpitaux) publiée dans *BMC Geriatrics* (Sept. 2026, IF 3,4, Gold Open Access) développant et validant de façon prospective externe un **modèle prédictif par machine learning (Elastic Net / ENET)** du risque de **refracture vertébrale à 1 an** chez **971 sujets âgés** hospitalisés pour fracture-tassement vertébrale ostéoporotique (cohorte de développement rétrospective n = 582 ; validation externe prospective n = 389). Au total, **185 patients (19,05 %)** ont présenté une nouvelle fracture vertébrale dans l'année. Parmi 7 algorithmes testés, **ENET** a obtenu la meilleure stabilité (AUC interne **0,709**, IC 95 % 0,621–0,789) et a sélectionné **trois prédicteurs indépendants** intégrés dans un nomogramme logistique : **DMO lombaire plus élevée** (facteur protecteur, **OR = 0,553**, IC 95 % 0,435–0,704, p < 0,001), **antécédent de fracture** (**OR = 2,276**, p < 0,001) et réalisation d'une **vertébroplastie percutanée (PVP)** (**OR = 2,602**, IC 95 % 1,672–4,050, p < 0,001). En validation externe prospective, le nomogramme a atteint une **AUC de 0,698** (IC 95 % 0,641–0,755) avec une excellente calibration (pente 0,9864, score de Brier 0,1404). | Points clés : Cohorte multicentrique de 971 patients (582 développement + 389 validation externe prospective) publiée dans BMC Geriatrics (IF 3,4, Gold Open Access) : 19,05 % de refractures vertébrales à 1 an. ; Le nomogramme issu du machine learning (ENET) repose sur 3 variables simples (AUC externe 0,698, calibration pente 0,986) : DMO lombaire (OR = 0,553), antécédent de fracture (OR = 2,276) et PVP (OR = 2,602). ; Confirme que les patients opérés par cimentoplastie vertébrale appartiennent à un groupe à très haut risque fracturaire à 1 an, imposant un traitement anti-ostéoporotique systématique. | Pratique Cochin : Directement utile pour la consultation post-cimentoplastie vertébrale (`cimento`) et la filière fracture/rhumatologie à Cochin : rappelle que 19 % des patients âgés présentent une refracture vertébrale dans l'année et que la vertébroplastie (marqueur de sévérité mécanique/ostéoporotique, OR = 2,60) impose un traitement anti-ostéoporotique agressif et un suivi rapproché. || [ABSTRACT ORIGINAL - EN] Background Osteoporotic vertebral compression fractures (OVCFs) are common among older adults and are associated with a high risk of subsequent vertebral refracture, which may result in functional decline and reduced quality of life. However, effective tools for identifying Older Adults at high risk of refracture remain limited. This study aimed to develop and validate a machine learning-based prediction model for estimating one-year vertebral refracture risk among Older Adults with OVCFs in China. Methods Older Adults with OVCFs admitted to three hospitals affiliated with Zunyi Medical University were included in this study. Patients admitted between July 2021 and July 2023 formed the retrospective development cohort (n = 582), which was randomly divided into a training cohort (n = 406) and an internal validation cohort (n = 176). Patients admitted between August 2023 and August 2024 formed the prospective external validation cohort (n = 402). After excluding 13 patients lost to follow-up, 389 patients constituted the external validation cohort. Seven machine learning models were developed using hyperparameter optimization and five-fold cross-validation. Model performance was assessed in the internal validation cohort using AUC, sensitivity, specificity, and accuracy. The machine-learning model with the most consistent validation performance was used to select predictors, which were then entered into a multivariable logistic regression model for nomogram development. The nomogram was subsequently externally validated for discrimination, calibration, and clinical utility using AUC, calibration metrics, Brier score, and decision curve analysis. Results Among the 971 included patients, 185 (19.05%) developed vertebral refracture within one year. Among the seven machine-learning models evaluated, ENET achieved the highest AUC in the internal validation cohort (0.709, 95% CI: 0.621-0.789) and the smallest difference in AUC between the training and internal validation cohorts. ENET was used for variable selection, retaining three predictors with non-zero standardized coefficients: lumbar bone mineral density (BMD) (- 0.157), percutaneous vertebroplasty (PVP) (0.111) and previous fracture history (0.103). These predictors were then entered into a multivariable logistic regression model, which constituted the final prediction model. Higher lumbar BMD was associated with a lower risk of refracture (OR = 0.553, 95% CI: 0.435-0.704, P Conclusions The ENET-assisted nomogram incorporating lumbar BMD, previous fracture history, and PVP provides an individualized approach for estimating one-year vertebral refracture risk in Older Adults with OVCFs. Although the model showed moderate discrimination, it may serve as a practical tool for early risk stratification when combined with comprehensive clinical assessment.
+N1  - PMID: 43193923 | PMCID:  | Catégorie: Cimentoplastie & Vissage Percutané du Bassin
+L1  - https://mrthomaslef.github.io/biblioosteo/pdfs/PMID_43193923.pdf
+UR  - https://pubmed.ncbi.nlm.nih.gov/43193923/
+KW  - Vertébroplastie
+KW  - Cimentoplastie
+KW  - Refracture vertébrale
+KW  - Ostéoporose
+KW  - Machine learning
+KW  - DMO
+KW  - Open Access
+ER  - 
+
+TY  - JOUR
 TI  - Short-course neoadjuvant denosumab followed by sagittal vertebral resection for spinal aneurysmal bone cysts: Outcomes of a standardized treatment strategy in 18 patients
 AU  - Xie D
 AU  - Yan H
@@ -5418,6 +5544,33 @@ KW  - Sélection des patients
 KW  - Épargne morphinique
 KW  - Revue systématique
 KW  - Cureus 2026
+ER  - 
+
+TY  - JOUR
+TI  - Multinerve Cryoneurolysis for Complex Shoulder Spasticity: Combined and Staged Treatment of Pectoral and Axillary Window Nerve Targets
+AU  - Winston P
+AU  - Alexander S
+AU  - Hashemi M
+AU  - Herzog S
+AU  - Funk S
+AU  - Swanston V
+AU  - MacRae F
+JO  - Archives of rehabilitation research and clinical translation
+PY  - 2026
+VL  - 8
+IS  - 4
+SP  - 100695
+DO  - 10.1016/j.arrct.2026.100695
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude de cohorte rétrospective publiée dans *Archives of Rehabilitation Research and Clinical Translation* (Déc. 2026, IF 2,0, Gold Open Access) évaluant la **cryoneurolyse percutanée échoguidée multi-nerfs** dans la **spasticité complexe de l'épaule** secondaire à une lésion du motoneurone supérieur chez **25 patients**. Le ciblage associe les **nerfs pectoraux médial et latéral** et les branches nerveuses intramusculaires de la **« triade axillaire »** (**grand dorsal, grand rond et subscapulaire**), traités soit **simultanément en une séance** (**n = 18**, âge médian 67,5 ans), soit **en deux séances séquentielles** (**n = 7**, âge médian 61 ans). Dans le groupe combiné, des **améliorations significatives des mobilités passives (ROM) en abduction et rotation externe** ainsi qu'une **réduction du score d'Ashworth modifié (MAS)** sur tous les mouvements ont été observées. Dans le groupe séquentiel, une amélioration initiale nette après cryoneurolyse pectorale a été suivie d'une régression partielle au long cours (sans retour à l'état basal), puis de **nouveaux gains fonctionnels** après la cryoneurolyse de la triade axillaire. | Points clés : Cohorte de 25 patients publiée dans Arch Rehabil Res Clin Transl (Déc. 2026, IF 2,0, Gold Open Access) évaluant la cryoneurolyse échoguidée multi-nerfs de l'épaule spastique. ; Ciblage anatomique des nerfs pectoraux médial/latéral et de la triade axillaire (grand dorsal, grand rond, subscapulaire) en 1 temps (n = 18) ou 2 temps (n = 7). ; Gains significatifs de mobilité passive (abduction et rotation externe) et diminution du score d'Ashworth modifié (MAS) sur l'ensemble des plans articulaires. | Pratique Cochin : Élargit le champ de nos cryoneurolyses échoguidées (`cryo_neuro`) à Cochin vers la neuro-orthopédie et la spasticité douloureuse réfractaire de l'épaule : montre la faisabilité et l'efficacité d'une approche multi-cibles (nerfs pectoraux + branches motrices intramusculaires du grand dorsal, grand rond et subscapulaire) en 1 ou 2 temps. || [ABSTRACT ORIGINAL - EN] Objective To investigate multinerve cryoneurolysis targeting the pectoral and axillary triad nerves for the management of complex shoulder spasticity. Design Single-center retrospective cohort study. Setting A single outpatient physical medicine and rehabilitation clinic. Participants Patients with upper motor neuron injuries who received percutaneous cryoneurolysis to the medial and lateral pectoral nerves and the intramuscular nerve branches of the latissimus dorsi, teres major, and subscapularis (referred to as the axillary triad). Interventions Participants underwent treatment with ultrasound-guided cryoneurolysis concurrently or sequentially (split into 2 separate sessions). Change over time is modeled separately for each group; the groups are not compared. Main outcome measures Maximum passive range of motion and Modified Ashworth Scale scores were measured during shoulder flexion, abduction, and external rotation at baseline and follow-up. Results A total of 25 participants were included in the cohort. In the concurrent treatment group (n=18; median age=67.5y), significant improvements were observed in shoulder abduction and external rotation passive range of motion, with reductions in Modified Ashworth Scale scores across all movements. In the staged treatment group (n=7; median age=61), a high probability of initial improvement after pectoral nerve cryoneurolysis was observed, followed by likely interval regression over a long follow-up period, without return to baseline and subsequent gains after axillary triad cryoneurolysis. Conclusions These findings suggest that a combined or staged treatment approach merits further investigation in patients with complex shoulder spasticity involving multiple muscle groups.
+N1  - PMID: 43201529 | PMCID:  | Catégorie: Douleur & Neurolyse : Morton, Géniculés, Intercostaux & Clunéal
+UR  - https://pubmed.ncbi.nlm.nih.gov/43201529/
+KW  - Cryoneurolyse
+KW  - Épaule
+KW  - Spasticité
+KW  - Nerfs pectoraux
+KW  - Échoguidage
+KW  - Neurolyse
+KW  - Open Access
 ER  - 
 
 TY  - JOUR

@@ -1048,6 +1048,49 @@
     "abstract": "[SYNTHÈSE FR] Cas clinique multidisciplinaire publié dans *Frontiers in Oncology* (Déc. 2026, IF 3,4, Gold Open Access) rapportant la prise en charge d'une **fibromatose agressive / tumeur desmoïde intra-abdominale géante** (**27 × 25 × 12 cm**, β-caténine positive) hypervasculaire comprimant et refoulant l'aorte abdominale et l'artère mésentérique supérieure (AMS) chez un homme de 49 ans. Après deux réunions de concertation pluridisciplinaire (RCP) formelles, un **protocole séquentiel en 3 étapes** a été retenu : (1) **embolisation artérielle supersélective par coils** des pédicules nourriciers, (2) **deux séances d'ablation percutanée par micro-ondes (MWA) échoguidée** sur 2 mois, puis (3) **résection radicale en bloc différée** après ~1 an d'observation. Le **volume tumoral a diminué d'environ 78 %** (de **4 241 cm³ à 938 cm³**), permettant une **résection R0 en bloc** avec seulement **200 mL de pertes sanguines per-opératoires** et **aucune récidive à 6 mois** post-opératoires. L'histologie montrait néanmoins une fine bande de tissu tumoral viable à l'interface péritumorale (plan de dissection vasculaire/digestive), soulignant la nécessité d'un suivi oncologique prolongé.\n\n[ABSTRACT EN] Giant intra-abdominal aggressive fibromatosis (AF) compressing and displacing the abdominal aorta and superior mesenteric artery (SMA) presents a profound treatment dilemma for which existing guidelines offer limited direction. We present a case in which structured multidisciplinary team (MDT) deliberation produced a staged interventional-to-surgical treatment strategy, and we examine the decision-making process that generated this approach. A 49-year-old male presented with a symptomatic 27 × 25 × 12 cm hypervascular intra-abdominal mass compressing and displacing the abdominal aorta and SMA, confirmed as beta-catenin-positive AF. A formal MDT comprising interventional radiology, ultrasound medicine, general surgery, medical oncology, pathology, and anesthesiology convened for two rounds of structured deliberation. The MDT debated upfront surgery versus multimodal downstaging and reached unanimous consensus on a three-stage protocol: (1) superselective coil embolization of feeding arteries, (2) two sessions of ultrasound-guided microwave ablation (MWA) over 2 months, and (3) radical en-bloc resection after an observation period of approximately one year. Tumor volume decreased by approximately 78% (from approximately 4,241 cm³ to 938 cm³, estimated with the ellipsoid formula). A zone of viable tumor was present at the peritumoral interface (the boundary between the tumor and the surrounding mesentery, bowel and major vessels) and corresponded to the plane along which the tumor was later dissected. R0 en-bloc resection was achieved with 200 mL intraoperative blood loss. No recurrence was detected at 6-month postoperative follow-up. This case suggests that structured MDT deliberation can generate hypothesis-worthy treatment strategies for rare tumors when existing guidelines offer no clear pathway. In this patient, staged embolization and MWA were followed by marked tumor shrinkage and a delayed R0 resection, but the respective contributions of the two interventions and of the observation period cannot be separated in a single case. The tissue plane used for dissection consisted of viable tumor rather than a fibrotic pseudocapsule, and whether this interface was modified by the interventions remains uncertain. Longer oncologic follow-up is required to assess durability."
   },
   {
+    "id": "pmid-43200675",
+    "type": "article-journal",
+    "title": "Lower-limb fibroadipose vascular anomaly: Clinical case report and literature review",
+    "container-title": "Vascular medicine (London, England)",
+    "volume": "31",
+    "issue": "6",
+    "page": "876-883",
+    "DOI": "10.1177/1358863x261468722",
+    "PMID": "43200675",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43200675/",
+    "author": [
+      {
+        "family": "He",
+        "given": "Y"
+      },
+      {
+        "family": "Bai",
+        "given": "L"
+      },
+      {
+        "family": "Chen",
+        "given": "X"
+      },
+      {
+        "family": "Chen",
+        "given": "S"
+      },
+      {
+        "family": "Guo",
+        "given": "Y"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Cas clinique et revue narrative publiés dans *Vascular Medicine* (Déc. 2026, IF 2,2) synthétisant la présentation clinique, la corrélation radio-pathologique et les options thérapeutiques de l'**anomalie vasculaire fibro-adipeuse (FAVA)** des membres inférieurs, une malformation veino-lymphatique intramusculaire rare et souvent méconnue. L'**IRM** constitue l'examen de première intention pour identifier l'infiltration intralésionnelle caractéristique associant composantes **graisseuse, fibreuse, vasculaire et tissulaire**, tandis que l'**échographie haute résolution avec étude dynamique** joue un rôle irremplaçable pour détecter une **érosion corticale osseuse précoce** et l'extension aux plans adjacents. En l'absence de protocole standardisé, la prise en charge symptomatique repose sur un arsenal combinant **cryoablation percutanée**, **sclérothérapie**, **sirolimus oral** et **résection chirurgicale**, dont les indications et limites reposent directement sur la cartographie pré-procédurale multimodale.\n\n[ABSTRACT EN] Fibroadipose vascular anomaly (FAVA) is an extremely rare vascular malformation affecting the venous and lymphatic systems. Its rarity and overlapping features with other vascular anomalies make its diagnosis and management highly challenging. Magnetic resonance imaging (MRI) represents the first-line imaging modality for identifying intralesional fat, vascular, and soft tissue components, whereas high-resolution ultrasound with real-time dynamic imaging plays an irreplaceable role in detecting early cortical bone erosion and adjacent soft tissue invasion. To date, no standardized treatment protocol has been established, and clinical management is primarily symptomatic, including sclerotherapy, percutaneous cryoablation, oral sirolimus, and surgical resection. Importantly, surgical indications, resection boundaries, and procedural selection rely heavily on precise preoperative multimodal imaging evaluation. This narrative review summarizes the clinical, imaging, pathological, and therapeutic characteristics of FAVA, aiming to further clarify its typical imaging-pathological correlation, deepen the understanding of FAVA, and provide a reference for accurate clinical diagnosis and optimized individualized treatment of FAVA."
+  },
+  {
     "id": "pmid-42826126",
     "type": "article-journal",
     "title": "Concordance of Microbiological and Histopathological Examination of Bone Biopsies in Diagnosing Diabetic Foot Osteomyelitis, a Systematic Review",
@@ -2283,6 +2326,53 @@
     "abstract": "[SYNTHÈSE FR] Revue didactique publiée dans *Seminars in Musculoskeletal Radiology* (Déc. 2026, IF 1,8) détaillant la sémiologie multimodale (**radiographie, TDM, TDM double énergie [DECT], IRM et échographie**) et l'évolution temporelle (de la phase précoce active aux séquelles évoluées) des **cinq arthropathies les plus fréquentes du coude** : **arthrose**, **polyarthrite rhumatoïde**, **goutte**, **chondrocalcinose (CPPD)** et **rhumatisme psoriasique**, complétée par les diagnostics différentiels critiques (**arthrite septique**, arthrite réactionnelle, arthropathie hémophilique et arthropathie neuropathique). L'article propose un **cadre diagnostique systématique** et un **algorithme d'imagerie** pour optimiser la caractérisation initiale et le suivi de la réponse thérapeutique.\n\n[ABSTRACT EN] Arthropathies of the elbow encompass a spectrum of degenerative, inflammatory, crystalline, infectious, and neuropathic conditions, each with characteristic imaging features that guide diagnosis, staging, and treatment monitoring. This review focuses on five arthropathies commonly encountered at the elbow-osteoarthritis, rheumatoid arthritis, gout, calcium pyrophosphate deposition disease, and psoriatic arthritis-with additional discussion of septic arthritis, reactive arthritis, hemophilic arthropathy, and neuropathic arthropathy. The pathophysiology, clinical correlates, and multimodality imaging features of each condition are presented, emphasizing temporal evolution from early and active disease to end-stage sequelae. Emphasis is placed on distinguishing imaging features across modalities, including radiography, computed tomography (CT), dual-energy CT (DECT), magnetic resonance imaging (MRI), and ultrasound. A systematic differential diagnosis framework and algorithmic imaging approach are provided to aid the radiologist in accurate interpretation and treatment response monitoring."
   },
   {
+    "id": "pmid-43203332",
+    "type": "article-journal",
+    "title": "Preoperative CT assessment of muscle health and early outcomes after robotic total hip arthroplasty",
+    "container-title": "Skeletal radiology",
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "DOI": "10.1007/s00256-026-05466-y",
+    "PMID": "43203332",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43203332/",
+    "author": [
+      {
+        "family": "Nasser",
+        "given": "E"
+      },
+      {
+        "family": "Chen",
+        "given": "AF"
+      },
+      {
+        "family": "Pan",
+        "given": "I"
+      },
+      {
+        "family": "Lan",
+        "given": "Z"
+      },
+      {
+        "family": "Mandell",
+        "given": "JC"
+      },
+      {
+        "family": "Wu",
+        "given": "JS"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude rétrospective consécutive publiée dans *Skeletal Radiology* (Déc. 2026, IF 1,9) évaluant l'association entre les biomarqueurs musculaires extraits par **segmentation IA automatisée (TotalSegmentator)** sur le **scanner TDM de planification préopératoire** et les suites précoces après **prothèse totale de hanche (PTH) robot-assistée** chez **141 patients** arthrosiques (2020–2024). L'indice de masse musculaire squelettique (**SMI**) et la densité musculaire (**SMD**, reflet de la myostéatose) des muscles paraspinaux, iliopsoas et fessiers ont été analysés en régression linéaire multivariée ajustée sur l'âge, le sexe, l'IMC et le côté. Un **SMI plus élevé du moyen fessier** était indépendamment associé à une **plus grande distance de marche** dès la première séance de kinésithérapie (β = +15,71, p = 0,002), à des **pertes sanguines moindres** (β = -28,92, p = 0,002) et à une **durée d'hospitalisation réduite** (β = -0,25 jour, p = 0,007). Une **densité (SMD) plus élevée du moyen fessier** (moins d'infiltration graisseuse) prédisait également un moindre saignement (β = -4,63, p = 0,002), de même que le SMI paraspinal (β = -32,60, p = 0,02), alors qu'aucune mesure de l'iliopsoas n'était prédictive.\n\n[ABSTRACT EN] To evaluate the association between preoperative computed tomography (CT) measures of muscle health and early outcomes after robotic-assisted total hip arthroplasty (THA). This retrospective study included 141 consecutive patients with osteoarthritis who underwent planning CT and primary robotic-assisted THA by one surgeon (2020-2024). The open-source artificial intelligence medical image segmentation tool, TotalSegmentator, was used to segment paraspinal, iliopsoas, and gluteal muscles with automated slice selection. Skeletal muscle index (SMI) and skeletal muscle density (SMD) were calculated for each muscle and modeled against estimated blood loss, admission duration, and ambulation distance at the first postoperative physical therapy session with multivariable linear regression adjusted for age, sex, body mass index, and operative side. Adverse events were reported. Higher gluteus medius SMI was associated with greater ambulation distance (β = 15.71, 95% CI 5.98-25.44, P = 0.002), lower blood loss (β = - 28.92, 95% CI - 47.14 to - 10.71, P = 0.002; and shorter admission duration (β = - 0.25 days, P = 0.007). Higher gluteus medius SMD was associated with lower blood loss (β = - 4.63, P = 0.002). Paraspinal SMI was associated with lower blood loss (β = - 32.60, P = 0.02), and no iliopsoas measure was associated with any outcome. There were no deaths, one venous thromboembolism, and two readmissions. In this exploratory cohort, a larger gluteus medius on the preoperative planning CT was associated with greater early postoperative ambulation, and a less fatty gluteus medius with lower intraoperative blood loss, after robotic total hip arthroplasty."
+  },
+  {
     "id": "pmid-42406393",
     "type": "article-journal",
     "title": "Genicular nerve radiofrequency treatment for chronic knee osteoarthritis pain:a systematic review and meta-analysis of randomized controlled trials utilizing image guidance",
@@ -3051,6 +3141,112 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Essai pilote randomisé prospectif 1:1 publié dans *Interventional Pain Medicine* (Déc. 2026, IF 1,8, Open Access) comparant une séance de **30 minutes de simulation interactive en réalité virtuelle (VR)** à une formation conventionnelle de 30 minutes (diaporama, articles, planches anatomiques et vidéo procédurale) pour l'apprentissage de la **radiofréquence des nerfs géniculés (RFA)** chez **24 apprenants** : après ajustement sur les scores initiaux, le groupe **VR** a rapporté une **confiance procédurale**, une **préparation perçue**, une **efficacité d'apprentissage** et un **réalisme procédural** significativement supérieurs, avec une excellente tolérance (symptômes de cybercinétose absents ou minimes, 0 sévère). En revanche, le groupe conventionnel a obtenu de meilleurs scores sur le second quiz théorique d'anatomie, soulignant la complémentarité des deux approches.\n\n[ABSTRACT EN] Virtual reality (VR) simulation has emerged as a promising educational tool for procedural training, offering immersive, interactive environments in which learners can practice technical skills without risk to patients. Despite growing evidence supporting VR in medical education, its integration into interventional pain medicine training remains limited. To assess the feasibility and learner perceptions of a VR simulation-based training program for the genicular nerve radiofrequency ablation (RFA) procedure among medical trainees, comparing VR-based training to conventional teaching methods. This was a prospective, two-arm, randomized, non-blinded pilot study. Twenty-four medical students were randomized in a 1:1 allocation ratio to either interactive VR simulation training, in which participants could virtually perform the genicular nerve RFA procedure, or conventional training consisting of instructional slides, research articles, anatomical images, and a procedural video. Both training interventions were 30 minutes in duration. Outcomes included feasibility and acceptability, anatomy knowledge, procedural confidence, perceived preparedness, learning efficiency, perceived procedural realism, and simulator tolerability. All participants completed the study. In exploratory analyses adjusting for baseline scores, participants in the VR group reported greater confidence in performing the procedure, perceived preparedness for future procedures, perceived learning efficiency, and perceived procedural realism compared with the conventional training group. Findings for confidence in anatomy, confidence in needle technique, and Anatomy Quiz 1 were inconclusive, while participants in the conventional training group demonstrated higher scores on Anatomy Quiz 2. Simulator sickness symptoms were predominantly reported as none or mild, and no participants reported severe symptoms. VR simulation for genicular nerve RFA is a feasible and acceptable educational tool. Exploratory findings suggest that VR simulation may improve learner confidence, preparedness, and learning efficiency. VR may be a valuable comparator to conventional interventional pain training. Larger randomized trials are needed to confirm these findings and determine whether these benefits translate into improved objective procedural performance."
+  },
+  {
+    "id": "pmid-43195395",
+    "type": "article-journal",
+    "title": "Genicular Artery Embolization for Inflammatory-Hypervascular Knee Osteoarthritis Pain: Translational Rationale, Evidence, and Clinical Boundaries",
+    "container-title": "Journal of inflammation research",
+    "volume": "19",
+    "issue": "",
+    "page": "638273",
+    "DOI": "10.2147/jir.s638273",
+    "PMID": "43195395",
+    "PMCID": "PMC13870676",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43195395/",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "J"
+      },
+      {
+        "family": "He",
+        "given": "J"
+      },
+      {
+        "family": "He",
+        "given": "Y"
+      },
+      {
+        "family": "Yi",
+        "given": "H"
+      },
+      {
+        "family": "Liu",
+        "given": "Y"
+      },
+      {
+        "family": "He",
+        "given": "C"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Revue critique approfondie publiée dans *Journal of Inflammation Research* (Déc. 2026, IF 4,6, Gold Open Access, PDF intégral disponible) analysant les bases biologiques, les phénotypes d'imagerie, les paramètres techniques, les preuves cliniques et les limites de sécurité de l'**embolisation des artères géniculées (GAE)** dans la **gonarthrose douloureuse**. La douleur arthrosique ne se résume pas à la perte cartilagineuse mais implique synovite, néo-angiogenèse aberrante, sensibilisation neuro-immune et anomalies osseuses sous-chondrales. Si les données mécanistiques, d'imagerie et les cohortes non contrôlées rapportent de façon répétée une amélioration antalgique et fonctionnelle à court et moyen terme après GAE, les **essais contrôlés randomisés versus procédure factice (sham)** et le suivi à long terme imposent une interprétation prudente : aucun effet modificateur de la maladie (DMOAD) ni algorithme de sélection des répondeurs validé en externe n'est encore établi. Les auteurs définissent les priorités méthodologiques (essais sham enrichis par biomarqueurs/IRM inflammatoire, standardisation des agents emboliques et surveillance structurale prolongée) requises avant une diffusion en pratique courante.\n\n[ABSTRACT EN] Knee osteoarthritis pain is not explained by cartilage loss alone. Synovitis, aberrant angiogenesis, neuroimmune sensitization, subchondral bone abnormalities, mechanical overload, and central pain amplification may coexist in different proportions. Genicular artery embolization (GAE) has emerged as an image-guided vascular intervention intended to attenuate synovitis-associated hypervascularity and inflammatory-neurovascular pain signaling rather than to correct structural joint failure. This narrative critical review evaluates the inflammatory rationale, candidate imaging phenotypes, technical variables, clinical evidence, safety boundaries, and future research priorities for GAE in knee osteoarthritis pain. Mechanistic, animal, and imaging studies support the plausibility of targeting a synovial hypervascular pain phenotype, and uncontrolled cohorts repeatedly report short- to mid-term improvements in pain and function. However, sham-controlled trials and long-term controlled data require a more cautious interpretation of procedure-specific benefit and do not establish disease modification or validated responder selection. MRI and angiographic findings may inform phenotype reporting and trial enrichment, but no externally validated responder algorithm currently exists. Future progress requires biomarker-enriched sham-controlled and comparative trials, standardized embolic and safety reporting, paired inflammatory imaging and clinical endpoints, long-term structural surveillance, and externally validated prediction models before routine clinical adoption can be justified."
+  },
+  {
+    "id": "pmid-43197056",
+    "type": "article-journal",
+    "title": "Psychosocial prognostic factors for pain and disability following minimally invasive interventional procedures in chronic low back pain: a systematic review and meta-analysis",
+    "container-title": "European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society",
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "DOI": "10.1007/s00586-026-10589-w",
+    "PMID": "43197056",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43197056/",
+    "author": [
+      {
+        "family": "HajAli",
+        "given": "T"
+      },
+      {
+        "family": "Aouad",
+        "given": "M"
+      },
+      {
+        "family": "El Bcherawi",
+        "given": "N"
+      },
+      {
+        "family": "Rizk",
+        "given": "L"
+      },
+      {
+        "family": "Nseir",
+        "given": "M"
+      },
+      {
+        "family": "Naalbandian",
+        "given": "S"
+      },
+      {
+        "family": "Al-Jazzar",
+        "given": "M"
+      },
+      {
+        "family": "Paul Wolff",
+        "given": "A"
+      },
+      {
+        "family": "Soer",
+        "given": "R"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Revue systématique et méta-analyse enregistrée PROSPERO (GRADE / QUIPS) publiée dans *European Spine Journal* (Déc. 2026, IF 2,6) incluant **20 études (2 123 patients)** ayant subi un **geste interventionnel rachidien mini-invasif** pour lombalgie chronique (**infiltrations épidurales, radiculaires, facettaires, sacro-iliaques et radiofréquence de branche médiale**). Les symptômes dépressifs initiaux (évalués dans 14 études) étaient significativement associés à une **moindre amélioration de la douleur** à **≤ 1 mois** (**SMD = -0,74**, IC 95 % [-1,04 ; -0,45], I² = 0 %, soit **-1,63 point sur EVA 0–10**), à **3 mois** (**SMD = -0,26**, certitude modérée, soit **-0,57 point EVA**) et à **12 mois** (**SMD = -0,51**, certitude modérée, soit **-1,12 point EVA**), ainsi qu'à une **moindre amélioration fonctionnelle (ODI) à 3 mois** (**SMD = -0,45**, soit **-7,79 points sur 100**). Les données restaient insuffisantes ou très incertaines pour l'anxiété isolée à 6 mois et les autres facteurs psychosociaux.\n\n[ABSTRACT EN] Introduction Response to minimally invasive interventional procedures for chronic low back pain (CLBP), including epidural, nerve root, facet, medial branch, sacroiliac and radiofrequency-based procedures is variable, and anatomical pathology alone doesn't fully explain outcomes. Psychosocial factors may contribute to this variability, but their prognostic value remains unclear. We conducted a systematic review and meta-analysis to evaluate psychosocial prognostic factors for pain and disability following these procedures for CLBP. Methods Seven databases and Google Scholar were searched on September 2, 2025 (PROSPERO CRD420251136453). Cohort studies and randomized trials of adults with CLBP undergoing minimally invasive interventional procedures were included. Risk of bias was assessed using the Quality in Prognosis Studies (QUIPS) tool. Random-effects meta-analyses were performed using standardized mean differences (SMDs), and certainty of evidence was evaluated using GRADE. Results Twenty studies (2,123 patients) were included; depressive symptoms were most frequently studied (n = 14). In unadjusted analyses, higher baseline depressive symptoms were associated with less pain improvement at ≤ 1 month (k = 4; SMD = -0.74; 95%CI [-1.04, -0.45]; I² = 0%; low-certainty evidence), 3 months (k = 2; SMD = -0.26; 95%CI [-0.44, -0.08]; I² = 0%; moderate-certainty evidence) and 12 months (k = 2; SMD = -0.51; 95%CI [-0.89, -0.12]; I² = 0%; moderate-certainty evidence), and with less functional improvement at 3 months (k = 2; SMD = -0.45; 95%CI [-0.70, -0.19]; low-certainty evidence). There was no association with functional improvement at 1.5 months (k = 2; SMD = -0.12; 95%CI [-0.46, 0.21]; low-certainty evidence). Evidence was very uncertain for depressive symptoms at all other time points and for anxiety symptoms at 6 months. Back-translation indicated that patients with higher versus lower baseline depressive symptoms, as defined within the included studies, experienced less improvement of 1.63 points (95%CI [0.99, 2.29]), 0.57 points (95%CI [0.18, 0.97]), and 1.12 points (95%CI [0.26, 1.96]) on the 0-10 pain scale at ≤ 1, 3, and 12 months, respectively, and 7.79 points (95%CI [3.29, 12.11]) on the 0-100 ODI at 3 months. Conclusion Only depression and anxiety could be meta-analyzed; data for other psychosocial domains were insufficient. Results were based on unadjusted estimates. Further high-quality prospective studies are needed to clarify the independent prognostic contribution of psychosocial factors and determine whether their assessment improves outcomes."
   },
   {
     "id": "pmid-43132918",
@@ -9312,6 +9508,53 @@
     "abstract": "[SYNTHÈSE FR] Étude de cohorte publiée dans *BMC Geriatrics* (sept. 2026, IF 3,4, Open Access) comparant deux protocoles de **sédation procédurale sans opioïdes** en décubitus ventral lors de **476 augmentations vertébrales** chez des patients âgés (433 patients, 51–96 ans ; **136 paires appariées par score de propension** sur 19 covariables) : **étomidate (0,2 mg/kg)** vs **midazolam (0,04 mg/kg)**. L'étomidate est associé à une **douleur mémorisée significativement moindre (−1,23 point EN ; douleur sévère ≥7 : 5,9 % vs 29,4 %)**, **moins de mouvements interrompant le geste (−0,60 épisode)**, une **meilleure satisfaction (+1,55 point)** et une **sortie de SSPI plus précoce de 6,3 minutes**, sans différence statistiquement détectable d'événements cardiorespiratoires. Les auteurs restent rigoureusement prudents (design avant/après non aveugle, données exploratoires).\n\n[ABSTRACT EN] Vertebral augmentation for osteoporotic fracture is done under procedural sedation because the patients are old, often carry several chronic conditions, and are unfit for general anesthesia. Guidelines warn against benzodiazepines in older adults and against pairing them with an opioid. Etomidate and midazolam have not been compared for this procedure. This retrospective before-and-after cohort covers 476 consecutive vertebral augmentation procedures in 433 patients (aged 51 to 96 years; 40 procedures, 8.4%, in patients younger than 65) treated by one surgeon, using midazolam 0.04 mg/kg until December 2020 and etomidate 0.2 mg/kg thereafter. The surgeon gave the sedative, no opioid was used, and all patients were prone. Propensity-score matching on 19 covariates yielded 136 matched pairs of procedures. Co-primary outcomes, selected before analysis, were recalled pain rated after emergence on a numeric rating scale and the number of movements that interrupted the procedure. Because sedative choice followed calendar period, segmented regression was applied to the full series with autocorrelation-robust standard errors. Recalled pain differed by - 1.23 (95% CI - 1.55 to - 0.90) and pain of 7 or above was recalled by 5.9% versus 29.4%; movements interrupting the procedure differed by - 0.60 (- 0.80 to - 0.39). Peak Ramsay depth differed by + 0.24 (+ 0.00 to + 0.47; p = 0.056), and Ramsay 3 or above was reached by 87.5% versus 75.0%. No statistically detectable difference was found in cardiorespiratory events. Patient satisfaction differed by + 1.55 (+ 1.25 to + 1.85) and recovery-area discharge came 6.3 min earlier. Segmented regression showed a step change at the switch, but placebo cutoffs within the midazolam era produced changes of similar or larger size in recalled pain. Procedures performed during the etomidate era were associated with lower recalled pain scores, fewer recorded interruptions from patient movement, and shorter recovery-room stays than matched procedures from the midazolam era. Because sedative choice was determined entirely by calendar period, no outcome was assessed blind, and respiratory and drug-specific adverse events were incompletely captured, these findings are hypothesis generating and do not establish comparative efficacy or safety."
   },
   {
+    "id": "pmid-43193923",
+    "type": "article-journal",
+    "title": "Development and validation of a machine learning model for predicting refracture risk in older adults with osteoporotic vertebral compression fractures",
+    "container-title": "BMC geriatrics",
+    "volume": "26",
+    "issue": "1",
+    "page": "1623",
+    "DOI": "10.1186/s12877-026-08308-7",
+    "PMID": "43193923",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43193923/",
+    "author": [
+      {
+        "family": "Zhou",
+        "given": "Y"
+      },
+      {
+        "family": "Deng",
+        "given": "S"
+      },
+      {
+        "family": "He",
+        "given": "J"
+      },
+      {
+        "family": "Bao",
+        "given": "L"
+      },
+      {
+        "family": "Zhao",
+        "given": "X"
+      },
+      {
+        "family": "Wang",
+        "given": "A"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude multicentrique (3 hôpitaux) publiée dans *BMC Geriatrics* (Sept. 2026, IF 3,4, Gold Open Access) développant et validant de façon prospective externe un **modèle prédictif par machine learning (Elastic Net / ENET)** du risque de **refracture vertébrale à 1 an** chez **971 sujets âgés** hospitalisés pour fracture-tassement vertébrale ostéoporotique (cohorte de développement rétrospective n = 582 ; validation externe prospective n = 389). Au total, **185 patients (19,05 %)** ont présenté une nouvelle fracture vertébrale dans l'année. Parmi 7 algorithmes testés, **ENET** a obtenu la meilleure stabilité (AUC interne **0,709**, IC 95 % 0,621–0,789) et a sélectionné **trois prédicteurs indépendants** intégrés dans un nomogramme logistique : **DMO lombaire plus élevée** (facteur protecteur, **OR = 0,553**, IC 95 % 0,435–0,704, p < 0,001), **antécédent de fracture** (**OR = 2,276**, p < 0,001) et réalisation d'une **vertébroplastie percutanée (PVP)** (**OR = 2,602**, IC 95 % 1,672–4,050, p < 0,001). En validation externe prospective, le nomogramme a atteint une **AUC de 0,698** (IC 95 % 0,641–0,755) avec une excellente calibration (pente 0,9864, score de Brier 0,1404).\n\n[ABSTRACT EN] Background Osteoporotic vertebral compression fractures (OVCFs) are common among older adults and are associated with a high risk of subsequent vertebral refracture, which may result in functional decline and reduced quality of life. However, effective tools for identifying Older Adults at high risk of refracture remain limited. This study aimed to develop and validate a machine learning-based prediction model for estimating one-year vertebral refracture risk among Older Adults with OVCFs in China. Methods Older Adults with OVCFs admitted to three hospitals affiliated with Zunyi Medical University were included in this study. Patients admitted between July 2021 and July 2023 formed the retrospective development cohort (n = 582), which was randomly divided into a training cohort (n = 406) and an internal validation cohort (n = 176). Patients admitted between August 2023 and August 2024 formed the prospective external validation cohort (n = 402). After excluding 13 patients lost to follow-up, 389 patients constituted the external validation cohort. Seven machine learning models were developed using hyperparameter optimization and five-fold cross-validation. Model performance was assessed in the internal validation cohort using AUC, sensitivity, specificity, and accuracy. The machine-learning model with the most consistent validation performance was used to select predictors, which were then entered into a multivariable logistic regression model for nomogram development. The nomogram was subsequently externally validated for discrimination, calibration, and clinical utility using AUC, calibration metrics, Brier score, and decision curve analysis. Results Among the 971 included patients, 185 (19.05%) developed vertebral refracture within one year. Among the seven machine-learning models evaluated, ENET achieved the highest AUC in the internal validation cohort (0.709, 95% CI: 0.621-0.789) and the smallest difference in AUC between the training and internal validation cohorts. ENET was used for variable selection, retaining three predictors with non-zero standardized coefficients: lumbar bone mineral density (BMD) (- 0.157), percutaneous vertebroplasty (PVP) (0.111) and previous fracture history (0.103). These predictors were then entered into a multivariable logistic regression model, which constituted the final prediction model. Higher lumbar BMD was associated with a lower risk of refracture (OR = 0.553, 95% CI: 0.435-0.704, P Conclusions The ENET-assisted nomogram incorporating lumbar BMD, previous fracture history, and PVP provides an individualized approach for estimating one-year vertebral refracture risk in Older Adults with OVCFs. Although the model showed moderate discrimination, it may serve as a practical tool for early risk stratification when combined with comprehensive clinical assessment."
+  },
+  {
     "id": "pmid-43118361",
     "type": "article-journal",
     "title": "Short-course neoadjuvant denosumab followed by sagittal vertebral resection for spinal aneurysmal bone cysts: Outcomes of a standardized treatment strategy in 18 patients",
@@ -10794,6 +11037,57 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Revue systématique (*Cureus*, sept. 2026, IF 1,0) évaluant l'intérêt clinique de l'**ablation par radiofréquence préopératoire des nerfs géniculés (GNRFA) réalisée en amont d'une prothèse totale de genou (PTG)** : l'analyse des essais prospectifs randomisés et des cohortes observationnelles confirme l'**excellente sécurité de la GNRFA préopératoire (aucune hausse des complications chirurgicales ou infectieuses prothétiques)** et suggère sur les bases de données rétrospectives une **réduction potentielle des renouvellements d'opioïdes à long terme**, mais démontre qu'**appliquée de façon systématique à une population chirurgicale tout-venant non sélectionnée, la GNRFA préopératoire n'améliore de manière significative ni la douleur postopératoire aiguë, ni la durée de séjour, ni les scores fonctionnels à moyen et long terme**, justifiant de **réserver cette procédure aux patients stratifiés à haut risque (douleur préopératoire sévère, sensibilisation centrale ou contre-indication temporaire/définitive à la chirurgie)**.\n\n[ABSTRACT EN] Persistent postsurgical pain and poor functional recovery remain significant challenges following total knee arthroplasty, with patients presenting with severe preoperative pain, central sensitization, or psychological comorbidities at elevated risk. Preoperative genicular nerve radiofrequency ablation aims to preemptively block nociceptive signaling via thermal neuro-destruction or sensory neuromodulation, but its clinical utility remains debated. This systematic review evaluates whether ablation improves functional outcomes, pain trajectories, and opioid consumption after primary joint replacement, focusing on vulnerable populations. Following established reporting guidelines, major biomedical databases were comprehensively searched to identify prospective randomized trials and observational studies evaluating functional scores, pain intensity, opioid consumption, length of stay, and complication rates. No clear increase in reported complications was identified in the available studies, although the evidence base is insufficient to exclude uncommon adverse events. Trial evidence showed no statistically or clinically meaningful improvements in medium- to long-term functional scores, acute postoperative pain, or length of stay compared to control procedures. While retrospective database data suggested a potential reduction in long-term opioid refills, none of the available literature stratified outcomes based on baseline patient risk profiles. Preoperative genicular nerve radiofrequency ablation is safe, but current evidence does not support its routine, unselected application in general surgical populations. Its true clinical value remains untested in high-risk individuals predisposed to chronic postsurgical pain, highlighting a clear need for targeted, risk-stratified trials."
+  },
+  {
+    "id": "pmid-43201529",
+    "type": "article-journal",
+    "title": "Multinerve Cryoneurolysis for Complex Shoulder Spasticity: Combined and Staged Treatment of Pectoral and Axillary Window Nerve Targets",
+    "container-title": "Archives of rehabilitation research and clinical translation",
+    "volume": "8",
+    "issue": "4",
+    "page": "100695",
+    "DOI": "10.1016/j.arrct.2026.100695",
+    "PMID": "43201529",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43201529/",
+    "author": [
+      {
+        "family": "Winston",
+        "given": "P"
+      },
+      {
+        "family": "Alexander",
+        "given": "S"
+      },
+      {
+        "family": "Hashemi",
+        "given": "M"
+      },
+      {
+        "family": "Herzog",
+        "given": "S"
+      },
+      {
+        "family": "Funk",
+        "given": "S"
+      },
+      {
+        "family": "Swanston",
+        "given": "V"
+      },
+      {
+        "family": "MacRae",
+        "given": "F"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude de cohorte rétrospective publiée dans *Archives of Rehabilitation Research and Clinical Translation* (Déc. 2026, IF 2,0, Gold Open Access) évaluant la **cryoneurolyse percutanée échoguidée multi-nerfs** dans la **spasticité complexe de l'épaule** secondaire à une lésion du motoneurone supérieur chez **25 patients**. Le ciblage associe les **nerfs pectoraux médial et latéral** et les branches nerveuses intramusculaires de la **« triade axillaire »** (**grand dorsal, grand rond et subscapulaire**), traités soit **simultanément en une séance** (**n = 18**, âge médian 67,5 ans), soit **en deux séances séquentielles** (**n = 7**, âge médian 61 ans). Dans le groupe combiné, des **améliorations significatives des mobilités passives (ROM) en abduction et rotation externe** ainsi qu'une **réduction du score d'Ashworth modifié (MAS)** sur tous les mouvements ont été observées. Dans le groupe séquentiel, une amélioration initiale nette après cryoneurolyse pectorale a été suivie d'une régression partielle au long cours (sans retour à l'état basal), puis de **nouveaux gains fonctionnels** après la cryoneurolyse de la triade axillaire.\n\n[ABSTRACT EN] Objective To investigate multinerve cryoneurolysis targeting the pectoral and axillary triad nerves for the management of complex shoulder spasticity. Design Single-center retrospective cohort study. Setting A single outpatient physical medicine and rehabilitation clinic. Participants Patients with upper motor neuron injuries who received percutaneous cryoneurolysis to the medial and lateral pectoral nerves and the intramuscular nerve branches of the latissimus dorsi, teres major, and subscapularis (referred to as the axillary triad). Interventions Participants underwent treatment with ultrasound-guided cryoneurolysis concurrently or sequentially (split into 2 separate sessions). Change over time is modeled separately for each group; the groups are not compared. Main outcome measures Maximum passive range of motion and Modified Ashworth Scale scores were measured during shoulder flexion, abduction, and external rotation at baseline and follow-up. Results A total of 25 participants were included in the cohort. In the concurrent treatment group (n=18; median age=67.5y), significant improvements were observed in shoulder abduction and external rotation passive range of motion, with reductions in Modified Ashworth Scale scores across all movements. In the staged treatment group (n=7; median age=61), a high probability of initial improvement after pectoral nerve cryoneurolysis was observed, followed by likely interval regression over a long follow-up period, without return to baseline and subsequent gains after axillary triad cryoneurolysis. Conclusions These findings suggest that a combined or staged treatment approach merits further investigation in patients with complex shoulder spasticity involving multiple muscle groups."
   },
   {
     "id": "pmid-42782915",
