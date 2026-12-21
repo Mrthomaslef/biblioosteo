@@ -919,6 +919,136 @@
     "abstract": "[SYNTHÈSE FR] Étude de cohorte rétrospective publiée dans *Orthopedic Reviews* (Déc. 2026, IF 1,4, Gold Open Access, PDF intégral disponible) évaluant les trajectoires antalgiques (échelle numérique **EN 0–10**) et les résultats cliniques (**MacNab modifié**) sur **3 mois** après **kyphoplastie par ballonnet** chez **115 patients** (**125 vertèbres** thoraco-lombaires traitées entre janvier 2024 et mars 2026 ; âge moyen **71,4 ans**, 68,7 % de femmes, **82,6 % pris en charge dans les 14 jours** suivant le début des symptômes). L'EN moyenne a chuté de **8,23 avant geste** à **3,41 à J3** (réduction intra-patient **-4,83 points**) puis **0,99 à 3 mois** (réduction **-7,24 points** ; p < 0,001 à tous les temps, test de Friedman χ² = 215,1, **W de Kendall = 0,94**). À 3 mois, **93,0 % des patients (107/115 ; IC 95 % : 86,8–96,9 %)** étaient classés **excellents** selon MacNab et 7,0 % moyens (8/115). Les auteurs soulignent de façon transparente l'absence de bras contrôle et de recueil systématique des complications.\n\n[ABSTRACT EN] Background Osteoporotic vertebral compression fractures cause substantial pain and disability. Short-term outcome data after balloon kyphoplasty remain limited in Vietnam. Objective To describe three-month pain trajectories and modified MacNab outcomes after balloon kyphoplasty in a Vietnamese hospital cohort. Methods This retrospective single-center cohort included 115 patients treated from January 2024 through March 2026. NRS pain scores were recorded before kyphoplasty, on postoperative day 3, and at month 3. Physician-assigned modified MacNab categories were recorded independently of NRS. Repeated NRS measurements were analyzed with the Friedman test and pairwise Wilcoxon signed-rank tests with Holm adjustment. Results The cohort comprised 115 patients and 125 treated vertebrae; mean age was 71.4 years, 68.7% were women, and 95 patients (82.6%) presented within 14 days of symptom onset. Mean NRS decreased from 8.23 at baseline to 3.41 on day 3 and 0.99 at month 3. Mean within-patient reductions were 4.83 and 7.24 points, respectively (all Holm-adjusted p Conclusion Recorded pain scores declined and favorable clinical outcomes were common during three months of follow-up. Complete-case selection, mixed follow-up modes, absence of a comparator, and unavailable systematic safety data preclude causal effectiveness or safety conclusions."
   },
   {
+    "id": "pmid-43216843",
+    "type": "article-journal",
+    "title": "Safety of image-guided percutaneous osteosynthesis: A six-year cohort study",
+    "container-title": "Diagnostic and interventional imaging",
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "DOI": "10.1016/j.diii.2026.12.003",
+    "PMID": "43216843",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43216843/",
+    "author": [
+      {
+        "family": "Felicia",
+        "given": "C"
+      },
+      {
+        "family": "Dien",
+        "given": "E"
+      },
+      {
+        "family": "Lavigne",
+        "given": "J"
+      },
+      {
+        "family": "Chalamet",
+        "given": "B"
+      },
+      {
+        "family": "Ben-Rejeb",
+        "given": "MI"
+      },
+      {
+        "family": "Boulade",
+        "given": "W"
+      },
+      {
+        "family": "Massy",
+        "given": "E"
+      },
+      {
+        "family": "Mesny",
+        "given": "E"
+      },
+      {
+        "family": "Confavreux",
+        "given": "CB"
+      },
+      {
+        "family": "Pialat",
+        "given": "JB"
+      },
+      {
+        "family": "Stacoffe",
+        "given": "N"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Cohorte rétrospective multicentrique sur **6 ans (2020–2025)** publiée dans *Diagnostic and Interventional Imaging* (Déc. 2026, IF 3,9) évaluant la fréquence, la sévérité (classification **CIRSE modifiée**, grade ≥ 3 = majeure), la chronologie (per-procédurale, précoce ≤ 30 j, tardive > 30 j) et la prise en charge des complications après **ostéosynthèse percutanée guidée par TDM ou CBCT**. Sur **630 patients** (362 femmes ; âge médian 69 ans) totalisant **662 interventions** et **1 018 vis** — dont **88,1 % au niveau du bassin** (583/662) pour indications traumatiques, fractures par insuffisance ou lésions oncologiques — au moins une complication est survenue dans **9,8 %** des procédures (65/662) et une **complication majeure dans 3,5 %** (23/662). Des séquelles persistantes n'ont été observées que dans **0,9 %** des cas (6/662) et **aucune infection (0 %)** n'a été rapportée. Les événements per-procéduraux étaient majoritairement des **fuites de ciment asymptomatiques**, et les événements tardifs principalement des **migrations de vis**. Le taux de complications variait significativement selon la **trajectoire / corridor de vissage** (*p* ajusté < 0,001), alors que l'**indication** (traumatique, insuffisance ou oncologique) n'était pas associée aux complications après ajustement sur la cimentoplastie associée et le nombre de vis (*p* = 0,335).\n\n[ABSTRACT EN] Image-guided percutaneous screw fixation is increasingly used for traumatic, insufficiency and oncologic bone lesions, but its safety profile across indications and screw trajectories remains poorly documented. The purpose of this study was to analyze the frequency, severity, timing and management of complications after computed tomography (CT) or cone-beam CT (CBCT) guided percutaneous osteosynthesis. This multicenter retrospective cohort included consecutive procedures from 2020 to 2025. Complications were classified as intraprocedural, early (≤ 30 days) or delayed (> 30 days), and graded using the modified Cardiovascular and Interventional Radiological Society of Europe (CIRSE) classification (i.e., grade ≥ 3 being considered major). Rates were compared using Fisher exact tests with Benjamini-Hochberg correction. Associated factors were identified using multivariable logistic regression analysis. A total of 630 patients (362 women; median age, 69 years) underwent 662 interventions involving 1018 screws; 583/662 (88.1%) involved the pelvis. At least one complication occurred after 65/662 procedures (9.8%) and a major complication after 23/662 (3.5%). Persistent sequelae were observed after six interventions (0.9%), and no infections were identified. Intraprocedural events were predominantly asymptomatic cement leakages, and delayed events were predominantly screw migrations. Complication rates differed according to screw trajectory (adjusted P < 0.001), whereas indication was not associated with complications after adjustment for cement augmentation and number of screws (P = 0.335). CT- or CBCT-guided percutaneous osteosynthesis has a favorable safety profile across a wide range of indications and osseous corridors, with major complications after 3.5% of procedures and no infection."
+  },
+  {
+    "id": "pmid-43213798",
+    "type": "article-journal",
+    "title": "Predictive value of sarcopenia-related indicators and bone mineral density for vertebral refracture after PKP: a multicenter exploratory machine learning study",
+    "container-title": "Frontiers in medicine",
+    "volume": "13",
+    "issue": "",
+    "page": "1983223",
+    "DOI": "10.3389/fmed.2026.1983223",
+    "PMID": "43213798",
+    "PMCID": "PMC13881574",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43213798/",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "J"
+      },
+      {
+        "family": "Cao",
+        "given": "D"
+      },
+      {
+        "family": "Jiang",
+        "given": "Z"
+      },
+      {
+        "family": "Li",
+        "given": "Y"
+      },
+      {
+        "family": "Zhan",
+        "given": "X"
+      },
+      {
+        "family": "Hai",
+        "given": "H"
+      },
+      {
+        "family": "Jin",
+        "given": "H"
+      },
+      {
+        "family": "Miswan",
+        "given": "MFM"
+      },
+      {
+        "family": "Shuid",
+        "given": "AN"
+      },
+      {
+        "family": "Li",
+        "given": "X"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude multicentrique exploratoire (4 hôpitaux, 2016–2024) publiée dans *Frontiers in Medicine* (Déc. 2026, IF 3,1, Gold Open Access, PDF intégral 18 p. disponible) ayant inclus **980 patients** traités par **kyphoplastie percutanée (PKP)** pour fracture vertébrale ostéoporotique par compression, dont **147 (15,0 %)** ont présenté une **refracture vertébrale dans les 2 ans**. À partir de 24 variables cliniques, d'imagerie et procédurales (split 7:3 : 687 entraînement / 293 test), la sélection LASSO a retenu **5 prédicteurs indépendants** : le ratio d'infiltration graisseuse musculaire en IRM (**MR-FIR**), le score **SARC-F**, la **circonférence du mollet**, le **volume de ciment injecté** et la **densité minérale osseuse en L3 (L3BMD)**. Parmi quatre algorithmes évalués (régression logistique, XGBoost, SVM, Naive Bayes), **XGBoost** a obtenu la meilleure discrimination sur le jeu test avec une **AUC de 0,851** (IC95 % : 0,797–0,904 ; sensibilité 81,8 %, spécificité 76,7 %) contre 0,784 pour la régression logistique. L'analyse SHAP a classé l'importance des facteurs : **circonférence du mollet > MR-FIR > L3BMD > volume de ciment > SARC-F**. Les auteurs rappellent toutefois que la **calibration reste suboptimale (score de Brier = 0,141)** et le bénéfice en courbe de décision limité, nécessitant une validation externe avant déploiement clinique.\n\n[ABSTRACT EN] To integrate sarcopenia phenotypes and bone quality parameters to develop an exploratory machine learning-based prediction model for vertebral refracture after percutaneous kyphoplasty (PKP). Vertebral refracture remains a concern after PKP. Sarcopenia and reduced bone quality have been associated with adverse postoperative outcomes. Although prediction models incorporating muscle and bone parameters have been reported, their generalizability and clinical utility require further evaluation. A total of 980 patients with osteoporotic vertebral compression fractures who underwent PKP at four hospitals in Ningxia between January 2016 and June 2024 were enrolled, of whom 147 (15.0%) developed refracture within 2 years postoperatively. Twenty-four clinical, imaging, and surgical parameters were collected. The dataset was first split into a training set (n = 687) and a test set (n = 293) at a 7:3 ratio. Feature selection and hyperparameter tuning were confined to the training set. The test set was held out from feature selection, model fitting and hyperparameter tuning, but was used for exploratory algorithm comparison and post hoc threshold selection. Four models-Logistic regression, XGBoost, SVM, and Naive Bayes-were constructed. LASSO selected five predictors: MR-FIR, SARC-F score, calf circumference, cement volume, and L3BMD. The XGBoost model achieved the highest observed test-set AUC of 0.851 (95% CI: 0.797-0.904), with a sensitivity of 81.8% and specificity of 76.7%, with a numerically higher AUC than logistic regression(AUC = 0.784). Although discrimination was good, calibration was suboptimal (Brier score 0.141). SHAP analysis revealed that calf circumference > MR-FIR > L3BMD > cement volume > SARC-F were the predominant contributing predictors. In this exploratory analysis, the XGBoost model showed good discrimination but suboptimal calibration and limited decision-curve benefit. It should not yet be used for clinical decision-making; external validation and calibration are required."
+  },
+  {
     "id": "pmid-43144188",
     "type": "article-journal",
     "title": "S53P4 Bioactive Glass Reconstruction of a Pediatric Distal Fibular Aneurysmal Bone Cyst Following Progression after Initial Doxycycline Sclerotherapy: A Case Report",
@@ -2581,6 +2711,61 @@
     "abstract": "[SYNTHÈSE FR] Mise au point didactique publiée dans *Seminars in Musculoskeletal Radiology* (Déc. 2026, IF 1,8) résumant les **cinq notions indispensables en imagerie des lésions du tendon distal du triceps**. L'insertion distale sur l'olécrâne présente une architecture stratifiée complexe associant un **tendon conjoint superficiel** (formé par les chefs long et latéral), une **insertion myo-osseuse profonde du chef médial** et des **expansions fasciales postéro-latérale et postéro-médiale** vers l'avant-bras. En conséquence, des ruptures qui paraissent cliniquement complètes — y compris en présence d'une rétraction ou d'une **avulsion osseuse (« fleck sign »)** — s'avèrent souvent **incomplètes en per-opératoire** lorsque le chef médial profond reste continu. L'**échographie** constitue un excellent examen initial (tendon superficiel) tandis que l'**IRM** reste la référence pour caractériser précisément les deux couches, la rétraction, les lésions capsulaires associées du coude et orienter la décision chirurgicale.\n\n[ABSTRACT EN] Abstract Injuries to the distal triceps tendon are complex, by virtue of the complex anatomy of the distal insertion. The insertion is made up of a superficial conjoined tendon formed by the long and lateral heads, a deep myo-osseous insertion of the medial head, and posterolateral and posteromedial fascial expansions into the forearm. As a result, tears that can appear complete clinically, even when retraction or bony avulsion are present, are often found to be incomplete intraoperatively. Knowledge of this unique distal insertional anatomy may aid in diagnostic interpretation and encourage clarity and consistency when describing injuries. Ultrasound may be an initial imaging test given the superficial nature of the tendon, whilst MRI may have been described as the gold standard, however both modalities require a detailed knowledge of the insertional anatomy and patterns of injury. Distal triceps injuries can be associated with other regional pathology of the adjacent capsular structures. A variety of systemic conditions may also predispose patients to distal triceps injuries. In reviewing the anatomy and outlining the common patterns of injury, the authors present high-yield learning points that may improve patient care."
   },
   {
+    "id": "pmid-43216072",
+    "type": "article-journal",
+    "title": "Deep learning model integrating MRI and clinical data for differentiating tuberculous and pyogenic spondylitis",
+    "container-title": "Insights into imaging",
+    "volume": "17",
+    "issue": "1",
+    "page": "",
+    "DOI": "10.1186/s13244-026-02513-z",
+    "PMID": "43216072",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43216072/",
+    "author": [
+      {
+        "family": "Zhu",
+        "given": "W"
+      },
+      {
+        "family": "Chen",
+        "given": "W"
+      },
+      {
+        "family": "Zhou",
+        "given": "Z"
+      },
+      {
+        "family": "Guo",
+        "given": "Y"
+      },
+      {
+        "family": "Zhang",
+        "given": "N"
+      },
+      {
+        "family": "Li",
+        "given": "J"
+      },
+      {
+        "family": "Li",
+        "given": "L"
+      },
+      {
+        "family": "Xiong",
+        "given": "W"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude rétrospective publiée dans *Insights into Imaging* (Déc. 2026, IF 4,1, Gold Open Access SpringerOpen, PDF intégral 13 p. disponible) développant et validant un modèle de **deep learning multimodal** intégrant des séquences **IRM STIR sagittales et axiales** et des **variables cliniques** pour différencier la **spondylodiscite pyogénique** de la **spondylodiscite tuberculeuse** chez **273 patients confirmés** (cohorte développement n = 236 en entraînement/validation ; **cohorte test externe temporellement indépendante n = 37**). Les probabilités par coupe IRM sont agrégées au niveau patient puis combinées au modèle clinique. En validation, les modèles IRM sagittal (**AUC 0,810**) et axial (**AUC 0,803**) ont atteint des performances comparables au radiologue ostéo-articulaire le plus expérimenté, et le modèle combiné clinico-IA a porté l'AUC à **0,887** (vs 0,836 pour le modèle clinique seul). Sur la **cohorte test externe**, les AUC étaient respectivement de **0,861** (sagittal), **0,876** (axial), **0,755** (clinique seul) et **0,915** pour le **modèle combiné clinico-IA** (gain **ΔAUC = +0,16** vs clinique seul). Les **cartes d'attention** confirmaient une lecture physiopathologique cohérente : focalisation sur les **défects des plateaux et la destruction discale** dans les formes pyogéniques, versus les **abcès intra-osseux et paravertébraux** dans les formes tuberculeuses.\n\n[ABSTRACT EN] To develop and evaluate MRI-based deep learning models and a combined clinical-AI model for differentiating pyogenic from tuberculous spondylitis. This retrospective study included 273 confirmed patients. The model-development cohort comprised 236 patients and was divided into training and validation sets; 37 patients formed a temporally independent external test set. Separate sagittal and axial models were trained from STIR MRI. Slice-level probabilities were averaged to obtain patient-level predictions. A clinical model used selected clinical variables, whereas the combined clinical-AI model added sagittal and axial model probabilities. Performance was assessed by AUC, accuracy, sensitivity, specificity, and F1 score with patient-level bootstrap confidence intervals. Three musculoskeletal radiologists evaluated the validation set. Attention maps were reviewed to identify discriminative imaging patterns. In the validation set, sagittal and axial models achieved AUCs of 0.810 and 0.803, respectively, and performed comparably to the most experienced radiologist. The clinical model achieved an AUC of 0.836, compared with 0.887 for the combined clinical-AI model. In the external test set, sagittal, axial, clinical, and combined clinical-AI models achieved AUCs of 0.861, 0.876, 0.755, and 0.915, respectively. The combined clinical AI model showed a numerically higher AUC than the clinical model alone (external ΔAUC + 0.16). Attention maps highlighted endplate defects and disc destruction in pyogenic disease, and intraosseous and paraspinal abscesses in tuberculous disease. Combining clinical variables with patient-level MRI model outputs provided higher discrimination than the clinical model alone. The findings support further prospective, multicenter evaluation before clinical use. Question Can an interpretable deep learning model combining MRI and clinical data improve differentiation between pyogenic and tuberculous spondylitis when conventional imaging findings overlap? Findings The combined clinical AI model integrating MRI and clinical variables showed higher discriminatory performance than the clinical model in confirmed pyogenic and tuberculous spondylitis cases. Critical relevance statement This study presents an interpretable proof-of-concept deep learning model integrating multimodal MRI and clinical data that may support radiologic evaluation of confirmed infectious spondylitis cases and guide future prospective clinical validation."
+  },
+  {
     "id": "pmid-42406393",
     "type": "article-journal",
     "title": "Genicular nerve radiofrequency treatment for chronic knee osteoarthritis pain:a systematic review and meta-analysis of randomized controlled trials utilizing image guidance",
@@ -3455,6 +3640,49 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Revue systématique et méta-analyse enregistrée PROSPERO (GRADE / QUIPS) publiée dans *European Spine Journal* (Déc. 2026, IF 2,6) incluant **20 études (2 123 patients)** ayant subi un **geste interventionnel rachidien mini-invasif** pour lombalgie chronique (**infiltrations épidurales, radiculaires, facettaires, sacro-iliaques et radiofréquence de branche médiale**). Les symptômes dépressifs initiaux (évalués dans 14 études) étaient significativement associés à une **moindre amélioration de la douleur** à **≤ 1 mois** (**SMD = -0,74**, IC 95 % [-1,04 ; -0,45], I² = 0 %, soit **-1,63 point sur EVA 0–10**), à **3 mois** (**SMD = -0,26**, certitude modérée, soit **-0,57 point EVA**) et à **12 mois** (**SMD = -0,51**, certitude modérée, soit **-1,12 point EVA**), ainsi qu'à une **moindre amélioration fonctionnelle (ODI) à 3 mois** (**SMD = -0,45**, soit **-7,79 points sur 100**). Les données restaient insuffisantes ou très incertaines pour l'anxiété isolée à 6 mois et les autres facteurs psychosociaux.\n\n[ABSTRACT EN] Introduction Response to minimally invasive interventional procedures for chronic low back pain (CLBP), including epidural, nerve root, facet, medial branch, sacroiliac and radiofrequency-based procedures is variable, and anatomical pathology alone doesn't fully explain outcomes. Psychosocial factors may contribute to this variability, but their prognostic value remains unclear. We conducted a systematic review and meta-analysis to evaluate psychosocial prognostic factors for pain and disability following these procedures for CLBP. Methods Seven databases and Google Scholar were searched on September 2, 2025 (PROSPERO CRD420251136453). Cohort studies and randomized trials of adults with CLBP undergoing minimally invasive interventional procedures were included. Risk of bias was assessed using the Quality in Prognosis Studies (QUIPS) tool. Random-effects meta-analyses were performed using standardized mean differences (SMDs), and certainty of evidence was evaluated using GRADE. Results Twenty studies (2,123 patients) were included; depressive symptoms were most frequently studied (n = 14). In unadjusted analyses, higher baseline depressive symptoms were associated with less pain improvement at ≤ 1 month (k = 4; SMD = -0.74; 95%CI [-1.04, -0.45]; I² = 0%; low-certainty evidence), 3 months (k = 2; SMD = -0.26; 95%CI [-0.44, -0.08]; I² = 0%; moderate-certainty evidence) and 12 months (k = 2; SMD = -0.51; 95%CI [-0.89, -0.12]; I² = 0%; moderate-certainty evidence), and with less functional improvement at 3 months (k = 2; SMD = -0.45; 95%CI [-0.70, -0.19]; low-certainty evidence). There was no association with functional improvement at 1.5 months (k = 2; SMD = -0.12; 95%CI [-0.46, 0.21]; low-certainty evidence). Evidence was very uncertain for depressive symptoms at all other time points and for anxiety symptoms at 6 months. Back-translation indicated that patients with higher versus lower baseline depressive symptoms, as defined within the included studies, experienced less improvement of 1.63 points (95%CI [0.99, 2.29]), 0.57 points (95%CI [0.18, 0.97]), and 1.12 points (95%CI [0.26, 1.96]) on the 0-10 pain scale at ≤ 1, 3, and 12 months, respectively, and 7.79 points (95%CI [3.29, 12.11]) on the 0-100 ODI at 3 months. Conclusion Only depression and anxiety could be meta-analyzed; data for other psychosocial domains were insufficient. Results were based on unadjusted estimates. Further high-quality prospective studies are needed to clarify the independent prognostic contribution of psychosocial factors and determine whether their assessment improves outcomes."
+  },
+  {
+    "id": "pmid-43214504",
+    "type": "article-journal",
+    "title": "The oblique ultrasound-guided sacroiliac radiofrequency ablation: Technique description and fluoroscopy controlled anatomical feasibility study",
+    "container-title": "Interventional pain medicine",
+    "volume": "5",
+    "issue": "4",
+    "page": "100841",
+    "DOI": "10.1016/j.inpm.2026.100841",
+    "PMID": "43214504",
+    "PMCID": "PMC13883246",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43214504/",
+    "author": [
+      {
+        "family": "Ramírez",
+        "given": "CE"
+      },
+      {
+        "family": "Ferreira-Silva",
+        "given": "N"
+      },
+      {
+        "family": "Peng",
+        "given": "P"
+      },
+      {
+        "family": "Pérez-Martínez",
+        "given": "J"
+      },
+      {
+        "family": "Sala-Blanch",
+        "given": "X"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude de faisabilité anatomique publiée dans *Interventional Pain Medicine* (Déc. 2026, IF 1,8 — Hospital Clínic de Barcelona) décrivant une **technique oblique échoguidée de radiofréquence des branches latérales sacrées** pour la dénervation de l'articulation sacro-iliaque, évaluée sur **3 spécimens cadavériques non embaumés (6 articulations sacro-iliaques)** avec contrôle fluoroscopique systématique. Un opérateur unique a placé **6 à 7 canules** par côté sous échoguidage, de céphalique en caudal, le long de la **crête sacrée latérale**, en dehors des foramens S1–S3. L'évaluation fluoroscopique a confirmé que **100 % des extrémités actives** étaient correctement positionnées sur la crête sacrée latérale, entre les foramens sacrés et l'interligne sacro-iliaque, avec une **orientation quasi parallèle** au plan des branches latérales sacrées et un **espacement inter-électrodes compris entre 6,4 mm et 10,1 mm**. Cette approche laisse entrevoir une dénervation complète du réseau sacré postérieur sans irradiation per-procédurale, mais nécessite encore une validation anatomique directe (cartographie nerveuse, géométrie de lésion) et des essais cliniques d'efficacité.\n\n[ABSTRACT EN] Sacroiliac Joint is a large diarthrodial joint that represents a common source of low back pain. Limited supporting evidence for the classic ablation technique has driven the development of alternative approaches. In this study, we aim to describe and assess the feasibility of an oblique ultrasound-guided sacroiliac radiofrequency technique in three unembalmed cadaveric specimens (six sacroiliac joints), using fluoroscopy for confirmation of cannula tip position, orientation and inter-electrode spacing. ology: Cannula placement was performed by a single interventionist under ultrasound guidance in a cephalad-to-caudad order laterally to the S1 - S3 foramina. Following cannula placement, fluoroscopic imaging was obtained to assess the final position, orientation of the active tips in relation to the sacral foramina and sacroiliac joint and inter-electrode spacing. A total of 6 to 7 cannulas were placed under ultrasound-guided at the lateral crest of both sacroiliac joint of three specimens. Fluoroscopic assessment demonstrated that all electrodes were correctly positioned at the lateral sacral crest, between the sacral foramina and the sacroiliac joint. The cannulas were oriented in a near-parallel alignment relative to the sacral lateral branches plane. The minimum and maximum inter-electrode spacing measured 6.4 mm and 10.1 mm, respectively. This cadaveric study suggests that, when performed by experienced interventionists, the described technique may facilitate comprehensive denervation of the posterior sacral network. Further anatomical validation, including direct nerve mapping and assessment of lesion geometry, is required. Subsequent studies should evaluate reproducibility, refine fluoroscopic and ultrasound landmarks, and determine clinical efficacy before comparative advantages can be claimed."
   },
   {
     "id": "pmid-43132918",
