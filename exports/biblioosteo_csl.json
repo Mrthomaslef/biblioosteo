@@ -2766,6 +2766,41 @@
     "abstract": "[SYNTHÈSE FR] Étude rétrospective publiée dans *Insights into Imaging* (Déc. 2026, IF 4,1, Gold Open Access SpringerOpen, PDF intégral 13 p. disponible) développant et validant un modèle de **deep learning multimodal** intégrant des séquences **IRM STIR sagittales et axiales** et des **variables cliniques** pour différencier la **spondylodiscite pyogénique** de la **spondylodiscite tuberculeuse** chez **273 patients confirmés** (cohorte développement n = 236 en entraînement/validation ; **cohorte test externe temporellement indépendante n = 37**). Les probabilités par coupe IRM sont agrégées au niveau patient puis combinées au modèle clinique. En validation, les modèles IRM sagittal (**AUC 0,810**) et axial (**AUC 0,803**) ont atteint des performances comparables au radiologue ostéo-articulaire le plus expérimenté, et le modèle combiné clinico-IA a porté l'AUC à **0,887** (vs 0,836 pour le modèle clinique seul). Sur la **cohorte test externe**, les AUC étaient respectivement de **0,861** (sagittal), **0,876** (axial), **0,755** (clinique seul) et **0,915** pour le **modèle combiné clinico-IA** (gain **ΔAUC = +0,16** vs clinique seul). Les **cartes d'attention** confirmaient une lecture physiopathologique cohérente : focalisation sur les **défects des plateaux et la destruction discale** dans les formes pyogéniques, versus les **abcès intra-osseux et paravertébraux** dans les formes tuberculeuses.\n\n[ABSTRACT EN] To develop and evaluate MRI-based deep learning models and a combined clinical-AI model for differentiating pyogenic from tuberculous spondylitis. This retrospective study included 273 confirmed patients. The model-development cohort comprised 236 patients and was divided into training and validation sets; 37 patients formed a temporally independent external test set. Separate sagittal and axial models were trained from STIR MRI. Slice-level probabilities were averaged to obtain patient-level predictions. A clinical model used selected clinical variables, whereas the combined clinical-AI model added sagittal and axial model probabilities. Performance was assessed by AUC, accuracy, sensitivity, specificity, and F1 score with patient-level bootstrap confidence intervals. Three musculoskeletal radiologists evaluated the validation set. Attention maps were reviewed to identify discriminative imaging patterns. In the validation set, sagittal and axial models achieved AUCs of 0.810 and 0.803, respectively, and performed comparably to the most experienced radiologist. The clinical model achieved an AUC of 0.836, compared with 0.887 for the combined clinical-AI model. In the external test set, sagittal, axial, clinical, and combined clinical-AI models achieved AUCs of 0.861, 0.876, 0.755, and 0.915, respectively. The combined clinical AI model showed a numerically higher AUC than the clinical model alone (external ΔAUC + 0.16). Attention maps highlighted endplate defects and disc destruction in pyogenic disease, and intraosseous and paraspinal abscesses in tuberculous disease. Combining clinical variables with patient-level MRI model outputs provided higher discrimination than the clinical model alone. The findings support further prospective, multicenter evaluation before clinical use. Question Can an interpretable deep learning model combining MRI and clinical data improve differentiation between pyogenic and tuberculous spondylitis when conventional imaging findings overlap? Findings The combined clinical AI model integrating MRI and clinical variables showed higher discriminatory performance than the clinical model in confirmed pyogenic and tuberculous spondylitis cases. Critical relevance statement This study presents an interpretable proof-of-concept deep learning model integrating multimodal MRI and clinical data that may support radiologic evaluation of confirmed infectious spondylitis cases and guide future prospective clinical validation."
   },
   {
+    "id": "pmid-43223572",
+    "type": "article-journal",
+    "title": "Top Five Interventional Procedures at the Elbow",
+    "container-title": "Seminars in musculoskeletal radiology",
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "DOI": "10.1055/a-3011-7127",
+    "PMID": "43223572",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43223572/",
+    "author": [
+      {
+        "family": "Patterson",
+        "given": "KM"
+      },
+      {
+        "family": "Samim",
+        "given": "M"
+      },
+      {
+        "family": "Burke",
+        "given": "CJ"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Mise au point didactique publiée dans *Seminars in Musculoskeletal Radiology* (Déc. 2026, IF 1,8 — NYU Langone Orthopedic Center) passant en revue les **cinq grands types de procédures interventionnelles guidées par l'imagerie au coude**. En raison de l'architecture complexe de cette articulation synoviale trochléo-condylienne (trois articulations majeures, quatre compartiments musculo-tendino-ligamentaires) et de la proximité immédiate des **trois nerfs majeurs (médian, radial et ulnaire)**, le guidage par échographie, fluoroscopie ou TDM est essentiel pour sécuriser les gestes sur les pathologies traumatiques, dégénératives, inflammatoires, infectieuses et tumorales. L'article détaille les indications, perles techniques, pièges et perspectives des **infiltrations articulaires et péri-articulaires**, **ponctions-aspirations**, **traitements tendineux percutanés** (épicondylites, calcifications), **biopsies percutanées** et **ablations thermiques de lésions osseuses et des parties molles** au coude.\n\n[ABSTRACT EN] The elbow is a complex synovial hinge articulation providing multiple types of movement to the forearm. With its three major articulations and four compartments of muscles, tendons, and ligaments, the elbow joint allows for flexion, extension, supination, and pronation. Additionally, three major nerves course across the elbow joint and into the distal arm to provide motor and sensory innervation: the median, radial, and ulnar nerves. Given the complex anatomy and motion, these structures can be affected by a range of pathologies including traumatic, degenerative, inflammatory, neoplastic, and infective processes. Indeed, there are numerous indications for image-guided interventions which have evolved with advances in techniques and technology. These include the different types of injections, aspirations, tendon treatments, percutaneous biopsies, and ablations of bone and soft tissue lesions. This article will review some of the common types of image-guided interventions at the elbow, including some pearls and pitfalls as well as future directions."
+  },
+  {
     "id": "pmid-42406393",
     "type": "article-journal",
     "title": "Genicular nerve radiofrequency treatment for chronic knee osteoarthritis pain:a systematic review and meta-analysis of randomized controlled trials utilizing image guidance",
@@ -10026,6 +10061,53 @@
     "abstract": "[SYNTHÈSE FR] Étude multicentrique (3 hôpitaux) publiée dans *BMC Geriatrics* (Sept. 2026, IF 3,4, Gold Open Access) développant et validant de façon prospective externe un **modèle prédictif par machine learning (Elastic Net / ENET)** du risque de **refracture vertébrale à 1 an** chez **971 sujets âgés** hospitalisés pour fracture-tassement vertébrale ostéoporotique (cohorte de développement rétrospective n = 582 ; validation externe prospective n = 389). Au total, **185 patients (19,05 %)** ont présenté une nouvelle fracture vertébrale dans l'année. Parmi 7 algorithmes testés, **ENET** a obtenu la meilleure stabilité (AUC interne **0,709**, IC 95 % 0,621–0,789) et a sélectionné **trois prédicteurs indépendants** intégrés dans un nomogramme logistique : **DMO lombaire plus élevée** (facteur protecteur, **OR = 0,553**, IC 95 % 0,435–0,704, p < 0,001), **antécédent de fracture** (**OR = 2,276**, p < 0,001) et réalisation d'une **vertébroplastie percutanée (PVP)** (**OR = 2,602**, IC 95 % 1,672–4,050, p < 0,001). En validation externe prospective, le nomogramme a atteint une **AUC de 0,698** (IC 95 % 0,641–0,755) avec une excellente calibration (pente 0,9864, score de Brier 0,1404).\n\n[ABSTRACT EN] Background Osteoporotic vertebral compression fractures (OVCFs) are common among older adults and are associated with a high risk of subsequent vertebral refracture, which may result in functional decline and reduced quality of life. However, effective tools for identifying Older Adults at high risk of refracture remain limited. This study aimed to develop and validate a machine learning-based prediction model for estimating one-year vertebral refracture risk among Older Adults with OVCFs in China. Methods Older Adults with OVCFs admitted to three hospitals affiliated with Zunyi Medical University were included in this study. Patients admitted between July 2021 and July 2023 formed the retrospective development cohort (n = 582), which was randomly divided into a training cohort (n = 406) and an internal validation cohort (n = 176). Patients admitted between August 2023 and August 2024 formed the prospective external validation cohort (n = 402). After excluding 13 patients lost to follow-up, 389 patients constituted the external validation cohort. Seven machine learning models were developed using hyperparameter optimization and five-fold cross-validation. Model performance was assessed in the internal validation cohort using AUC, sensitivity, specificity, and accuracy. The machine-learning model with the most consistent validation performance was used to select predictors, which were then entered into a multivariable logistic regression model for nomogram development. The nomogram was subsequently externally validated for discrimination, calibration, and clinical utility using AUC, calibration metrics, Brier score, and decision curve analysis. Results Among the 971 included patients, 185 (19.05%) developed vertebral refracture within one year. Among the seven machine-learning models evaluated, ENET achieved the highest AUC in the internal validation cohort (0.709, 95% CI: 0.621-0.789) and the smallest difference in AUC between the training and internal validation cohorts. ENET was used for variable selection, retaining three predictors with non-zero standardized coefficients: lumbar bone mineral density (BMD) (- 0.157), percutaneous vertebroplasty (PVP) (0.111) and previous fracture history (0.103). These predictors were then entered into a multivariable logistic regression model, which constituted the final prediction model. Higher lumbar BMD was associated with a lower risk of refracture (OR = 0.553, 95% CI: 0.435-0.704, P Conclusions The ENET-assisted nomogram incorporating lumbar BMD, previous fracture history, and PVP provides an individualized approach for estimating one-year vertebral refracture risk in Older Adults with OVCFs. Although the model showed moderate discrimination, it may serve as a practical tool for early risk stratification when combined with comprehensive clinical assessment."
   },
   {
+    "id": "pmid-43218444",
+    "type": "article-journal",
+    "title": "The efficacy of discography and discoblock versus percutaneous vertebroplasty in the treatment of painful Schmorl's Nodes",
+    "container-title": "BMC musculoskeletal disorders",
+    "volume": "27",
+    "issue": "1",
+    "page": "",
+    "DOI": "10.1186/s12891-026-10372-4",
+    "PMID": "43218444",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43218444/",
+    "author": [
+      {
+        "family": "Liu",
+        "given": "J"
+      },
+      {
+        "family": "Song",
+        "given": "H"
+      },
+      {
+        "family": "Chen",
+        "given": "Y"
+      },
+      {
+        "family": "Feng",
+        "given": "Z"
+      },
+      {
+        "family": "Fu",
+        "given": "C"
+      },
+      {
+        "family": "Zhao",
+        "given": "F"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude comparative rétrospective publiée dans *BMC Musculoskeletal Disorders* (Sept. 2026, indexée Déc. 2026, IF 2,2, Gold Open Access, PDF éditeur 6 p. disponible) comparant la **discographie-discoblock** (n = 40) à la **vertébroplastie percutanée (PVP)** (n = 34) chez **74 patients** consécutifs (2015–2022) présentant des lombalgies réfractaires sur **nodules de Schmorl symptomatiques**. Tous les patients sont sortis dès J1 (durée d'hospitalisation identique, *p* > 0,05), avec un temps opératoire et une incision plus courts dans le groupe discoblock (*p* < 0,05). Un soulagement immédiat a été obtenu chez **100 % des patients après PVP (34/34)** et **90 % après discoblock (36/40)**, avec une amélioration significative et maintenue de l'EVA et de l'ODI à 24 h, 1 mois, 3 mois et 12 mois dans les deux groupes (*p* > 0,05 entre groupes à 12 mois pour les patients non récidivants). **Aucune complication** (ni allergie, ni infection) n'a été observée dans l'ensemble de la cohorte. En revanche, une **récidive douloureuse est survenue chez 10/36 patients (27,8 %) après discoblock** (conduisant à 6 arthrodèses OLIF, 2 PVP de rattrapage et 2 traitements conservateurs), contre **0 % de récidive (0/34) dans le groupe PVP**.\n\n[ABSTRACT EN] Although discoblock and percutaneous vertebroplasty (PVP) have certain therapeutic effects for the management of painful Schmorl's Nodes (SNs), unfortunately, there is no comparative study to focus on the effectiveness of the two methods. The aim of the study is to analyze the efficacy of discography and discoblock versus PVP in the treatment of painful SNs. We analyzed the clinical and radiographic records of consecutive patients with LBP associated with painful SNs, who had undergone discography and discoblock or PVP between June 2015 and August 2022. Seventy-four patients were enrolled (Discoblock group: 40 cases; PVP group: 34 cases). Perioperative parameters, Visual Analogue Scale (VAS) scores, The Oswestry Disability Index (ODI) and recurrence rate were compared between the two groups. Compared with the PVP group, the discoblock group showed no significant difference in hospital stay (P > 0.05), all patients were discharged the next day after surgery. However, the discoblock group had advantages in operation time and average incision length(P 0.05). There were no significant differences in ODI index and VAS between the two groups at 12 months postoperatively. None of the patients undergoing the discography/discoblock and PVP procedures developed intra-, peri-, or post procedure complications. No allergy or infection could be observed. Ten (10/36) patients had reoccurring pain after discoblock, six patients underwent OLIF, with or without posterior pedicle screw-rod instrumentations, two patients underwent PVP, and two patients choose conservative treatment. No patients had reoccurring pain after PVP. Discoblock and PVP are both safe, minimally invasive procedures that proved effective for rapid symptom relief. PVP exhibited a significantly lower recurrence rate, indicating its clinical advantage in long-term outcomes."
+  },
+  {
     "id": "pmid-43118361",
     "type": "article-journal",
     "title": "Short-course neoadjuvant denosumab followed by sagittal vertebral resection for spinal aneurysmal bone cysts: Outcomes of a standardized treatment strategy in 18 patients",
@@ -11559,6 +11641,69 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Étude de cohorte rétrospective publiée dans *Archives of Rehabilitation Research and Clinical Translation* (Déc. 2026, IF 2,0, Gold Open Access) évaluant la **cryoneurolyse percutanée échoguidée multi-nerfs** dans la **spasticité complexe de l'épaule** secondaire à une lésion du motoneurone supérieur chez **25 patients**. Le ciblage associe les **nerfs pectoraux médial et latéral** et les branches nerveuses intramusculaires de la **« triade axillaire »** (**grand dorsal, grand rond et subscapulaire**), traités soit **simultanément en une séance** (**n = 18**, âge médian 67,5 ans), soit **en deux séances séquentielles** (**n = 7**, âge médian 61 ans). Dans le groupe combiné, des **améliorations significatives des mobilités passives (ROM) en abduction et rotation externe** ainsi qu'une **réduction du score d'Ashworth modifié (MAS)** sur tous les mouvements ont été observées. Dans le groupe séquentiel, une amélioration initiale nette après cryoneurolyse pectorale a été suivie d'une régression partielle au long cours (sans retour à l'état basal), puis de **nouveaux gains fonctionnels** après la cryoneurolyse de la triade axillaire.\n\n[ABSTRACT EN] Objective To investigate multinerve cryoneurolysis targeting the pectoral and axillary triad nerves for the management of complex shoulder spasticity. Design Single-center retrospective cohort study. Setting A single outpatient physical medicine and rehabilitation clinic. Participants Patients with upper motor neuron injuries who received percutaneous cryoneurolysis to the medial and lateral pectoral nerves and the intramuscular nerve branches of the latissimus dorsi, teres major, and subscapularis (referred to as the axillary triad). Interventions Participants underwent treatment with ultrasound-guided cryoneurolysis concurrently or sequentially (split into 2 separate sessions). Change over time is modeled separately for each group; the groups are not compared. Main outcome measures Maximum passive range of motion and Modified Ashworth Scale scores were measured during shoulder flexion, abduction, and external rotation at baseline and follow-up. Results A total of 25 participants were included in the cohort. In the concurrent treatment group (n=18; median age=67.5y), significant improvements were observed in shoulder abduction and external rotation passive range of motion, with reductions in Modified Ashworth Scale scores across all movements. In the staged treatment group (n=7; median age=61), a high probability of initial improvement after pectoral nerve cryoneurolysis was observed, followed by likely interval regression over a long follow-up period, without return to baseline and subsequent gains after axillary triad cryoneurolysis. Conclusions These findings suggest that a combined or staged treatment approach merits further investigation in patients with complex shoulder spasticity involving multiple muscle groups."
+  },
+  {
+    "id": "pmid-43219070",
+    "type": "article-journal",
+    "title": "Genicular artery embolization in primary and secondary knee osteoarthritis: clinical success, patient-perceived satisfaction, and recurrence",
+    "container-title": "Diagnostic and interventional radiology (Ankara, Turkey)",
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "DOI": "10.4274/dir.2026.264171",
+    "PMID": "43219070",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43219070/",
+    "author": [
+      {
+        "family": "Çay",
+        "given": "F"
+      },
+      {
+        "family": "Eldem",
+        "given": "G"
+      },
+      {
+        "family": "Shirinli",
+        "given": "N"
+      },
+      {
+        "family": "Serin",
+        "given": "A"
+      },
+      {
+        "family": "Çağlar",
+        "given": "Ö"
+      },
+      {
+        "family": "Atilla",
+        "given": "B"
+      },
+      {
+        "family": "Bulat",
+        "given": "B"
+      },
+      {
+        "family": "Kalyoncu",
+        "given": "U"
+      },
+      {
+        "family": "Korkusuz",
+        "given": "F"
+      },
+      {
+        "family": "Peynircioğlu",
+        "given": "B"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude rétrospective monocentrique publiée dans *Diagnostic and Interventional Radiology* (Sept. 2026, indexée Déc. 2026, IF 1,9, Gold Open Access, PDF éditeur 8 p. disponible) évaluant l'efficacité, la sécurité, la satisfaction perçue et les prédicteurs de récidive après **embolisation des artères géniculées (GAE)** par suspension résorbable d'**imipénème-cilastatine** (0,5 g dans 10 mL de contraste iodé) chez **24 patients (26 genoux ; âge moyen 63,2 ± 10,3 ans)** suivis en moyenne **11 ± 5,5 mois**. Le succès clinique était défini de façon exigeante par une baisse combinée **EN ≥ 2 points et WOMAC ≥ 12 points**. Sur l'ensemble de la cohorte, la diminution moyenne atteignait **-4,1 ± 2,8 points sur l'EN** et **-21,3 ± 16,9 points sur le WOMAC**, avec une satisfaction globale de **65,4 % (17/26)** et **aucune complication sévère ou permanente**. Le succès clinique atteignait **85 % dans la gonarthrose primaire**, contre seulement **33,3 % dans la gonarthrose secondaire**. Une **récidive douloureuse** est survenue dans **30,8 %** des cas (délai moyen 6,9 ± 5,8 mois) et était significativement associée à un **volume embolique total plus faible** (2,0 ± 1,1 mL vs 4,0 ± 2,8 mL ; *p* = 0,02). Les auteurs proposent également un système de **grading angiographique (grades 1–3) du blush vasculaire péri-articulaire**.\n\n[ABSTRACT EN] This study aimed to assess the safety, efficacy, and patient-perceived satisfaction of genicular artery embolization (GAE) for knee osteoarthritis (OA), including secondary OA, and to evaluate predictors of symptom recurrence. Patients treated with GAE for OA-related knee pain at a single center (January 2024-February 2026) were included. Secondary OA was diagnosed when a known underlying cause existed. Outcomes were assessed using a numeric rating scale (NRS) and the Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) questionnaire. Clinical success was defined as an NRS improvement ≥ 2 points and a WOMAC reduction ≥ 12 points (the minimally important difference). Recurrence was defined as pain returning to baseline after initial improvement. Periarticular vascular blush was graded (1-3) relative to background soft-tissue stain. All cases used 0.5 g imipenem-cilastatin (IPM/CS) suspended in 10 mL iodinated contrast. Twenty-four patients (16 women) with 26 treated knees (mean age: 63.2 ± 10.3 years) were analyzed; mean follow-up was 11 ± 5.5 months, and mean decreases in NRS and WOMAC were 4.1 ± 2.8 and 21.3 ± 16.9, respectively. Clinical success was 85% in primary OA and 33.3% in secondary OA; satisfaction was 65.4% (17/26). No severe or permanent complications were observed. Recurrence occurred in 30.8% at a mean of 6.9 ± 5.8 months and was associated with lower total embolic volume (2.0 ± 1.1 mL vs. 4.0 ± 2.8 mL; P = 0.02). A periarticular vascular grading system was introduced. GAE appeared to be safe and effective with acceptable satisfaction, although outcomes were less favorable in secondary OA. Higher IPM/CS volume was associated with a lower observed recurrence rate, without an apparent increase in clinical complications. However, given the limited overall sample size and small number of recurrence events, this association should be interpreted as hypothesis-generating rather than as evidence of an independent predictor of recurrence. This study demonstrated the feasibility of GAE in patients with secondary OA. The volume of embolic agent used during GAE may influence post-treatment clinical outcomes in GAE treatment. In this study, a higher IPM/CS volume was associated with a lower observed recurrence, potentially reflecting continued embolization beyond initial angiographic pruning and more complete devascularization."
   },
   {
     "id": "pmid-42782915",
