@@ -1388,6 +1388,35 @@ KW  - Tendinopathie
 ER  - 
 
 TY  - JOUR
+TI  - Role of contrast-enhanced ultrasound with time-intensity curve analysis for differentiating synovial pathotypes of rheumatoid arthritis
+AU  - Wang T
+AU  - Wang Z
+AU  - Yu Y
+AU  - Zhu R
+AU  - Zhang P
+AU  - Wang Y
+AU  - Li Y
+AU  - Shen X
+AU  - Wei J
+AU  - Nie F
+JO  - Insights into imaging
+PY  - 2026
+VL  - 17
+IS  - 1
+DO  - 10.1186/s13244-026-02517-9
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude diagnostique publiée dans *Insights into Imaging* (Déc. 2026, IF 4,1, Gold Open Access SpringerOpen, PDF éditeur 14 p. disponible) évaluant l'apport de l'**échographie de contraste (CEUS)** couplée à l'analyse quantitative des **courbes temps-intensité (TIC)** pour différencier les **pathotypes synoviaux** de la **polyarthrite rhumatoïde (PR)** chez **134 patients** ayant tous bénéficié d'une **biopsie synoviale avec immunohistochimie comme gold standard**. Les pathotypes histologiques se répartissaient en **pauci-immun (23,9 %, n = 32)**, **diffus-myéloïde (30,6 %, n = 41)** et **lympho-myéloïde (45,5 %, n = 61)**. Les auteurs proposent **4 types de courbes TIC** nettement associés au profil histologique : types **I–II** pour le pathotype pauci-immun, types **II–III** pour le diffus-myéloïde et types **III–IV** pour le lympho-myéloïde, avec une corrélation positive entre les paramètres échographiques et les marqueurs pro-inflammatoires (*r* = 0,31–0,46). La combinaison intégrant **paramètres cliniques (VS, MMP-3) + Doppler puissance (PDUS) + CEUS + paramètres TIC** (type de courbe, gradient maximal *MGrad*, intensité pic *PI*) a obtenu les meilleures performances diagnostiques avec des **AUC comprises entre 0,828 et 0,963**. | Points clés : Étude corrélative de 134 patients PR avec biopsie synoviale immunohistochimique comme référence (Insights into Imaging, Déc. 2026, IF 4,1, Gold Open Access, PDF éditeur 14 p. disponible). ; Classification en 4 types de courbes temps-intensité (TIC) en CEUS permettant de distinguer les pathotypes pauci-immun (I–II), diffus-myéloïde (II–III) et lympho-myéloïde (III–IV). ; Le modèle combiné (VS/MMP-3 + Doppler puissance + CEUS + paramètres TIC MGrad/PI) atteint une discrimination élevée (AUC = 0,828 à 0,963), surclassant le Doppler puissance seul. | Pratique Cochin : Directement aligné avec notre collaboration étroite Rhumatologie–Radiologie à Cochin (`msk_imaging`, `biopsie_pm`) autour des **biopsies synoviales échoguidées dans la polyarthrite rhumatoïde (PR)** : montre que la combinaison **clinique + Doppler puissance + CEUS + courbes TIC** prédit de façon non invasive les 3 pathotypes histologiques synoviaux (*pauci-immun*, *diffus-myéloïde*, *lympho-myéloïde*) avec des AUC de 0,828 à 0,963. || [ABSTRACT ORIGINAL - EN] To evaluate the value of contrast-enhanced ultrasound (CEUS) combined with time-intensity curve (TIC) analysis in differentiating the synovial pathological subtypes of rheumatoid arthritis (RA). A total of 134 patients with RA were included. All patients underwent grayscale ultrasound, power Doppler ultrasound (PDUS), and CEUS before synovial biopsy, with immunohistochemical results serving as the gold standard. (1) Ultrasonic characteristics of subtypes were analyzed, proposing four TIC curve types. (2) The correlation between ultrasonic features and clinical parameters was analyzed. (3) Three diagnostic models were constructed, and their pairwise discrimination abilities were evaluated: Item 1: Clinical parameters (erythrocyte sedimentation rate (ESR), matrix metalloproteinase-3 [MMP3]) + PDUS; Item 2: Item 1 + CEUS (enhancement range and degree); Item 3: Item 2 + TIC (curve type, maximum gradient (MGrad), peak intensity [PI]). The receiver operating characteristic (ROC) curve was used to compare the discrimination abilities of each model. Synovial pathotypes were pauci-immune in 32 (23.9%), diffuse-myeloid in 41 (30.6%), and lympho-myeloid in 61 (45.5%). The TIC curves of the pauci-immune were Type I and II, those of the diffuse-myeloid were Type II and III, and those of the lympho-myeloid were Type III and IV. Pro-inflammatory factors in the lympho-myeloid and diffuse-myeloid were positively correlated with ultrasonic parameters (r = 0.31-0.46). The model with TIC parameters showed the highest discrimination ability (AUC = 0.828-0.963). TIC analysis is of significant value in distinguishing synovial pathotypes of RA. The combination of clinical parameters, PDUS, CEUS, and TIC parameters can significantly enhance the ability to differentiate synovial pathotypes. Question Power Doppler ultrasound inadequately distinguishes rheumatoid arthritis synovial subtypes, especially diffuse-myeloid from pauci-immune, indicating the need for better non-invasive differentiation methods. Findings Distinct synovial pathotypes exhibit characteristic contrast-enhanced ultrasound time-intensity curve patterns, and their integration with clinical and ultrasonographic parameters significantly optimizes subtype differentiation. Critical relevance statement Combining clinical data, power Doppler ultrasound, contrast-enhanced ultrasound, and time-intensity curves significantly improves synovial pathotype classification accuracy, thereby aiding treatment stratification.
+N1  - PMID: 43226874 | PMCID:  | Catégorie: Imagerie Ostéo-Articulaire Diagnostique & Suivi Post-Geste
+L1  - https://mrthomaslef.github.io/biblioosteo/pdfs/PMID_43226874.pdf
+UR  - https://pubmed.ncbi.nlm.nih.gov/43226874/
+KW  - Échographie de contraste
+KW  - CEUS
+KW  - Synovite
+KW  - Polyarthrite rhumatoïde
+KW  - Biopsie synoviale
+KW  - Open Access
+ER  - 
+
+TY  - JOUR
 TI  - Genicular nerve radiofrequency treatment for chronic knee osteoarthritis pain:a systematic review and meta-analysis of randomized controlled trials utilizing image guidance
 AU  - Peng YN
 AU  - Peng YH
@@ -1834,6 +1863,71 @@ KW  - Échoguidage
 KW  - Branches latérales sacrées
 KW  - Étude cadavérique
 KW  - Douleur lombaire
+ER  - 
+
+TY  - JOUR
+TI  - Transarterial Periarticular Embolization (TAPE) of the Hip for Symptomatic Osteoarthritis Using an Individualized Embolic-Agent Selection Protocol: A Single-Center Retrospective Cohort Study
+AU  - Belabbas HN
+AU  - Puls R
+AU  - Laukaitis P
+AU  - Shamseldin M
+JO  - Journal of vascular and interventional radiology : JVIR
+PY  - 2026
+SP  - 109252
+DO  - 10.1016/j.jvir.2026.109252
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Cohorte rétrospective monocentrique publiée dans le *Journal of Vascular and Interventional Radiology (JVIR)* (Déc. 2026, IF 2,6 — HELIOS Klinikum Erfurt) évaluant l'**embolisation péri-articulaire transartérielle (TAPE) de la hanche** selon un **protocole individualisé de choix d'agent embolique** (microsphères calibrées 100–300 µm, suspension d'imipénème/cilastatine ou combinaison, selon les allergies et l'anatomie des collatérales) chez des patients atteints de **coxarthrose symptomatique** récusés ou souhaitant différer une prothèse totale de hanche (PTH). Sur 54 hanches traitées, **50 hanches arthrosiques** ont été analysées (après exclusion d'1 métastase osseuse, 2 douleurs post-PTH et 1 hors protocole). Le **succès technique était de 92,0 % (46/50)**. Parmi les 29 patients suivis (58,0 %), l'**EVA moyenne a diminué de 7,4 à 4,1 à 6 mois** (n = 27 ; réduction moyenne **-3,3 points**, IC95 % : 1,9–4,7) et le score **WOMAC de 73,5 à 42,2**, avec une amélioration ≥ 50 % du WOMAC chez **48,1 % (13/27)** et une satisfaction chez **46,4 % (13/28)** ; **37,9 % (11/29)** avaient bénéficié ou étaient programmés pour une PTH. La tolérance était très favorable : seulement **3 événements indésirables mineurs SIR grade 1–2 (6,0 %)** et **aucune complication majeure SIR ≥ 3 (0 %)**. | Points clés : Série réelle de 50 hanches arthrosiques traitées par TAPE (JVIR, Déc. 2026, IF 2,6) avec choix individualisé de l'agent embolique (microsphères 100–300 µm et/ou imipénème-cilastatine selon allergies et collatérales). ; Succès technique de 92,0 % et sécurité remarquable : 6,0 % d'effets mineurs (SIR grade 1–2) et 0 % de complication majeure (SIR ≥ 3). ; À 6 mois (n = 27 suivis), réduction moyenne de l'EVA de 7,4 → 4,1 (-3,3 pts) et du WOMAC de 73,5 → 42,2 (48,1 % de répondeurs WOMAC ≥ 50 % ; 37,9 % orientés vers une PTH). | Pratique Cochin : Élargit notre horizon thérapeutique en RI ostéo-articulaire de la hanche à Cochin (`infil_art`, `rf_nerf`, `cryo_neuro`) pour les patients atteints de **coxarthrose symptomatique inopérables ou souhaitant différer une prothèse totale de hanche (PTH)** : confirme la faisabilité technique (92 %) et la tolérance (0 complication SIR ≥ 3) de l'embolisation péri-articulaire de hanche avec choix individualisé de l'agent embolique. || [ABSTRACT ORIGINAL - EN] To test the hypothesis that hip transarterial periarticular embolization (TAPE) using an individualized embolic-agent protocol is technically feasible, safe, and followed by clinically relevant improvement in pain and function in patients with symptomatic hip osteoarthritis (OA) who are poor candidates for, or wish to postpone, total hip arthroplasty (THA). In this retrospective study, 54 hips underwent TAPE with 100-300 μm microspheres, imipenem/cilastatin, or both, selected by allergy history and collateral anatomy. After exclusion of one hip treated outside this protocol, one treated for osseous metastasis, and two treated for pain after previous hip arthroplasty, 50 hips with OA were analyzed. Outcomes were obtained by standardized telephone interview (visual analog scale [VAS], Western Ontario and McMaster Universities Osteoarthritis Index [WOMAC], satisfaction, analgesic use, THA). Adverse events were graded with the Society of Interventional Radiology (SIR) classification. Technical success was achieved in 46/50 procedures (92.0%). Follow-up data were available for 29/50 patients (58.0%). Among patients with data, mean VAS decreased from 7.4 to 4.1 at 6 months (n = 27; mean reduction 3.3, 95% CI 1.9-4.7) and mean WOMAC from 73.5 to 42.2 (n = 27). WOMAC improved ≥50% in 13/27 (48.1%), satisfaction was reported by 13/28 (46.4%), and 11/29 (37.9%) had undergone or were scheduled for THA. Three adverse events (SIR grade 1-2) occurred in 50 procedures (6.0%); no grade ≥3 adverse events were recorded. TAPE of the hip using this individualized protocol was technically feasible with a favorable observed safety profile in a real-world population.
+N1  - PMID: 43228135 | PMCID:  | Catégorie: Douleur & Neurolyse : Morton, Géniculés, Intercostaux & Clunéal
+UR  - https://pubmed.ncbi.nlm.nih.gov/43228135/
+KW  - Embolisation péri-articulaire
+KW  - TAPE
+KW  - Hanche
+KW  - Coxarthrose
+KW  - JVIR
+KW  - Douleur articulaire
+ER  - 
+
+TY  - JOUR
+TI  - Comparison of Radiofrequency Denervation Techniques for Sacroiliac Joint Pain: Unipolar vs Bipolar Lesioning Using the Expandable 3-Tined Cannula
+AU  - Yang HC
+AU  - Lin CS
+AU  - Lee YH
+AU  - Lo WL
+JO  - Pain physician
+PY  - 2026
+VL  - 29
+IS  - 8
+SP  - E1313-E1322
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Cohorte comparative rétrospective monocentrique publiée dans *Pain Physician* (Déc. 2026, IF 3,1 — Taipei Medical University) comparant la **dénervation sacro-iliaque par radiofréquence unipolaire** (n = 80) à la **radiofréquence bipolaire** (n = 37) à l'aide d'une **canule expansible à 3 dents** chez **117 patients** souffrant de lombalgies sacro-iliaques chroniques (suivi jusqu'à 12 mois ; réponse définie par une baisse ≥ 50 % de l'EVA). À **2 semaines**, le groupe bipolaire obtenait une EVA significativement plus basse (**2,05 ± 1,45 vs 3,09 ± 1,45 ; *p* < 0,001**) et un taux de répondeurs supérieur (**91,9 % vs 77,5 %** ; OR = 3,29 ; *p* unilatéral = 0,0469). À **3, 6 et 12 mois**, l'efficacité antalgique était comparable entre les deux techniques. L'avantage majeur du mode **bipolaire** portait sur l'**efficience procédurale** : **durée de procédure divisée par 2,5** (**28,7 ± 8,6 vs 71,2 ± 9,0 min** ; *p* < 0,001), **3,5 ± 1,8 vs 23,2 ± 5,9 cycles de lésion** (*p* < 0,001) et **7,8 ± 2,2 vs 17,5 ± 4,4 ponctions** par patient (*p* < 0,0001). En contrepartie, des **paresthésies cutanées transitoires** étaient plus fréquentes en mode bipolaire (**56,8 % vs 12,5 %** ; *p* < 0,0001 ; OR = 9,19), mais **100 % se sont résolues spontanément en 4 à 6 semaines**. | Points clés : Cohorte comparative de 117 patients (Pain Physician, Déc. 2026, IF 3,1) comparant RF sacro-iliaque unipolaire (n = 80) vs bipolaire (n = 37) avec canule expansible à 3 dents sur 12 mois. ; Efficacité antalgique comparable à 3, 6 et 12 mois (et supérieure à S2 en bipolaire : 91,9 % vs 77,5 % de répondeurs ≥ 50 % EVA). ; Gain majeur d'efficience en bipolaire (28,7 vs 71,2 min ; 3,5 vs 23,2 cycles ; 7,8 vs 17,5 ponctions ; p < 0,001), au prix de paresthésies cutanées transitoires plus fréquentes (56,8 % vs 12,5 %), toutes résolutives en 4–6 semaines. | Pratique Cochin : Complément technique direct à nos procédures de **radiofréquence nerveuse sacro-iliaque à Cochin (`rf_nerf`)** : démontre qu'une configuration **bipolaire** (avec canule expansible à 3 dents) divise le temps de salle par 2,5 (28,7 vs 71,2 min) et réduit drastiquement le nombre de ponctions (7,8 vs 17,5) tout en préservant l'efficacité antalgique à 3, 6 et 12 mois. || [ABSTRACT ORIGINAL - EN] Background Radiofrequency denervation of the sacroiliac joint (SIJ) is a minimally invasive treatment option for chronic low back pain related to SIJ. Although both unipolar and bipolar approaches are used, their comparative efficacy and procedural efficiency remain unclear. Objectives To compare analgesic effectiveness, responder rates, procedural efficiency, and adverse effects of unipolar versus bipolar SIJ radiofrequency denervation. Study design A retrospective observational cohort study. Setting Single tertiary medical center. Methods A total of 117 patients with SIJ pain were included, of whom 80 were treated with unipolar denervation and 37 with bipolar denervation. Pain intensity was assessed using the visual analog scale (VAS) at baseline, 2 weeks, 3 months, 6 months, and 12 months. Treatment response was defined as ≥50% reduction in VAS from baseline. Procedural parameters (procedure duration, number of cannula punctures, and lesion cycles) and adverse events were also recorded. Continuous variables were analyzed using unpaired t-tests with Welch's correction, and categorical variables with Fisher's exact test (1-tailed). Effect sizes are expressed as odds ratios (OR) with 95% confidence intervals (CIs). Results Baseline VAS scores were comparable between groups. At 2 weeks after the procedure, the bipolar group had significantly lower VAS scores (2.05 ± 1.45 vs. 3.09 ± 1.45, P Limitations This was a single-center retrospective study with a relatively small sample size in the bipolar group, which may limit generalizability. Conclusions Both unipolar and bipolar SIJ radiofrequency denervation provided comparable long-term pain relief. However, the bipolar approach offered superior procedural efficiency and greater short-term pain reduction, albeit with a higher incidence of transient paresthesia. Bipolar lesioning may therefore represent a more practical and resource-efficient alternative in clinical practice.
+N1  - PMID: 43226394 | PMCID:  | Catégorie: Douleur & Neurolyse : Morton, Géniculés, Intercostaux & Clunéal
+UR  - https://pubmed.ncbi.nlm.nih.gov/43226394/
+KW  - Radiofréquence nerveuse
+KW  - Sacro-iliaque
+KW  - RF bipolaire
+KW  - Branches latérales sacrées
+KW  - Douleur lombaire
+ER  - 
+
+TY  - JOUR
+TI  - Radiofrequency Ablation for Greater Trochanteric Pain Syndrome: Current Evidence and Future Directions
+AU  - Dodurgali MR
+AU  - Lartigue S
+AU  - Ndjonko L
+AU  - Vasavada K
+AU  - Holder EK
+JO  - Pain physician
+PY  - 2026
+VL  - 29
+IS  - 8
+SP  - E1269-E1280
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Revue systématique/narrative publiée dans *Pain Physician* (Déc. 2026, IF 3,1) recensant l'ensemble de la littérature originale (PubMed, Cochrane, Web of Science jusqu'à janvier 2026 ; évaluation méthodologique MINORS) sur l'**ablation par radiofréquence (RFA) ciblant la branche sensitive trochantérique du nerf fémoral** dans le **syndrome douloureux du grand trochanter (GTPS)** réfractaire. Six publications regroupant **46 patients** ont été identifiées (5 séries/cas cliniques et 1 cohorte transversale). Dans l'ensemble des études, la RFA a permis une **réduction cliniquement significative de la douleur — le plus souvent ≥ 50 %** — avec des durées de suivi allant de **2 mois jusqu'à 13 mois en moyenne**, sans **aucune complication majeure rapportée (0 %)**. Les auteurs soulignent toutefois l'hétérogénéité importante des modalités de guidage (échographie vs fluoroscopie), des protocoles de **bloc diagnostique préalable**, des paramètres thermiques et de l'adjonction de corticoïdes, ainsi que l'absence actuelle d'essai contrôlé randomisé. | Points clés : Revue de la littérature jusqu'à janvier 2026 (Pain Physician, Déc. 2026, IF 3,1) évaluant la RFA de la branche trochantérique du nerf fémoral dans le syndrome douloureux du grand trochanter (6 études, 46 patients). ; Réduction significative de la douleur (majoritairement ≥ 50 %) avec un suivi de 2 à 13 mois en moyenne et 0 % de complication majeure. ; Niveau de preuve encore exploratoire (séries observationnelles, hétérogénéité des blocs diagnostiques et paramètres RFA) justifiant un bloc test préalable et de futurs essais contrôlés randomisés. | Pratique Cochin : Nouvelle cible de **dénervation percutanée par radiofréquence (`rf_nerf`)** particulièrement intéressante pour nos patients suivis à Cochin pour **tendinobursite glutéale / syndrome douloureux du grand trochanter (GTPS) réfractaire** aux infiltrations échoguidées (`infil_art`) et à la kinésithérapie. || [ABSTRACT ORIGINAL - EN] Background Greater trochanteric pain syndrome (GTPS) is a common cause of lateral hip pain that can result in functional limitations and reduced quality of life. Conservative management and injection-based therapies treat many patients successfully, but some individuals who receive these treatments experience refractory symptoms. Emerging anatomical insights have identified the trochanteric branch of the femoral nerve as a sensory pathway from the greater trochanter, supporting investigation into radiofrequency ablation (RFA) as a minimally invasive option for treating GTPS. Objectives To synthesize the current anatomical, technical, and clinical evidence supporting RFA that targets the trochanteric branch of the femoral nerve in patients with refractory GTPS. Study design A narrative review. Methods Electronic databases, including PubMed/MEDLINE, the Cochrane Library, and Web of Science, were systematically searched from their inception through January 2026. All original literature evaluating clinical outcomes of RFA that targeted the trochanteric sensory branch of the femoral nerve in GTPS patients was included. Outcomes assessed included ≥ 50% pain reduction thresholds, numeric pain rating scales, functional outcome measures, and patient-reported global improvement. Methodological quality was evaluated using the Methodological Index for Non-Randomized Studies (MINORS) criteria. Results Six publications with 46 patients were identified, including 5 case reports/series and one cross-sectional cohort study. Across publications, RFA was associated with meaningful pain reduction, most commonly ≥ 50% improvement, with follow-up ranging from 2 months to a mean of 13 months. No major complications were reported. Variability existed in procedural imaging modality, diagnostic block protocols, RFA parameters, and adjunct steroid use. Limitations Evidence is limited to small observational studies and case reports/series without randomized controlled trials. Heterogeneity in technique and follow-up limits the determination of optimal protocol and long-term durability. Conclusion Early evidence suggests that RFA to the trochanteric branch of the femoral nerve may provide clinically meaningful pain reduction to carefully selected patients with GTPS. Larger controlled trials are needed to establish specific patient and pathoanatomic factors related to efficacy, durability, and optimal procedural parameters.
+N1  - PMID: 43226387 | PMCID:  | Catégorie: Douleur & Neurolyse : Morton, Géniculés, Intercostaux & Clunéal
+UR  - https://pubmed.ncbi.nlm.nih.gov/43226387/
+KW  - Radiofréquence nerveuse
+KW  - Grand trochanter
+KW  - GTPS
+KW  - Nerf fémoral
+KW  - Hanche
+KW  - Douleur chronique
 ER  - 
 
 TY  - JOUR
