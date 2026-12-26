@@ -3017,6 +3017,236 @@
     "abstract": "[SYNTHÈSE FR] Étude rétrospective diagnostique publiée dans *The British Journal of Radiology* (Déc. 2026, IF 3,6 — Tongji Hospital Wuhan / HKU-Shenzhen Hospital) analysant les **IRM préopératoires de 43 patients** présentant une tumeur osseuse maligne diaphysaire histologiquement confirmée : **28 ostéosarcomes diaphysaires** (âge moyen 15,0 ± 6,1 ans) et **15 sarcomes d'Ewing** (âge moyen 14,0 ± 4,5 ans, 2013–2025). Les critères quantitatifs (ratios d'intensité de signal tumeur/muscle en T1, T2 et T1 injecté) et qualitatifs classiques (localisation, limites, forme, œdème péritumoral, hémorragie intratumorale) ne montraient **aucune différence significative** entre les deux entités (tous *p* > 0,05). En revanche, le **signe de l'encoche corticale (« cortical notch sign »)** était nettement plus fréquent dans l'**ostéosarcome diaphysaire (78,57 %)** que dans le **sarcome d'Ewing (20,00 % ; *p* < 0,001)** et demeurait le seul facteur prédictif indépendant en régression logistique multivariée, avec une **AUC de 0,793** en analyse ROC.\n\n[ABSTRACT EN] Objective Osteosarcoma (OS) and Ewing sarcoma (ES) are primary malignant bone tumors with overlapping presentations, making differential diagnosis challenging yet critical for treatment and prognosis. This study aimed to identify MRI features reliably differentiating diaphyseal OS from ES. Methods We retrospectively analyzed 43 patients with histopathologically confirmed diaphyseal OS (n = 28; mean age 15.0 ± 6.1 years) and ES (n = 15; mean age 14.0 ± 4.5 years) treated between 2013 and 2025. All underwent preoperative MRI. Quantitative parameters included tumor-to-muscle signal intensity ratios (SIR) on T1WI, T2WI, and contrast-enhanced T1WI. Qualitative assessments included tumor location, boundary, shape, peritumoral edema, intratumoral hemorrhage, and the cortical notch sign. Univariate and multivariate logistic regression identified independent risk factors for OS, followed by receiver operating characteristic (ROC) curve analysis. Results No significant differences were observed in age, sex, tumor location, boundary, shape, peritumoral edema, intratumoral hemorrhage, or SIR values (all P > 0.05). The cortical notch sign was significantly more prevalent in OS (78.57%) than in ES (20.00%) (P Conclusion The cortical notch sign is a promising MRI feature that may aid in distinguishing diaphyseal OS from ES, facilitating preoperative diagnosis and treatment planning. Advances in knowledge The cortical notch sign on MRI is significantly more common in diaphyseal osteosarcoma than in Ewing sarcoma, suggesting its potential as a useful imaging biomarker pending further validation."
   },
   {
+    "id": "pmid-43228175",
+    "type": "article-journal",
+    "title": "International Delphi consensus on unified terminology and diagnostic criteria for bone marrow edema syndrome, transient osteoporosis of the hip, and regional migratory osteoporosis",
+    "container-title": "Bone",
+    "volume": "217",
+    "issue": "",
+    "page": "118220",
+    "DOI": "10.1016/j.bone.2026.118220",
+    "PMID": "43228175",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43228175/",
+    "author": [
+      {
+        "family": "Grøvle",
+        "given": "L"
+      },
+      {
+        "family": "Hasvik",
+        "given": "E"
+      },
+      {
+        "family": "Anagnostakos",
+        "given": "K"
+      },
+      {
+        "family": "Barvencik",
+        "given": "F"
+      },
+      {
+        "family": "Beckmann",
+        "given": "J"
+      },
+      {
+        "family": "Borgen",
+        "given": "TT"
+      },
+      {
+        "family": "Braun-Moscovici",
+        "given": "Y"
+      },
+      {
+        "family": "Böhle",
+        "given": "S"
+      },
+      {
+        "family": "Costarella",
+        "given": "L"
+      },
+      {
+        "family": "Crotti",
+        "given": "C"
+      },
+      {
+        "family": "Dailiana",
+        "given": "Z"
+      },
+      {
+        "family": "Eshed",
+        "given": "I"
+      },
+      {
+        "family": "Espeland",
+        "given": "A"
+      },
+      {
+        "family": "Evangelatos",
+        "given": "G"
+      },
+      {
+        "family": "Fragoulis",
+        "given": "GE"
+      },
+      {
+        "family": "Gao",
+        "given": "F"
+      },
+      {
+        "family": "Hall",
+        "given": "G"
+      },
+      {
+        "family": "Haugen",
+        "given": "IK"
+      },
+      {
+        "family": "Jæger",
+        "given": "HS"
+      },
+      {
+        "family": "Karachalios",
+        "given": "T"
+      },
+      {
+        "family": "Klontzas",
+        "given": "ME"
+      },
+      {
+        "family": "Komnos",
+        "given": "GA"
+      },
+      {
+        "family": "Konrads",
+        "given": "C"
+      },
+      {
+        "family": "Kotwal",
+        "given": "A"
+      },
+      {
+        "family": "Kyvernitakis",
+        "given": "I"
+      },
+      {
+        "family": "Makras",
+        "given": "P"
+      },
+      {
+        "family": "Rolvien",
+        "given": "T"
+      },
+      {
+        "family": "Seefried",
+        "given": "L"
+      },
+      {
+        "family": "Shabshin",
+        "given": "N"
+      },
+      {
+        "family": "Slagsvold",
+        "given": "A"
+      },
+      {
+        "family": "Strube",
+        "given": "P"
+      },
+      {
+        "family": "Vaish",
+        "given": "A"
+      },
+      {
+        "family": "Vasiliadis",
+        "given": "AV"
+      },
+      {
+        "family": "Vetti",
+        "given": "N"
+      },
+      {
+        "family": "Woertler",
+        "given": "K"
+      },
+      {
+        "family": "Yamaguchi",
+        "given": "R"
+      },
+      {
+        "family": "Yavropoulou",
+        "given": "MP"
+      },
+      {
+        "family": "Haugen",
+        "given": "AJ"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Consensus Delphi international publié dans *Bone* (Déc. 2026, IF 3,5 — panel de **48 experts** : 42 auteurs publiés et 6 chercheurs cliniques) visant à unifier la terminologie et les critères diagnostiques du **syndrome d'œdème médullaire osseux (BMES)**, de l'**ostéoporose transitoire de hanche (TOH)** et de l'**ostéoporose régionale migratrice (RMO)**. Dès le premier tour Delphi (critères a priori : médiane ≥ 4/5 et IQR ≤ 1), un **plein consensus** a été atteint pour regrouper TOH, RMO et BMES en une **seule entité clinique (77,1 % d'accord/fort accord)**, avec **BMES comme terme privilégié (68,8 %** vs 16,7 % pour « ostéoporose transitoire »). Trois critères diagnostiques simultanés ont fait consensus : **(1) douleur spontanée** de hanche, genou, cheville ou pied ; **(2) preuve IRM d'un œdème médullaire osseux** ; **(3) absence d'étiologie alternative** (fracture de contrainte, ostéonécrose, infection, tumeur, arthropathie inflammatoire).\n\n[ABSTRACT EN] Evidence suggests that patients diagnosed with bone marrow edema syndrome (BMES), transient osteoporosis of the hip (TOH), regional migratory osteoporosis (RMO), and variants share largely overlapping demographic and clinical characteristics and may represent a single clinical entity. A web-based Delphi consensus survey was undertaken to establish an international expert consensus on a unified terminology and standardized diagnostic criteria for these entities. Authors of relevant publications and clinical researchers who had participated in a recent prospective study on BMES were invited as experts. Survey items were generated based on comprehensive literature reviews. Consensus criteria were defined a priori, with full consensus defined as a median score ≥4 (scale 1-5) and an interquartile range (IQR) ≤1. In the final panel, comprising 42 authors of relevant publications and 6 clinical researchers, full consensus was achieved in the first Delphi round regarding the grouping of TOH, RMO, and BMES under a single unified diagnosis, with 77.1% of participants responding \"agree\" or \"strongly agree\". A clear majority of the panel (68.8%) selected BMES as the preferred term, whereas 16.7% selected transient osteoporosis, 12.5% chose other terms, and 2.1% expressed no preference. There was also consensus that to diagnose BMES, the following criteria must all be met: 1) Spontaneous pain in the hip, knee, ankle, or foot; 2) MRI evidence of bone marrow edema; and 3) The absence of alternative explanations. As the evidence base evolves, these preliminary consensus-based criteria should be refined, updated, and formally validated."
+  },
+  {
+    "id": "pmid-43223414",
+    "type": "article-journal",
+    "title": "Pelvic trabecular bone detection and densitometry with ultra-high resolution and spectral photon-counting CT as compared to energy-integrating detector CT and micro-CT: a cadaveric study",
+    "container-title": "Bone",
+    "volume": "217",
+    "issue": "",
+    "page": "118221",
+    "DOI": "10.1016/j.bone.2026.118221",
+    "PMID": "43223414",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43223414/",
+    "author": [
+      {
+        "family": "De Bondt",
+        "given": "S"
+      },
+      {
+        "family": "Anijs",
+        "given": "T"
+      },
+      {
+        "family": "Coudyzer",
+        "given": "W"
+      },
+      {
+        "family": "Noppe",
+        "given": "N"
+      },
+      {
+        "family": "Bosmans",
+        "given": "H"
+      },
+      {
+        "family": "Paravisi",
+        "given": "E"
+      },
+      {
+        "family": "van Lenthe",
+        "given": "GH"
+      },
+      {
+        "family": "Herteleer",
+        "given": "M"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude cadavérique comparative publiée dans *Bone* (Déc. 2026, IF 3,5 — KU Leuven) évaluant le **scanner à comptage photonique (PCCT)** en modes **ultra-haute résolution (UHR)** et **spectral** (décomposition d'atténuation par images monoénergétiques virtuelles, XAD) face au **scanner conventionnel à détecteur intégrateur d'énergie (EID-CT)** et au **micro-CT (μCT)** de référence sur **13 spécimens sacrés et L5** (4 cadavres humains scannés in situ puis ex situ). L'**UHR PCCT** a obtenu la meilleure détection trabéculaire pelvienne (coefficient de Dice **0,35 ± 0,03** vs 0,23–0,27 ± 0,02 en PCCT spectral et **0,24 ± 0,02 en EID-CT**, *p* < 0,05), les noyaux de reconstruction plus doux et les grandes matrices optimisant la performance. Surtout, la **vBMD dérivée de l'UHR PCCT** (rééchantillonnée) présentait une forte corrélation voxel-à-voxel avec la Tb.vBMD en micro-CT (**r = 0,87** vs *r* = 0,46–0,64 en PCCT spectral et EID-CT).\n\n[ABSTRACT EN] Purpose Evaluation of ultra-high resolution (UHR) and spectral photon-counting CT (PCCT) for pelvic trabecular bone (ptBone) detection and volumetric bone mineral density (vBMD) measurement using micro-CT (μCT) as reference standard and energy-integrating detector CT (EID-CT) as clinical benchmark. Methods Four human cadavers underwent in-situ pelvic PCCT and EID-CT imaging. Thirteen specimens consisting of the sacral and fifth lumbar vertebrae were subsequently extracted and scanned with μCT. Spectral PCCT was evaluated using X-ray attenuation decomposition (XAD), calculated from virtual monoenergetic images (VMIs). ptBone detection was assessed using reference-informed classification metrics consisting of Dice, specificity, and contrast-to-noise ratio (CNR). vBMD was quantified for each voxel on ex-situ sacral PCCT scans with and without calibration phantom using respectively poly-energetic images and XAD. Secondary analyses evaluated the effect of radiation dose and PCCT reconstruction parameters. Results UHR PCCT achieved the highest trabecular detection accuracy, although overall agreement with μCT remained modest (Dice coefficient of 0.35 ± 0.03 vs 0.23-0.27 ± 0.02 for spectral PCCT and 0.24 ± 0.02 for EID-CT, p Conclusion UHR PCCT improved ptBone detection compared to spectral PCCT and EID-CT, although agreement with μCT remained low to moderate. Downscaled UHR PCCT-based vBMD correlated highly to μCT-based Tb.vBMD within samples, indicating potential for improved densitometry using PCCT."
+  },
+  {
     "id": "pmid-42406393",
     "type": "article-journal",
     "title": "Genicular nerve radiofrequency treatment for chronic knee osteoarthritis pain:a systematic review and meta-analysis of randomized controlled trials utilizing image guidance",
@@ -4055,6 +4285,88 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Revue systématique/narrative publiée dans *Pain Physician* (Déc. 2026, IF 3,1) recensant l'ensemble de la littérature originale (PubMed, Cochrane, Web of Science jusqu'à janvier 2026 ; évaluation méthodologique MINORS) sur l'**ablation par radiofréquence (RFA) ciblant la branche sensitive trochantérique du nerf fémoral** dans le **syndrome douloureux du grand trochanter (GTPS)** réfractaire. Six publications regroupant **46 patients** ont été identifiées (5 séries/cas cliniques et 1 cohorte transversale). Dans l'ensemble des études, la RFA a permis une **réduction cliniquement significative de la douleur — le plus souvent ≥ 50 %** — avec des durées de suivi allant de **2 mois jusqu'à 13 mois en moyenne**, sans **aucune complication majeure rapportée (0 %)**. Les auteurs soulignent toutefois l'hétérogénéité importante des modalités de guidage (échographie vs fluoroscopie), des protocoles de **bloc diagnostique préalable**, des paramètres thermiques et de l'adjonction de corticoïdes, ainsi que l'absence actuelle d'essai contrôlé randomisé.\n\n[ABSTRACT EN] Background Greater trochanteric pain syndrome (GTPS) is a common cause of lateral hip pain that can result in functional limitations and reduced quality of life. Conservative management and injection-based therapies treat many patients successfully, but some individuals who receive these treatments experience refractory symptoms. Emerging anatomical insights have identified the trochanteric branch of the femoral nerve as a sensory pathway from the greater trochanter, supporting investigation into radiofrequency ablation (RFA) as a minimally invasive option for treating GTPS. Objectives To synthesize the current anatomical, technical, and clinical evidence supporting RFA that targets the trochanteric branch of the femoral nerve in patients with refractory GTPS. Study design A narrative review. Methods Electronic databases, including PubMed/MEDLINE, the Cochrane Library, and Web of Science, were systematically searched from their inception through January 2026. All original literature evaluating clinical outcomes of RFA that targeted the trochanteric sensory branch of the femoral nerve in GTPS patients was included. Outcomes assessed included ≥ 50% pain reduction thresholds, numeric pain rating scales, functional outcome measures, and patient-reported global improvement. Methodological quality was evaluated using the Methodological Index for Non-Randomized Studies (MINORS) criteria. Results Six publications with 46 patients were identified, including 5 case reports/series and one cross-sectional cohort study. Across publications, RFA was associated with meaningful pain reduction, most commonly ≥ 50% improvement, with follow-up ranging from 2 months to a mean of 13 months. No major complications were reported. Variability existed in procedural imaging modality, diagnostic block protocols, RFA parameters, and adjunct steroid use. Limitations Evidence is limited to small observational studies and case reports/series without randomized controlled trials. Heterogeneity in technique and follow-up limits the determination of optimal protocol and long-term durability. Conclusion Early evidence suggests that RFA to the trochanteric branch of the femoral nerve may provide clinically meaningful pain reduction to carefully selected patients with GTPS. Larger controlled trials are needed to establish specific patient and pathoanatomic factors related to efficacy, durability, and optimal procedural parameters."
+  },
+  {
+    "id": "pmid-43226398",
+    "type": "article-journal",
+    "title": "Outcomes Associated with the Intracept™ Procedure in Patients with Vertebrogenic Low Back Pain and Spinal Stenosis: A Retrospective Review",
+    "container-title": "Pain physician",
+    "volume": "29",
+    "issue": "8",
+    "page": "E1353-E1364",
+    "DOI": "",
+    "PMID": "43226398",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43226398/",
+    "author": [
+      {
+        "family": "Heuchan",
+        "given": "BW"
+      },
+      {
+        "family": "Miley",
+        "given": "EN"
+      },
+      {
+        "family": "Chandler Iii",
+        "given": "G"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude rétrospective publiée dans *Pain Physician* (Déc. 2026, IF 3,1) évaluant les résultats à **1 an** de l'**ablation par radiofréquence du nerf basivertébral (procédure Intracept™)** chez **107 patients** présentant une lombalgie chronique vertébrogénique réfractaire (VLBP isolée : *n* = 45 ; VLBP + sténose canalaire lombaire associée : *n* = 62). Sur l'ensemble de la cohorte, la RF basivertébrale a entraîné une amélioration significative de la douleur (**NRS -1,81 point**, *p* < 0,001) et des scores de santé mentale (**PHQ-9 -3,14 points**, *p* < 0,001 ; **GAD-7 -0,85 point**, *p* = 0,028), sans modification significative de la consommation d'opioïdes (MME/j, *p* = 0,49). Aucune différence significative n'était observée entre les patients avec ou sans **sténose canalaire** (*p* > 0,05), ni entre une durée d'ablation peropératoire de **7 minutes** vs **15 minutes** par niveau vertébral (*p* > 0,05).\n\n[ABSTRACT EN] Background The Intracept™ procedure (i.e., basivertebral nerve ablation) is a treatment option for patients experiencing refractory, chronic vertebrogenic low back pain (VLBP). Despite the well-established benefits for patients with VLBP, several studies previously examining this procedure have primarily excluded patients with concurrent spinal pathologies, including spinal stenosis (SS). Objectives The objective of this study was to evaluate pre- to postoperative changes in patient-reported outcome measures (PROMs) in those with VLBP compared to those with VLBP and SS. Study design Retrospective observational study. Setting Private, multispecialty orthopedic clinic. Methods Electronic medical records (EMR) were queried for patients who underwent the Intracept™ procedure between January 2022 and December 2024. Patient-reported outcome measures collected included the Numerical Rating Scale (NRS), Patient Health Questionnaire-9 (PHQ-9), Generalized Anxiety Disorder-7 (GAD-7), and Connor-Davidson Resilience Scale-10 (CD-RISC-10) at the preoperative and one-year postoperative visit. Scores closest to the one-year appointment were chosen if multiple scores were present. Changes in morphine milligram equivalents (MMEs) prescribed per day were also assessed. Data specific to intraoperative lesion time (i.e., 7 minutes compared to 15 minutes) at each spinal level were collected to determine if varying lesion times influenced PROM scores. Results A total of 107 patients were included within this study. Significant improvements in PROM scores were noted across the entire cohort, with an overall reduction of 1.81 points on the NRS (P 0.05) in PROM scores were observed when comparing patients with VLBP (n = 45) to those with VLBP and SS (n = 62). No significant change existed in CD-RISC-10 scores (P = 0.09) or the prescribed MMEs from preoperative to postoperative visits (P = 0.49). Lastly, no significant differences existed in PROM scores between intraoperative lesion times at each spinal level (P > 0.05). Limitations This study included the use of a small convenience sample of patients that underwent treatment at a single orthopedic clinic. Also, most patients who received treatment were of White race, demonstrating a lack of racial diversity within the sampled cohort. Lastly, this study was retrospective in nature, which did not allow for treatment randomization or control comparisons within the patient population. Conclusions A lack of significant differences noted in PROM scores between the two groups provides preliminary evidence that the Intracept™ procedure may be an effective treatment for patients with VLBP and those with multiple spinal pathologies (i.e., VLBP and SS). Further, significant improvements observed for the NRS, PHQ-9 and GAD-7 scores highlight the potential effect the procedure has on overall mental health. These observations may help guide further research toward identifying broader populations of patients who can benefit from the Intracept™ procedure."
+  },
+  {
+    "id": "pmid-43227690",
+    "type": "article-journal",
+    "title": "Continuous Chest Wall Ropivacaine Infusion Versus Intercostal Nerve Cryoablation for Nuss Procedure",
+    "container-title": "The Journal of surgical research",
+    "volume": "329",
+    "issue": "",
+    "page": "365-370",
+    "DOI": "10.1016/j.jss.2026.11.011",
+    "PMID": "43227690",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43227690/",
+    "author": [
+      {
+        "family": "Lin",
+        "given": "AM"
+      },
+      {
+        "family": "Snow",
+        "given": "A"
+      },
+      {
+        "family": "Asti",
+        "given": "L"
+      },
+      {
+        "family": "Paidas",
+        "given": "C"
+      },
+      {
+        "family": "Minneci",
+        "given": "PC"
+      },
+      {
+        "family": "Reichard",
+        "given": "K"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude rétrospective bi-centrique publiée dans *The Journal of Surgical Research* (Déc. 2026, IF 1,8) comparant la **cryoablation des nerfs intercostaux (INC, *n* = 70)** à la **perfusion continue de ropivacaïne 0,2 % par cathéter pariétal thoracique (CWC, *n* = 36)** chez **106 patients** opérés d'un pectus excavatum (procédure de Nuss, 2020–2023). La **consommation périopératoire totale d'opioïdes** était comparable entre INC et CWC (**1,6 vs 1,3 MME/kg**, *p* = 0,091). Toutefois, l'INC s'accompagnait d'une **durée opératoire significativement plus longue (193,5 vs 123,0 min**, *p* < 0,0001), d'une consommation peropératoire d'opioïdes légèrement supérieure (0,7 vs 0,6 MME/kg, *p* = 0,024) et d'une durée d'hospitalisation médiane modérément allongée (**56,0 vs 52,5 h**, *p* < 0,007).\n\n[ABSTRACT EN] Introduction Intercostal nerve cryoablation (INC) is a popular postoperative pain management for minimally invasive repair of pectus excavatum, or Nuss procedure. Our institution utilizes a unique peripheral nerve block: continuous 0.2% ropivacaine infusion through a chest wall catheter (CWC). The purpose of this study was to compare total opioid consumption and perioperative complications for those who underwent Nuss procedure utilizing either CWC or INC at two hospitals. Methods A two-hospital, retrospective review of patients who underwent Nuss procedure with INC or CWC was performed between May 2020 and December 2023. The primary outcome was total perioperative opioid use (morphine milligram equivalents per kilogram [MME/kg]). Secondary outcomes included operative time, hospital length of stay, and total surgical and hospital encounter cost. Results A total of 106 patients were reviewed, 70 (66.0%) who underwent INC and 36 (34.0%) who underwent CWC. The median total operative time was significantly longer for patients undergoing INC (193.5 min, interquartile range (IQR) 166.0-221.0 versus 123.0; IQR, 107.5-180.0; P Conclusions CWC is an alternative analgesia technique to INC after Nuss procedure with similar opioid utilization but without the potential of long-term side effects associated with INC."
   },
   {
     "id": "pmid-43132918",
@@ -6734,6 +7046,53 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Article conceptuel d'experts publié dans *European Journal of Radiology* (Nov. 2026, IF 3,2) proposant **Muscle-RADS version 1.0**, premier cadre unifié d'acquisition IRM et de compte rendu structuré des **lésions musculo-tendineuses aiguës**. Le système s'articule autour de trois axes : (1) des **catégories ordinales de 0 à 6** définies par la **structure anatomique la plus élevée atteinte** dans une hiérarchie structurale précise (muscle → fascia profond → tissu conjonctif d'ordre supérieur / aponévrose intramusculaire → tendon), (2) des **sous-catégories a à c** quantifiant le pourcentage de **surface de section transversale (CSA)** lésée de cette structure (**a : < 10 %**, **b : 10–49 %**, **c : ≥ 50 %**), et (3) des **modificateurs optionnels** couplés à des prérequis minimaux d'acquisition IRM et une **syntaxe de rapport fixe**. Les auteurs soulignent que ces catégories décrivent l'atteinte anatomique structurale et ne se substituent pas à la sévérité clinique, la reproductibilité inter-lecteurs et la valeur pronostique restant à valider en multicentrique.\n\n[ABSTRACT EN] Muscle injuries are frequent in professional athletes, but there is no consensus on MRI acquisition and reporting terminology. We propose the Muscle-Injury Reporting and Data System (Muscle-RADS) version 1.0, an expert-derived framework for structured MRI reporting of acute muscle-tendon injuries that adapts elements of existing classifications. It comprises (i) categories 0 to 6, defined by the highest injured structure in an ordinal hierarchy (muscle, deep fascia, higher-order connective tissue, tendon), (ii) category-specific subclassifiers a to c for the involved percentage of the cross-sectional area of this structure (less than 10 %, 10 % to 49 %, 50 % or more), and (iii) optional modifiers. Integrated with minimum MRI acquisition requirements and a fixed report syntax, Muscle-RADS introduces a uniform MRI terminology intended to standardize the characterization and reporting of MRI findings in muscle injuries and provides a modular basis for future versions and research. The categories describe structural involvement and are not equivalent to clinical severity. Reader agreement, multicenter feasibility, comparison with existing classifications and associations with clinical outcomes remain to be tested."
+  },
+  {
+    "id": "pmid-43214066",
+    "type": "article-journal",
+    "title": "Anatomic Presentation Strongly Influences Local Control in Myxoid Liposarcoma",
+    "container-title": "Clinics in orthopedic surgery",
+    "volume": "18",
+    "issue": "6",
+    "page": "1116-1126",
+    "DOI": "10.4055/cios26132",
+    "PMID": "43214066",
+    "PMCID": "PMC13882267",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43214066/",
+    "author": [
+      {
+        "family": "Kim",
+        "given": "S"
+      },
+      {
+        "family": "Kim",
+        "given": "HS"
+      },
+      {
+        "family": "Kim",
+        "given": "Y"
+      },
+      {
+        "family": "Park",
+        "given": "JH"
+      },
+      {
+        "family": "Pal",
+        "given": "U"
+      },
+      {
+        "family": "Han",
+        "given": "I"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude rétrospective publiée dans *Clinics in Orthopedic Surgery* (Déc. 2026, IF 1,9 — Seoul National University Hospital, Open Access PMC13882267) évaluant l'impact pronostique de la **présentation anatomique en IRM préopératoire** chez **93 patients** opérés d'un **liposarcome myxoïde (MLS)** localisé des membres (suivi médian **65 mois**). Les tumeurs étaient classées en IRM en **superficielles (*n* = 8)**, **intramusculaires (*n* = 13)** ou **intermusculaires (*n* = 72)** (radiothérapie périopératoire administrée chez 51 patients). La survie sans récidive locale (LRFS) à 10 ans atteignait **100 % pour les MLS superficiels et intramusculaires**, contre **83 % pour les MLS intermusculaires**. En analyse multivariée, la **compartimentation anatomique en IRM** était un prédicteur indépendant de LRFS (**HR 8,63**, *p* = 0,035) aux côtés des marges chirurgicales (*p* < 0,001) et de la radiothérapie (HR 0,27, *p* = 0,029), tandis que la taille > 10 cm et le grade FNCLCC 3 prédisaient les métastases et la survie spécifique.\n\n[ABSTRACT EN] Background Anatomic barriers often influence the feasibility of surgical resection and prognosis in extremity soft-tissue sarcoma. This study evaluated the association between anatomic presentation and oncologic outcomes in myxoid liposarcoma (MLS). Methods We retrospectively reviewed 93 patients who underwent resection of previously untreated, localized MLS. Based on preoperative magnetic resonance imaging, tumors were classified as superficial (n = 8), intramuscular (n = 13), or intermuscular (n = 72). Perioperative radiotherapy (RT) was selectively administered to patients with large or high-grade tumors (n = 51). Results The median follow-up was 65 months. Five- and 10-year local recurrence-free survival (LRFS) rates were 89% and 87%, respectively. Superficial and intramuscular MLS demonstrated 100% LRFS at 10 years, compared with 83% for intermuscular tumors. Metastasis-free survival (MFS) was 75% at 5 years and 70% at 10 years, with 10-year MFS rates of 88% for superficial, 75% for intramuscular, and 66% for intermuscular tumors. Disease-specific survival (DSS) was 92% and 82% at 5 and 10 years, respectively. Anatomic presentation was an independent predictor of LRFS (hazard ratio [HR], 8.63; 95% CI, 1.12-1,109.47; p = 0.035), along with margin status ( p p = 0.029), whereas tumor size and grade were associated with MFS (tumor size > 10 cm: HR, 7.96; 95% CI, 2.59-24.48; p p 10 cm: HR, 19.65; 95% CI, 1.80-215.01; p = 0.015; FNCLCC grade 3: HR, 35.65; 95% CI, 6.24-203.85; p p = 0.042), but the benefit for those with superficial or intramuscular tumors was not significant. Conclusions Anatomic presentation significantly affects local control in MLS. Intramuscular or superficial tumors show excellent outcomes, suggesting that RT may be omitted in selected patients with small, low-grade intramuscular or superficial MLS. Anatomic classification may aid in individualizing treatment strategies."
   },
   {
     "id": "pmid-42977533",

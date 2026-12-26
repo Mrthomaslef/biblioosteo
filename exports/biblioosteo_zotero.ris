@@ -1493,6 +1493,88 @@ KW  - Imagerie MSK
 ER  - 
 
 TY  - JOUR
+TI  - International Delphi consensus on unified terminology and diagnostic criteria for bone marrow edema syndrome, transient osteoporosis of the hip, and regional migratory osteoporosis
+AU  - Grøvle L
+AU  - Hasvik E
+AU  - Anagnostakos K
+AU  - Barvencik F
+AU  - Beckmann J
+AU  - Borgen TT
+AU  - Braun-Moscovici Y
+AU  - Böhle S
+AU  - Costarella L
+AU  - Crotti C
+AU  - Dailiana Z
+AU  - Eshed I
+AU  - Espeland A
+AU  - Evangelatos G
+AU  - Fragoulis GE
+AU  - Gao F
+AU  - Hall G
+AU  - Haugen IK
+AU  - Jæger HS
+AU  - Karachalios T
+AU  - Klontzas ME
+AU  - Komnos GA
+AU  - Konrads C
+AU  - Kotwal A
+AU  - Kyvernitakis I
+AU  - Makras P
+AU  - Rolvien T
+AU  - Seefried L
+AU  - Shabshin N
+AU  - Slagsvold A
+AU  - Strube P
+AU  - Vaish A
+AU  - Vasiliadis AV
+AU  - Vetti N
+AU  - Woertler K
+AU  - Yamaguchi R
+AU  - Yavropoulou MP
+AU  - Haugen AJ
+JO  - Bone
+PY  - 2026
+VL  - 217
+SP  - 118220
+DO  - 10.1016/j.bone.2026.118220
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Consensus Delphi international publié dans *Bone* (Déc. 2026, IF 3,5 — panel de **48 experts** : 42 auteurs publiés et 6 chercheurs cliniques) visant à unifier la terminologie et les critères diagnostiques du **syndrome d'œdème médullaire osseux (BMES)**, de l'**ostéoporose transitoire de hanche (TOH)** et de l'**ostéoporose régionale migratrice (RMO)**. Dès le premier tour Delphi (critères a priori : médiane ≥ 4/5 et IQR ≤ 1), un **plein consensus** a été atteint pour regrouper TOH, RMO et BMES en une **seule entité clinique (77,1 % d'accord/fort accord)**, avec **BMES comme terme privilégié (68,8 %** vs 16,7 % pour « ostéoporose transitoire »). Trois critères diagnostiques simultanés ont fait consensus : **(1) douleur spontanée** de hanche, genou, cheville ou pied ; **(2) preuve IRM d'un œdème médullaire osseux** ; **(3) absence d'étiologie alternative** (fracture de contrainte, ostéonécrose, infection, tumeur, arthropathie inflammatoire). | Points clés : Consensus Delphi international (Bone, Déc. 2026, IF 3,5 ; 48 experts) regroupant TOH, RMO et BMES en une entité unique dès le 1er tour (77,1 % d'accord). ; Terme consensuel retenu : Bone Marrow Edema Syndrome / syndrome d'œdème médullaire osseux (BMES, 68,8 % du panel vs 16,7 % pour ostéoporose transitoire). ; Trois critères diagnostiques obligatoires : (1) douleur spontanée hanche/genou/cheville/pied, (2) œdème médullaire osseux en IRM, (3) exclusion de toute autre cause. | Pratique Cochin : Référence terminologique directe pour nos comptes rendus d'**IRM ostéo-articulaire à Cochin (`msk_imaging`)** : ce consensus international unifie définitivement l'ostéoporose transitoire de hanche (algodystrophie décalcifiante), l'ostéoporose régionale migratrice et le BMES sous un même cadre nosologique (**BMES**) avec 3 critères diagnostiques obligatoires, utile pour écarter une fracture sous-chondrale par insuffisance ou une ostéonécrose. || [ABSTRACT ORIGINAL - EN] Evidence suggests that patients diagnosed with bone marrow edema syndrome (BMES), transient osteoporosis of the hip (TOH), regional migratory osteoporosis (RMO), and variants share largely overlapping demographic and clinical characteristics and may represent a single clinical entity. A web-based Delphi consensus survey was undertaken to establish an international expert consensus on a unified terminology and standardized diagnostic criteria for these entities. Authors of relevant publications and clinical researchers who had participated in a recent prospective study on BMES were invited as experts. Survey items were generated based on comprehensive literature reviews. Consensus criteria were defined a priori, with full consensus defined as a median score ≥4 (scale 1-5) and an interquartile range (IQR) ≤1. In the final panel, comprising 42 authors of relevant publications and 6 clinical researchers, full consensus was achieved in the first Delphi round regarding the grouping of TOH, RMO, and BMES under a single unified diagnosis, with 77.1% of participants responding "agree" or "strongly agree". A clear majority of the panel (68.8%) selected BMES as the preferred term, whereas 16.7% selected transient osteoporosis, 12.5% chose other terms, and 2.1% expressed no preference. There was also consensus that to diagnose BMES, the following criteria must all be met: 1) Spontaneous pain in the hip, knee, ankle, or foot; 2) MRI evidence of bone marrow edema; and 3) The absence of alternative explanations. As the evidence base evolves, these preliminary consensus-based criteria should be refined, updated, and formally validated.
+N1  - PMID: 43228175 | PMCID:  | Catégorie: Imagerie Ostéo-Articulaire Diagnostique & Suivi Post-Geste
+UR  - https://pubmed.ncbi.nlm.nih.gov/43228175/
+KW  - BMES
+KW  - Œdème médullaire
+KW  - Ostéoporose transitoire
+KW  - IRM osseuse
+KW  - Consensus Delphi
+KW  - Imagerie MSK
+ER  - 
+
+TY  - JOUR
+TI  - Pelvic trabecular bone detection and densitometry with ultra-high resolution and spectral photon-counting CT as compared to energy-integrating detector CT and micro-CT: a cadaveric study
+AU  - De Bondt S
+AU  - Anijs T
+AU  - Coudyzer W
+AU  - Noppe N
+AU  - Bosmans H
+AU  - Paravisi E
+AU  - van Lenthe GH
+AU  - Herteleer M
+JO  - Bone
+PY  - 2026
+VL  - 217
+SP  - 118221
+DO  - 10.1016/j.bone.2026.118221
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude cadavérique comparative publiée dans *Bone* (Déc. 2026, IF 3,5 — KU Leuven) évaluant le **scanner à comptage photonique (PCCT)** en modes **ultra-haute résolution (UHR)** et **spectral** (décomposition d'atténuation par images monoénergétiques virtuelles, XAD) face au **scanner conventionnel à détecteur intégrateur d'énergie (EID-CT)** et au **micro-CT (μCT)** de référence sur **13 spécimens sacrés et L5** (4 cadavres humains scannés in situ puis ex situ). L'**UHR PCCT** a obtenu la meilleure détection trabéculaire pelvienne (coefficient de Dice **0,35 ± 0,03** vs 0,23–0,27 ± 0,02 en PCCT spectral et **0,24 ± 0,02 en EID-CT**, *p* < 0,05), les noyaux de reconstruction plus doux et les grandes matrices optimisant la performance. Surtout, la **vBMD dérivée de l'UHR PCCT** (rééchantillonnée) présentait une forte corrélation voxel-à-voxel avec la Tb.vBMD en micro-CT (**r = 0,87** vs *r* = 0,46–0,64 en PCCT spectral et EID-CT). | Points clés : Étude cadavérique comparative (Bone, Déc. 2026, IF 3,5 ; 13 spécimens sacrum/L5) comparant UHR PCCT, PCCT spectral et EID-CT au micro-CT de référence. ; L'UHR PCCT surpasse significativement l'EID-CT et le PCCT spectral pour la détection trabéculaire pelvienne (Dice 0,35 vs 0,24 ; p < 0,05). ; Corrélation élevée entre vBMD en UHR PCCT rééchantillonné et micro-CT (r = 0,87 vs 0,46–0,64 en EID-CT/PCCT spectral), prometteuse pour la densitométrie pelvienne pré-procédure. | Pratique Cochin : Directement applicable au **bilan scanographique pelvien et sacré pré-procédure à Cochin (`msk_imaging`, `vissage`, `cimento`)** : le scanner à comptage photonique ultra-haute résolution (UHR PCCT) améliore nettement l'analyse trabéculaire pelvienne et la mesure de densité minérale volumétrique (vBMD, *r* = 0,87 vs micro-CT), ouvrant la voie à une évaluation opportuniste précise de la qualité osseuse avant vissage percutané ou sacroplastie. || [ABSTRACT ORIGINAL - EN] Purpose Evaluation of ultra-high resolution (UHR) and spectral photon-counting CT (PCCT) for pelvic trabecular bone (ptBone) detection and volumetric bone mineral density (vBMD) measurement using micro-CT (μCT) as reference standard and energy-integrating detector CT (EID-CT) as clinical benchmark. Methods Four human cadavers underwent in-situ pelvic PCCT and EID-CT imaging. Thirteen specimens consisting of the sacral and fifth lumbar vertebrae were subsequently extracted and scanned with μCT. Spectral PCCT was evaluated using X-ray attenuation decomposition (XAD), calculated from virtual monoenergetic images (VMIs). ptBone detection was assessed using reference-informed classification metrics consisting of Dice, specificity, and contrast-to-noise ratio (CNR). vBMD was quantified for each voxel on ex-situ sacral PCCT scans with and without calibration phantom using respectively poly-energetic images and XAD. Secondary analyses evaluated the effect of radiation dose and PCCT reconstruction parameters. Results UHR PCCT achieved the highest trabecular detection accuracy, although overall agreement with μCT remained modest (Dice coefficient of 0.35 ± 0.03 vs 0.23-0.27 ± 0.02 for spectral PCCT and 0.24 ± 0.02 for EID-CT, p Conclusion UHR PCCT improved ptBone detection compared to spectral PCCT and EID-CT, although agreement with μCT remained low to moderate. Downscaled UHR PCCT-based vBMD correlated highly to μCT-based Tb.vBMD within samples, indicating potential for improved densitometry using PCCT.
+N1  - PMID: 43223414 | PMCID:  | Catégorie: Imagerie Ostéo-Articulaire Diagnostique & Suivi Post-Geste
+UR  - https://pubmed.ncbi.nlm.nih.gov/43223414/
+KW  - PCCT
+KW  - Comptage photonique
+KW  - Densitométrie vBMD
+KW  - Sacrum
+KW  - Bassin
+KW  - Imagerie MSK
+ER  - 
+
+TY  - JOUR
 TI  - Genicular nerve radiofrequency treatment for chronic knee osteoarthritis pain:a systematic review and meta-analysis of randomized controlled trials utilizing image guidance
 AU  - Peng YN
 AU  - Peng YH
@@ -2004,6 +2086,51 @@ KW  - GTPS
 KW  - Nerf fémoral
 KW  - Hanche
 KW  - Douleur chronique
+ER  - 
+
+TY  - JOUR
+TI  - Outcomes Associated with the Intracept™ Procedure in Patients with Vertebrogenic Low Back Pain and Spinal Stenosis: A Retrospective Review
+AU  - Heuchan BW
+AU  - Miley EN
+AU  - Chandler Iii G
+JO  - Pain physician
+PY  - 2026
+VL  - 29
+IS  - 8
+SP  - E1353-E1364
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude rétrospective publiée dans *Pain Physician* (Déc. 2026, IF 3,1) évaluant les résultats à **1 an** de l'**ablation par radiofréquence du nerf basivertébral (procédure Intracept™)** chez **107 patients** présentant une lombalgie chronique vertébrogénique réfractaire (VLBP isolée : *n* = 45 ; VLBP + sténose canalaire lombaire associée : *n* = 62). Sur l'ensemble de la cohorte, la RF basivertébrale a entraîné une amélioration significative de la douleur (**NRS -1,81 point**, *p* < 0,001) et des scores de santé mentale (**PHQ-9 -3,14 points**, *p* < 0,001 ; **GAD-7 -0,85 point**, *p* = 0,028), sans modification significative de la consommation d'opioïdes (MME/j, *p* = 0,49). Aucune différence significative n'était observée entre les patients avec ou sans **sténose canalaire** (*p* > 0,05), ni entre une durée d'ablation peropératoire de **7 minutes** vs **15 minutes** par niveau vertébral (*p* > 0,05). | Points clés : Cohorte de 107 patients (Pain Physician, Déc. 2026, IF 3,1) évalués à 1 an après RF du nerf basivertébral (Intracept™). ; Amélioration significative de la douleur (NRS -1,81 ; p < 0,001) et des scores anxio-dépressifs (PHQ-9 -3,14 ; GAD-7 -0,85), identique en présence ou non d'une sténose canalaire associée (p > 0,05). ; Aucune différence d'efficacité clinique entre une durée d'ablation de 7 minutes et de 15 minutes par niveau vertébral (p > 0,05). | Pratique Cochin : Complément clinique utile pour notre activité de **radiofréquence rachidienne / nerveuse à Cochin (`rf_nerf`, `osteocool`)** : montre que la présence d'une sténose canalaire concomitante ne compromet pas l'efficacité antalgique à 1 an de la RF du nerf basivertébral, et qu'un temps d'ablation de **7 min** par niveau donne les mêmes résultats cliniques que **15 min**. || [ABSTRACT ORIGINAL - EN] Background The Intracept™ procedure (i.e., basivertebral nerve ablation) is a treatment option for patients experiencing refractory, chronic vertebrogenic low back pain (VLBP). Despite the well-established benefits for patients with VLBP, several studies previously examining this procedure have primarily excluded patients with concurrent spinal pathologies, including spinal stenosis (SS). Objectives The objective of this study was to evaluate pre- to postoperative changes in patient-reported outcome measures (PROMs) in those with VLBP compared to those with VLBP and SS. Study design Retrospective observational study. Setting Private, multispecialty orthopedic clinic. Methods Electronic medical records (EMR) were queried for patients who underwent the Intracept™ procedure between January 2022 and December 2024. Patient-reported outcome measures collected included the Numerical Rating Scale (NRS), Patient Health Questionnaire-9 (PHQ-9), Generalized Anxiety Disorder-7 (GAD-7), and Connor-Davidson Resilience Scale-10 (CD-RISC-10) at the preoperative and one-year postoperative visit. Scores closest to the one-year appointment were chosen if multiple scores were present. Changes in morphine milligram equivalents (MMEs) prescribed per day were also assessed. Data specific to intraoperative lesion time (i.e., 7 minutes compared to 15 minutes) at each spinal level were collected to determine if varying lesion times influenced PROM scores. Results A total of 107 patients were included within this study. Significant improvements in PROM scores were noted across the entire cohort, with an overall reduction of 1.81 points on the NRS (P 0.05) in PROM scores were observed when comparing patients with VLBP (n = 45) to those with VLBP and SS (n = 62). No significant change existed in CD-RISC-10 scores (P = 0.09) or the prescribed MMEs from preoperative to postoperative visits (P = 0.49). Lastly, no significant differences existed in PROM scores between intraoperative lesion times at each spinal level (P > 0.05). Limitations This study included the use of a small convenience sample of patients that underwent treatment at a single orthopedic clinic. Also, most patients who received treatment were of White race, demonstrating a lack of racial diversity within the sampled cohort. Lastly, this study was retrospective in nature, which did not allow for treatment randomization or control comparisons within the patient population. Conclusions A lack of significant differences noted in PROM scores between the two groups provides preliminary evidence that the Intracept™ procedure may be an effective treatment for patients with VLBP and those with multiple spinal pathologies (i.e., VLBP and SS). Further, significant improvements observed for the NRS, PHQ-9 and GAD-7 scores highlight the potential effect the procedure has on overall mental health. These observations may help guide further research toward identifying broader populations of patients who can benefit from the Intracept™ procedure.
+N1  - PMID: 43226398 | PMCID:  | Catégorie: Douleur & Neurolyse : Morton, Géniculés, Intercostaux & Clunéal
+UR  - https://pubmed.ncbi.nlm.nih.gov/43226398/
+KW  - Radiofréquence
+KW  - Nerf basivertébral
+KW  - Intracept
+KW  - Lombalgie vertébrogénique
+KW  - Sténose canalaire
+KW  - Douleur rachidienne
+ER  - 
+
+TY  - JOUR
+TI  - Continuous Chest Wall Ropivacaine Infusion Versus Intercostal Nerve Cryoablation for Nuss Procedure
+AU  - Lin AM
+AU  - Snow A
+AU  - Asti L
+AU  - Paidas C
+AU  - Minneci PC
+AU  - Reichard K
+JO  - The Journal of surgical research
+PY  - 2026
+VL  - 329
+SP  - 365-370
+DO  - 10.1016/j.jss.2026.11.011
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude rétrospective bi-centrique publiée dans *The Journal of Surgical Research* (Déc. 2026, IF 1,8) comparant la **cryoablation des nerfs intercostaux (INC, *n* = 70)** à la **perfusion continue de ropivacaïne 0,2 % par cathéter pariétal thoracique (CWC, *n* = 36)** chez **106 patients** opérés d'un pectus excavatum (procédure de Nuss, 2020–2023). La **consommation périopératoire totale d'opioïdes** était comparable entre INC et CWC (**1,6 vs 1,3 MME/kg**, *p* = 0,091). Toutefois, l'INC s'accompagnait d'une **durée opératoire significativement plus longue (193,5 vs 123,0 min**, *p* < 0,0001), d'une consommation peropératoire d'opioïdes légèrement supérieure (0,7 vs 0,6 MME/kg, *p* = 0,024) et d'une durée d'hospitalisation médiane modérément allongée (**56,0 vs 52,5 h**, *p* < 0,007). | Points clés : Étude comparative bi-centrique (J Surg Res, Déc. 2026, IF 1,8 ; n = 106 : 70 cryoablations intercostales vs 36 cathéters pariétaux de ropivacaïne). ; Consommation périopératoire totale d'opioïdes comparable entre INC et cathéter de ropivacaïne (1,6 vs 1,3 MME/kg ; p = 0,091). ; Durée opératoire plus longue (+70,5 min ; p < 0,0001) et séjour hospitalier légèrement plus long (56,0 vs 52,5 h ; p < 0,007) dans le groupe INC. | Pratique Cochin : Donnée comparative directe pour la thématique **cryoneurolyse des nerfs intercostaux (`cryo_neuro`)** : documente l'efficacité antalgique périopératoire comparable à un cathéter continu de ropivacaïne tout en rappelant le surcoût en temps opératoire et le profil d'effets neuropathiques prolongés à discuter avant toute cryoablation intercostale. || [ABSTRACT ORIGINAL - EN] Introduction Intercostal nerve cryoablation (INC) is a popular postoperative pain management for minimally invasive repair of pectus excavatum, or Nuss procedure. Our institution utilizes a unique peripheral nerve block: continuous 0.2% ropivacaine infusion through a chest wall catheter (CWC). The purpose of this study was to compare total opioid consumption and perioperative complications for those who underwent Nuss procedure utilizing either CWC or INC at two hospitals. Methods A two-hospital, retrospective review of patients who underwent Nuss procedure with INC or CWC was performed between May 2020 and December 2023. The primary outcome was total perioperative opioid use (morphine milligram equivalents per kilogram [MME/kg]). Secondary outcomes included operative time, hospital length of stay, and total surgical and hospital encounter cost. Results A total of 106 patients were reviewed, 70 (66.0%) who underwent INC and 36 (34.0%) who underwent CWC. The median total operative time was significantly longer for patients undergoing INC (193.5 min, interquartile range (IQR) 166.0-221.0 versus 123.0; IQR, 107.5-180.0; P Conclusions CWC is an alternative analgesia technique to INC after Nuss procedure with similar opioid utilization but without the potential of long-term side effects associated with INC.
+N1  - PMID: 43227690 | PMCID:  | Catégorie: Douleur & Neurolyse : Morton, Géniculés, Intercostaux & Clunéal
+UR  - https://pubmed.ncbi.nlm.nih.gov/43227690/
+KW  - Cryoneurolyse
+KW  - Nerfs intercostaux
+KW  - Cryoablation
+KW  - Douleur thoracique
+KW  - Ropivacaïne
+KW  - Analgésie
 ER  - 
 
 TY  - JOUR
@@ -3315,6 +3442,31 @@ KW  - Lésion musculaire
 KW  - Compte rendu structuré
 KW  - IRM MSK
 KW  - Traumatologie du sport
+ER  - 
+
+TY  - JOUR
+TI  - Anatomic Presentation Strongly Influences Local Control in Myxoid Liposarcoma
+AU  - Kim S
+AU  - Kim HS
+AU  - Kim Y
+AU  - Park JH
+AU  - Pal U
+AU  - Han I
+JO  - Clinics in orthopedic surgery
+PY  - 2026
+VL  - 18
+IS  - 6
+SP  - 1116-1126
+DO  - 10.4055/cios26132
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Étude rétrospective publiée dans *Clinics in Orthopedic Surgery* (Déc. 2026, IF 1,9 — Seoul National University Hospital, Open Access PMC13882267) évaluant l'impact pronostique de la **présentation anatomique en IRM préopératoire** chez **93 patients** opérés d'un **liposarcome myxoïde (MLS)** localisé des membres (suivi médian **65 mois**). Les tumeurs étaient classées en IRM en **superficielles (*n* = 8)**, **intramusculaires (*n* = 13)** ou **intermusculaires (*n* = 72)** (radiothérapie périopératoire administrée chez 51 patients). La survie sans récidive locale (LRFS) à 10 ans atteignait **100 % pour les MLS superficiels et intramusculaires**, contre **83 % pour les MLS intermusculaires**. En analyse multivariée, la **compartimentation anatomique en IRM** était un prédicteur indépendant de LRFS (**HR 8,63**, *p* = 0,035) aux côtés des marges chirurgicales (*p* < 0,001) et de la radiothérapie (HR 0,27, *p* = 0,029), tandis que la taille > 10 cm et le grade FNCLCC 3 prédisaient les métastases et la survie spécifique. | Points clés : Cohorte de 93 liposarcomes myxoïdes localisés classés en IRM préopératoire (Clin Orthop Surg, Déc. 2026, IF 1,9 ; suivi médian 65 mois, Open Access). ; Survie sans récidive locale à 10 ans de 100 % pour les formes superficielles et intramusculaires vs 83 % pour les formes intermusculaires. ; La compartimentation anatomique IRM est un facteur indépendant de récidive locale (HR 8,63 ; p = 0,035), utile pour discuter l'omission de radiothérapie dans les petits MLS de bas grade superficiels/intramusculaires. | Pratique Cochin : Critère descriptif essentiel à mentionner systématiquement dans nos **comptes rendus IRM de sarcomes des parties molles et en RCP Sarcome à Cochin (`msk_imaging`, `biopsie_pm`)** : la distinction précise en IRM préopératoire entre siège **superficiel, intramusculaire et intermusculaire** est un facteur pronostique indépendant majeur de récidive locale (HR 8,63) pouvant guider la désescalade de radiothérapie. || [ABSTRACT ORIGINAL - EN] Background Anatomic barriers often influence the feasibility of surgical resection and prognosis in extremity soft-tissue sarcoma. This study evaluated the association between anatomic presentation and oncologic outcomes in myxoid liposarcoma (MLS). Methods We retrospectively reviewed 93 patients who underwent resection of previously untreated, localized MLS. Based on preoperative magnetic resonance imaging, tumors were classified as superficial (n = 8), intramuscular (n = 13), or intermuscular (n = 72). Perioperative radiotherapy (RT) was selectively administered to patients with large or high-grade tumors (n = 51). Results The median follow-up was 65 months. Five- and 10-year local recurrence-free survival (LRFS) rates were 89% and 87%, respectively. Superficial and intramuscular MLS demonstrated 100% LRFS at 10 years, compared with 83% for intermuscular tumors. Metastasis-free survival (MFS) was 75% at 5 years and 70% at 10 years, with 10-year MFS rates of 88% for superficial, 75% for intramuscular, and 66% for intermuscular tumors. Disease-specific survival (DSS) was 92% and 82% at 5 and 10 years, respectively. Anatomic presentation was an independent predictor of LRFS (hazard ratio [HR], 8.63; 95% CI, 1.12-1,109.47; p = 0.035), along with margin status ( p p = 0.029), whereas tumor size and grade were associated with MFS (tumor size > 10 cm: HR, 7.96; 95% CI, 2.59-24.48; p p 10 cm: HR, 19.65; 95% CI, 1.80-215.01; p = 0.015; FNCLCC grade 3: HR, 35.65; 95% CI, 6.24-203.85; p p = 0.042), but the benefit for those with superficial or intramuscular tumors was not significant. Conclusions Anatomic presentation significantly affects local control in MLS. Intramuscular or superficial tumors show excellent outcomes, suggesting that RT may be omitted in selected patients with small, low-grade intramuscular or superficial MLS. Anatomic classification may aid in individualizing treatment strategies.
+N1  - PMID: 43214066 | PMCID: PMC13882267 | Catégorie: Imagerie Ostéo-Articulaire Diagnostique & Suivi Post-Geste
+UR  - https://pubmed.ncbi.nlm.nih.gov/43214066/
+KW  - Liposarcome myxoïde
+KW  - Sarcome parties molles
+KW  - IRM préopératoire
+KW  - Compartiment anatomique
+KW  - Récidive locale
+KW  - Imagerie MSK
 ER  - 
 
 TY  - JOUR
