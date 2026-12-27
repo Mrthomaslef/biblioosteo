@@ -3247,6 +3247,151 @@
     "abstract": "[SYNTHÈSE FR] Étude cadavérique comparative publiée dans *Bone* (Déc. 2026, IF 3,5 — KU Leuven) évaluant le **scanner à comptage photonique (PCCT)** en modes **ultra-haute résolution (UHR)** et **spectral** (décomposition d'atténuation par images monoénergétiques virtuelles, XAD) face au **scanner conventionnel à détecteur intégrateur d'énergie (EID-CT)** et au **micro-CT (μCT)** de référence sur **13 spécimens sacrés et L5** (4 cadavres humains scannés in situ puis ex situ). L'**UHR PCCT** a obtenu la meilleure détection trabéculaire pelvienne (coefficient de Dice **0,35 ± 0,03** vs 0,23–0,27 ± 0,02 en PCCT spectral et **0,24 ± 0,02 en EID-CT**, *p* < 0,05), les noyaux de reconstruction plus doux et les grandes matrices optimisant la performance. Surtout, la **vBMD dérivée de l'UHR PCCT** (rééchantillonnée) présentait une forte corrélation voxel-à-voxel avec la Tb.vBMD en micro-CT (**r = 0,87** vs *r* = 0,46–0,64 en PCCT spectral et EID-CT).\n\n[ABSTRACT EN] Purpose Evaluation of ultra-high resolution (UHR) and spectral photon-counting CT (PCCT) for pelvic trabecular bone (ptBone) detection and volumetric bone mineral density (vBMD) measurement using micro-CT (μCT) as reference standard and energy-integrating detector CT (EID-CT) as clinical benchmark. Methods Four human cadavers underwent in-situ pelvic PCCT and EID-CT imaging. Thirteen specimens consisting of the sacral and fifth lumbar vertebrae were subsequently extracted and scanned with μCT. Spectral PCCT was evaluated using X-ray attenuation decomposition (XAD), calculated from virtual monoenergetic images (VMIs). ptBone detection was assessed using reference-informed classification metrics consisting of Dice, specificity, and contrast-to-noise ratio (CNR). vBMD was quantified for each voxel on ex-situ sacral PCCT scans with and without calibration phantom using respectively poly-energetic images and XAD. Secondary analyses evaluated the effect of radiation dose and PCCT reconstruction parameters. Results UHR PCCT achieved the highest trabecular detection accuracy, although overall agreement with μCT remained modest (Dice coefficient of 0.35 ± 0.03 vs 0.23-0.27 ± 0.02 for spectral PCCT and 0.24 ± 0.02 for EID-CT, p Conclusion UHR PCCT improved ptBone detection compared to spectral PCCT and EID-CT, although agreement with μCT remained low to moderate. Downscaled UHR PCCT-based vBMD correlated highly to μCT-based Tb.vBMD within samples, indicating potential for improved densitometry using PCCT."
   },
   {
+    "id": "pmid-43241657",
+    "type": "article-journal",
+    "title": "Is study quality associated with the reported performance of MRI-based AI for bone tumors? A systematic review and meta-analysis",
+    "container-title": "European journal of radiology",
+    "volume": "207",
+    "issue": "",
+    "page": "113434",
+    "DOI": "10.1016/j.ejrad.2026.113434",
+    "PMID": "43241657",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43241657/",
+    "author": [
+      {
+        "family": "Başal",
+        "given": "Ö"
+      },
+      {
+        "family": "Karakas",
+        "given": "F"
+      },
+      {
+        "family": "Aydin",
+        "given": "A"
+      },
+      {
+        "family": "Simsek",
+        "given": "SA"
+      },
+      {
+        "family": "Cuocolo",
+        "given": "R"
+      },
+      {
+        "family": "Ozkan",
+        "given": "K"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Revue systématique et méta-analyse publiée dans *European Journal of Radiology* (Déc. 2026, IF 3,2 — incluant R. Cuocolo, recherche jusqu'à juin 2026) synthétisant les performances diagnostiques des **modèles d'IA IRM pour les tumeurs osseuses** sur **38 études (41 bras modèles)** et évaluant l'association entre qualité méthodologique (QUADAS-2, validation externe) et performances rapportées. Pour le **grading des tumeurs chondroïdes** (*k* = 3–4), la sensibilité poolée était de **0,81**, la spécificité de **0,89** et l'**AUC poolée de 0,83** (IC 95 % 0,64–0,93). Pour la **classification bénin vs malin** (*k* = 3–6), la sensibilité était de **0,87**, la spécificité de **0,86** et l'**AUC de 0,87** (intervalle de prédiction très large : **0,45–0,98**), et de **0,88** pour le diagnostic différentiel tumeur-à-tumeur. Cependant, **89 % des études (34/38)** présentaient un risque de biais élevé ou incertain et **seuls 29 % des modèles (12/41)** disposaient d'une validation externe (AUC externes : 0,78–0,94).\n\n[ABSTRACT EN] Purpose To synthesize the diagnostic performance of MRI-based artificial intelligence (AI) models for bone tumors across clinical tasks and to examine whether risk of bias and validation strategy are associated with reported performance. Method PubMed/MEDLINE, Embase, Scopus, and Web of Science were searched to June 2026. Sensitivity and specificity were pooled with bivariate random-effects models when at least three comparable studies reported complete 2 × 2 data. Reported study-level AUCs were pooled within task categories with random-effects models, and univariable, adjusted, and within-task meta-regression examined task, validation type, QUADAS-2 risk of bias, and model family. Each study contributed one model, selected by a prespecified hierarchy. Results Thirty-eight studies (41 model arms) were included. For chondroid tumor grading (k = 3), pooled sensitivity and specificity were 0.81 (95% CI 0.66-0.90) and 0.89 (0.62-0.97); for benign-malignant classification (k = 3), they were 0.87 (0.73-0.94) and 0.86 (0.62-0.96). Pooled study-level AUC was 0.83 (0.64-0.93; k = 4) for chondroid grading, 0.87 (0.73-0.94; k = 6) for benign-malignant classification, and 0.88 (0.79-0.94; k = 6) for tumor-to-tumor differential diagnosis. Prediction intervals were wide (e.g., 0.45-0.98 for benign-malignant classification). Thirty-four of 38 studies (89%) were at high or unclear risk of bias. Reported AUCs did not differ significantly between studies at high risk of bias and other studies (0.92 vs 0.88; p = 0.46), with or without adjustment for task or validation type. Only 12 of 41 model arms (29%) were externally validated, and the four externally validated studies in the AUC analysis reported AUCs of 0.78-0.94. Conclusion MRI-based AI models show moderate-to-high discrimination for bone tumor classification. However, most studies were at high or unclear risk of bias, prediction intervals were wide, and external validation was scarce, so current estimates are likely optimistic. Reported performance was not clearly associated with risk of bias, but this between-study analysis had little power and cannot exclude such an effect. Prospective multicenter validation is required before clinical use."
+  },
+  {
+    "id": "pmid-43241658",
+    "type": "article-journal",
+    "title": "Beyond the Midline: imaging clues to differentiate skull base chordoma (subtypes) from chondrosarcoma",
+    "container-title": "European journal of radiology",
+    "volume": "207",
+    "issue": "",
+    "page": "113422",
+    "DOI": "10.1016/j.ejrad.2026.113422",
+    "PMID": "43241658",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43241658/",
+    "author": [
+      {
+        "family": "Cabré",
+        "given": "AM"
+      },
+      {
+        "family": "Lam",
+        "given": "SW"
+      },
+      {
+        "family": "Akif",
+        "given": "R"
+      },
+      {
+        "family": "Miladinovic",
+        "given": "V"
+      },
+      {
+        "family": "Muylaert",
+        "given": "DE"
+      },
+      {
+        "family": "Kox",
+        "given": "LS"
+      },
+      {
+        "family": "Kholmi",
+        "given": "O"
+      },
+      {
+        "family": "Verbist",
+        "given": "BM"
+      },
+      {
+        "family": "Cañete",
+        "given": "AN"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Revue experte avec corrélation radio-pathologique publiée dans *European Journal of Radiology* (Déc. 2026, IF 3,2 — centre tertiaire de référence pour tumeurs osseuses et des parties molles, équipe LUMC) détaillant les critères TDM et IRM permettant de différencier les **sous-types de chordomes (CH)** des **chondrosarcomes (CS)** de la base du crâne. Si le CH conventionnel est classiquement médian et le CS paramédian, la topographie seule est insuffisante en raison d'un fort chevauchement. Au **scanner**, le CH montre une ostéolyse avec **calcifications amorphes** (séquestres osseux) versus des **calcifications de matrice chondroïde** dans le CS. En **IRM**, le CH conventionnel présente un hypersignal T2 marqué avec rehaussement **« en nid d'abeille / dentelle » (*honeycomb / lace-like*)**, le CH dédifférencié un **aspect T2 bimorphe** et le CH peu différencié un **hyposignal T2 diffus**, tandis que le CS montre un rehaussement **« septonodulaire »** (pattern A) ou parfois homogène solide (pattern B). Les **valeurs d'ADC** suivent un gradient décroissant : **CS (les plus élevées) > CH conventionnel > CH peu différencié (les plus basses)**.\n\n[ABSTRACT EN] Differentiating skull base chordoma (CH) subtypes from chondrosarcoma (CS) is challenging due to overlapping imaging features. This review highlights their imaging characteristics, emphasizing radiologic-pathologic correlation and key imaging clues, patterns, pitfalls, and subtleties, to improve diagnostic accuracy and interdisciplinary understanding. This review draws on the authors' expert experience at a tertiary referral center for bone and soft tissue tumors (source of the illustrative cases), combined with a narrative review of the literature on CT and MR features of skull base CH and CS, with histopathologic correlation. Conventional CH is predominantly located in the midline, whereas CS is usually located off midline, although they may overlap in location. On CT, CH presents as a lytic lesion with amorphous calcifications due to sequestered bone, while CS can demonstrate chondroid matrix calcifications. On MRI, conventional CH is markedly hyperintense on T2-weighted images, typically showing a \"honeycomb\" or \"lace-like\" enhancement pattern; dedifferentiated CH exhibits a bimorphic T2 pattern, and poorly differentiated CH demonstrates diffuse T2 hypointensity. In skull base lesions, CS usually demonstrates the classic \"septonodular\" enhancement pattern (pattern A in this review), although a homogeneous \"solid-like\" enhancement pattern (pattern B) may also occur. Apparent diffusion coefficient (ADC) values are highest in CS, lower in conventional CH, and the lowest in poorly differentiated CH, reflecting differences in tumor cellularity and extracellular matrix composition. Midline versus off-midline location alone is insufficient for differentiating between skull base CH subtypes and CS. Integrating location and imaging patterns improves diagnostic confidence and supports multidisciplinary management."
+  },
+  {
+    "id": "pmid-43241660",
+    "type": "article-journal",
+    "title": "PF-MRI index: A novel semiquantitative MRI-based scoring system for characterizing MRI changes after superselective embolization in chronic plantar fasciitis",
+    "container-title": "European journal of radiology",
+    "volume": "207",
+    "issue": "",
+    "page": "113419",
+    "DOI": "10.1016/j.ejrad.2026.113419",
+    "PMID": "43241660",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43241660/",
+    "author": [
+      {
+        "family": "Tonkaz",
+        "given": "M"
+      },
+      {
+        "family": "Bekci",
+        "given": "T"
+      },
+      {
+        "family": "Erkal",
+        "given": "D"
+      },
+      {
+        "family": "Tonkaz",
+        "given": "G"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude longitudinale monocentrique publiée dans *European Journal of Radiology* (Déc. 2026, IF 3,2) évaluant chez **25 patients** atteints de **fasciite plantaire chronique réfractaire** traités par **embolisation hypersélective de l'artère calcanéenne médiale** (imipénème/cilastatine) les modifications IRM entre l'état basal et **3 mois** à l'aide d'un nouveau score semi-quantitatif, le **PF-MRI Index** (0–6 points : hypersignal intrafascial 0–2, œdème périfascial 0–2, œdème médullaire calcanéen 0–2) complété par l'épaisseur de l'aponévrose plantaire (PFT). À 3 mois, la douleur (**EVA 7,88 → 2,56**) et le handicap (**FFI 57,39 → 20,28**) ont chuté significativement (*p* < 0,001), parallèlement à une diminution de l'épaisseur aponévrotique (**5,50 → 4,08 mm**, *p* < 0,001) et du **PF-MRI Index (3,48 → 2,08**, *p* < 0,001 ; amélioration chez **88 % des patients**), avec une reproductibilité inter-lecteurs bonne à excellente (**κ ≥ 0,67**) et une tendance à la corrélation clinico-IRM (ρ = 0,389 ; *p* = 0,055).\n\n[ABSTRACT EN] Purpose To evaluate longitudinal MRI changes in chronic plantar fasciitis using a novel semiquantitative magnetic resonance imaging-based plantar fasciitis severity index (PF-MRI Index) following superselective embolization and to assess its association with clinical outcomes. Materials and methods This retrospective single-center study included 25 patients with treatment-refractory chronic plantar fasciitis who underwent superselective embolization of the medial calcaneal artery (MCA) using imipenem/cilastatin, with baseline and 3-month follow-up MRI. The PF-MRI Index was used to assess intrafascial high-signal intensity (HSI), perifascial edema (PE), and calcaneal bone marrow edema (CBME) (0-2 points each; total score, 0-6). Plantar fascial thickness (PFT) was measured separately. Clinical outcomes were assessed using the visual analog scale (VAS) and Foot Function Index (FFI). Baseline-to-follow-up comparisons and reliability analyses were performed. Results VAS decreased from 7.88 ± 0.60 to 2.56 ± 0.87, and FFI decreased from 57.39 ± 3.69 to 20.28 ± 4.00 (both p Conclusion Significant clinical and MRI changes were observed at 3-month follow-up after superselective embolization in patients with chronic plantar fasciitis. The PF-MRI Index provides a reproducible framework for the structured semiquantitative assessment of longitudinal MRI changes after embolization."
+  },
+  {
     "id": "pmid-42406393",
     "type": "article-journal",
     "title": "Genicular nerve radiofrequency treatment for chronic knee osteoarthritis pain:a systematic review and meta-analysis of randomized controlled trials utilizing image guidance",
