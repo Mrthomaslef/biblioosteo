@@ -1049,6 +1049,230 @@
     "abstract": "[SYNTHÈSE FR] Étude multicentrique exploratoire (4 hôpitaux, 2016–2024) publiée dans *Frontiers in Medicine* (Déc. 2026, IF 3,1, Gold Open Access, PDF intégral 18 p. disponible) ayant inclus **980 patients** traités par **kyphoplastie percutanée (PKP)** pour fracture vertébrale ostéoporotique par compression, dont **147 (15,0 %)** ont présenté une **refracture vertébrale dans les 2 ans**. À partir de 24 variables cliniques, d'imagerie et procédurales (split 7:3 : 687 entraînement / 293 test), la sélection LASSO a retenu **5 prédicteurs indépendants** : le ratio d'infiltration graisseuse musculaire en IRM (**MR-FIR**), le score **SARC-F**, la **circonférence du mollet**, le **volume de ciment injecté** et la **densité minérale osseuse en L3 (L3BMD)**. Parmi quatre algorithmes évalués (régression logistique, XGBoost, SVM, Naive Bayes), **XGBoost** a obtenu la meilleure discrimination sur le jeu test avec une **AUC de 0,851** (IC95 % : 0,797–0,904 ; sensibilité 81,8 %, spécificité 76,7 %) contre 0,784 pour la régression logistique. L'analyse SHAP a classé l'importance des facteurs : **circonférence du mollet > MR-FIR > L3BMD > volume de ciment > SARC-F**. Les auteurs rappellent toutefois que la **calibration reste suboptimale (score de Brier = 0,141)** et le bénéfice en courbe de décision limité, nécessitant une validation externe avant déploiement clinique.\n\n[ABSTRACT EN] To integrate sarcopenia phenotypes and bone quality parameters to develop an exploratory machine learning-based prediction model for vertebral refracture after percutaneous kyphoplasty (PKP). Vertebral refracture remains a concern after PKP. Sarcopenia and reduced bone quality have been associated with adverse postoperative outcomes. Although prediction models incorporating muscle and bone parameters have been reported, their generalizability and clinical utility require further evaluation. A total of 980 patients with osteoporotic vertebral compression fractures who underwent PKP at four hospitals in Ningxia between January 2016 and June 2024 were enrolled, of whom 147 (15.0%) developed refracture within 2 years postoperatively. Twenty-four clinical, imaging, and surgical parameters were collected. The dataset was first split into a training set (n = 687) and a test set (n = 293) at a 7:3 ratio. Feature selection and hyperparameter tuning were confined to the training set. The test set was held out from feature selection, model fitting and hyperparameter tuning, but was used for exploratory algorithm comparison and post hoc threshold selection. Four models-Logistic regression, XGBoost, SVM, and Naive Bayes-were constructed. LASSO selected five predictors: MR-FIR, SARC-F score, calf circumference, cement volume, and L3BMD. The XGBoost model achieved the highest observed test-set AUC of 0.851 (95% CI: 0.797-0.904), with a sensitivity of 81.8% and specificity of 76.7%, with a numerically higher AUC than logistic regression(AUC = 0.784). Although discrimination was good, calibration was suboptimal (Brier score 0.141). SHAP analysis revealed that calf circumference > MR-FIR > L3BMD > cement volume > SARC-F were the predominant contributing predictors. In this exploratory analysis, the XGBoost model showed good discrimination but suboptimal calibration and limited decision-curve benefit. It should not yet be used for clinical decision-making; external validation and calibration are required."
   },
   {
+    "id": "pmid-43246125",
+    "type": "article-journal",
+    "title": "O-arm navigation versus conventional fluoroscopy for the treatment of fragility fractures of the pelvic ring: a comparative study",
+    "container-title": "OTA international : the open access journal of orthopaedic trauma",
+    "volume": "10",
+    "issue": "1",
+    "page": "e544",
+    "DOI": "10.1097/oi9.0000000000000544",
+    "PMID": "43246125",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43246125/",
+    "author": [
+      {
+        "family": "Konuma",
+        "given": "H"
+      },
+      {
+        "family": "Sugimoto",
+        "given": "I"
+      },
+      {
+        "family": "Ohashi",
+        "given": "M"
+      },
+      {
+        "family": "Hayamizu",
+        "given": "A"
+      },
+      {
+        "family": "Katayanagi",
+        "given": "J"
+      },
+      {
+        "family": "Tayama",
+        "given": "Y"
+      },
+      {
+        "family": "Higuchi",
+        "given": "K"
+      },
+      {
+        "family": "Matsumoto",
+        "given": "K"
+      },
+      {
+        "family": "Matsushima",
+        "given": "H"
+      },
+      {
+        "family": "Jinno",
+        "given": "T"
+      },
+      {
+        "family": "Inose",
+        "given": "H"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude rétrospective multicentrique publiée dans *OTA International* (indexée Déc. 2026 / Mars 2027, IF 1,7, Open Access PMC13911123) comparant la **navigation O-arm (*n* = 15)** à la **fluoroscopie conventionnelle (*n* = 20)** chez **35 patients âgés ≥ 50 ans** traités de manière mini-invasive pour une **fracture de fragilité de l'anneau pelvien** (classification de Rommens : IIb *n* = 10, IIc *n* = 12, IIIa *n* = 1, IVb *n* = 12 ; vissage trans-sacré + ostéosynthèse antérieure sous-cutanée). La **navigation 3D O-arm** a drastiquement réduit le **taux de malposition des vis trans-sacrées (5,6 % vs 60 %** selon Smith, *p* < 0,001) ainsi que le **temps d'exposition aux radiations peropératoires (63,9 vs 539,4 secondes**, *p* < 0,001), au prix d'une durée opératoire plus longue (94,9 vs 49,8 min, *p* = 0,002). L'incidence globale de neuropathie du nerf cutané latéral de cuisse (liée à la fixation antérieure) était de 31,0 % sans différence entre les groupes.\n\n[ABSTRACT EN] The incidence of fragility fractures of the pelvic ring is increasing in the aging population. This study compared O-arm navigation and conventional fluoroscopy for combined anterior subcutaneous internal fixation and transsacral (TS) screw fixation. This multicenter retrospective study included patients aged ≥50 years who underwent minimally invasive surgery for fragility fractures of the pelvic ring caused by low-energy trauma. Fractures were classified according to the Rommens classification. Patients were divided into the O-arm navigation group (N group) and the conventional fluoroscopy group (F group). Operative time, radiation exposure time, screw placement accuracy (Smith classification), and postoperative complications were compared between the groups. A total of 35 patients were included (N group, n = 15; F group, n = 20). Rommens types were IIb (n = 10), IIc (n = 12), IIIa (n = 1), and IVb (n = 12). The N group had significantly longer operative time (94.9 vs. 49.8 minutes, P = 0.002) but substantially shorter intraoperative radiation exposure time (63.9 vs. 539.4 seconds, P < 0.001). Screw placement was significantly more accurate in the N group, with a lower malposition rate (5.6% vs. 60%, P < 0.001). The overall incidence of lateral femoral cutaneous nerve neuropathy was 31.0%, with no significant intergroup differences. O-arm navigation for fragility fractures of the pelvic ring was associated with significantly shorter intraoperative radiation exposure time and more accurate TS screw placement than conventional fluoroscopy, although operative time was longer. Ⅳ."
+  },
+  {
+    "id": "pmid-43247814",
+    "type": "article-journal",
+    "title": "Postoperative vertebral height restoration thresholds and mechanical adverse outcomes after percutaneous kyphoplasty for severe thoracolumbar osteoporotic vertebral compression fractures: a retrospective cohort study",
+    "container-title": "Frontiers in medicine",
+    "volume": "13",
+    "issue": "",
+    "page": "2019628",
+    "DOI": "10.3389/fmed.2026.2019628",
+    "PMID": "43247814",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43247814/",
+    "author": [
+      {
+        "family": "Yang",
+        "given": "G"
+      },
+      {
+        "family": "Wang",
+        "given": "X"
+      },
+      {
+        "family": "Li",
+        "given": "M"
+      },
+      {
+        "family": "Tian",
+        "given": "X"
+      },
+      {
+        "family": "Yang",
+        "given": "P"
+      },
+      {
+        "family": "Yang",
+        "given": "H"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude de cohorte rétrospective publiée dans *Frontiers in Medicine* (indexée Déc. 2026, IF 3,1, Open Access PMC13912883) analysant **337 patients** traités par **kyphoplastie percutanée (PKP)** pour une **fracture-tassement vertébrale ostéoporotique (OVCF) sévère** de la charnière thoraco-lombaire (2019–2023) afin de déterminer le seuil optimal de restauration de hauteur antérieure (par rapport à la hauteur idéale estimée d'après les vertèbres adjacentes) vis-à-vis des **événements mécaniques adverses (MAO)**. Par modélisation en splines cubiques restreintes, deux seuils optimaux ont été identifiés à **68 % et 79 %**, délimitant une **relation non linéaire en U** : l'incidence des MAO chutait à **3,0 %** dans la fenêtre appropriée (68 %–79 %), contre **16,3 %** en cas de sous-restauration (< 68 % ; **OR ajusté 7,72**, IC 95 % 2,01–26,33) et **15,8 %** en cas de sur-restauration (> 79 % ; **OR ajusté 6,93**, IC 95 % 1,96–24,51). Le groupe 68 %–79 % présentait également un meilleur équilibre sagittal (réduction du mismatch PI-LL), alors que l'antalgie précoce était comparable dans les 3 groupes.\n\n[ABSTRACT EN] Percutaneous kyphoplasty (PKP) can relieve pain and partially restore vertebral height in osteoporotic vertebral compression fractures (OVCFs), but the optimal degree of postoperative height restoration remains unclear. This study investigated whether postoperative vertebral height restoration has a threshold-dependent association with mechanical adverse outcome (MAO) after PKP for severe thoracolumbar OVCFs. This retrospective cohort study included 337 patients with severe single-level thoracolumbar OVCFs treated with PKP between January 2019 and December 2023. Postoperative vertebral height restoration was calculated as the anterior height of the treated vertebra relative to the estimated ideal height based on adjacent vertebrae. Restricted cubic spline analysis and Bayesian information criterion-based model comparison were used to identify restoration thresholds. Logistic regression, sagittal alignment analysis, functional score comparison, and mediation analysis were performed. The most suitable cut-offs were 68% and 79%, defining low, appropriate, and high restoration groups. MAO incidence was 16.3%, 3.0%, and 15.8%, respectively. Compared with the appropriate restoration group, low and high restoration were independently associated with increased MAO risk (adjusted OR 7.72, 95% CI 2.01-26.33; and OR 6.93, 95% CI 1.96-24.51, respectively). The appropriate restoration group had lower postoperative pelvic incidence-lumbar lordosis PI-LL mismatch and greater PI-LL improvement. Exploratory mediation analysis suggested an indirect association between postoperative PI-LL mismatch and MAO. Patients in early postoperative pain relief was comparable across groups. Postoperative vertebral height restoration after PKP showed a nonlinear association with MAO. Restoration within 68%-79% may represent a mechanically favorable range for severe thoracolumbar OVCFs."
+  },
+  {
+    "id": "pmid-43249281",
+    "type": "article-journal",
+    "title": "MRI-Based Paravertebral Muscle Quality for Prediction of New Vertebral Compression Fracture After Percutaneous Kyphoplasty: Development and Prospective Validation of a Nomogram",
+    "container-title": "Clinical interventions in aging",
+    "volume": "21",
+    "issue": "",
+    "page": "655869",
+    "DOI": "10.2147/cia.s655869",
+    "PMID": "43249281",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43249281/",
+    "author": [
+      {
+        "family": "Liu",
+        "given": "D"
+      },
+      {
+        "family": "Liang",
+        "given": "M"
+      },
+      {
+        "family": "Chen",
+        "given": "R"
+      },
+      {
+        "family": "Wang",
+        "given": "T"
+      },
+      {
+        "family": "Ma",
+        "given": "Z"
+      },
+      {
+        "family": "Duan",
+        "given": "H"
+      },
+      {
+        "family": "Yuan",
+        "given": "S"
+      },
+      {
+        "family": "Zang",
+        "given": "J"
+      },
+      {
+        "family": "Zang",
+        "given": "L"
+      },
+      {
+        "family": "Fan",
+        "given": "N"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude avec **validation prospective temporelle** publiée dans *Clinical Interventions in Aging* (indexée Déc. 2026, IF 3,6, Open Access PMC13915151) évaluant la **qualité musculaire paravertébrale en IRM (PVMQ)** pour prédire la survenue d'une **nouvelle fracture-tassement vertébrale (NVCF)** symptomatique à 1 an après **kyphoplastie percutanée (PKP)** dans une cohorte de dérivation de **230 patients** (NVCF : **25,2 %**, 58/230) et une cohorte de **validation prospective de 110 patients** (NVCF : **18,2 %**, 20/110). La PVMQ mesurée au niveau **L4–L5** était fortement corrélée à la PVMQ globale (*r* = 0,976, *p* < 0,001) avec une excellente reproductibilité inter-observateurs (**ICC = 0,908**) et une **AUC ajustée de 0,755**, équivalente au degré d'infiltration graisseuse global (DFF, AUC 0,779 ; *p* = 0,269). Un nomogramme intégrant âge, tabagisme, T-score DMO, récupération de l'angle de Cobb et **PVMQ L4–L5** conservait une discrimination satisfaisante en validation prospective (**AUC = 0,719**, IC 95 % 0,654–0,784).\n\n[ABSTRACT EN] This study aimed to evaluate magnetic resonance imaging (MRI)-based paravertebral muscle quality (PVMQ) for predicting new vertebral compression fracture (NVCF) after percutaneous kyphoplasty (PKP), identify the optimal measurement level, and develop a prospectively validated nomogram. This retrospective study included 230 consecutive patients with osteoporotic vertebral compression fractures (OVCF) who underwent PKP. The primary outcome was the first symptomatic, imaging-confirmed new vertebral compression fracture occurring within 1 year after PKP. Clinical and imaging variables, including degree of fat infiltration (DFF) and segmental PVMQ, were collected. Logistic regression, receiver operating characteristic (ROC) analysis, DeLong test, fivefold cross-validation, bootstrap resampling, calibration curves, and decision curve analysis were used to assess predictive performance. A nomogram incorporating age, smoking status, bone mineral density (BMD) T-score, Cobb angle recovery rate, and PVMQL4-L5 was prospectively validated in 110 patients. NVCF occurred in 58 of 230 patients (25.2%). DFF, PVMQGlobal, and segmental PVMQ were independently associated with NVCF. PVMQL4-L5 showed the strongest correlation with PVMQGlobal (r = 0.976, P < 0.001) and the highest interobserver intraclass correlation coefficient (ICC = 0.908). Adjusted ROC analysis showed an area under the curve (AUC) of 0.755 for PVMQL4-L5, comparable to DFF (AUC = 0.779; P = 0.269). In the prospective validation cohort, NVCF occurred in 20 of 110 patients (18.2%) and the model showed moderate discrimination, with an AUC of 0.719 (95% confidence interval [CI]: 0.654-0.784). PVMQ, particularly at L4/5, was independently associated with NVCF after PKP and showed good measurement reliability. The PVMQL4-L5-based prediction model showed moderate discrimination comparable to DFF, with preliminary evidence from prospective temporal validation, and may support individualized risk stratification."
+  },
+  {
+    "id": "pmid-43247576",
+    "type": "article-journal",
+    "title": "Predicting bone cement leakage in thoracolumbar osteoporotic vertebral compression fractures with multi-view X-ray radiomics: a multicenter machine learning model",
+    "container-title": "Frontiers in endocrinology",
+    "volume": "17",
+    "issue": "",
+    "page": "1989584",
+    "DOI": "10.3389/fendo.2026.1989584",
+    "PMID": "43247576",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43247576/",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "L"
+      },
+      {
+        "family": "Huang",
+        "given": "H"
+      },
+      {
+        "family": "Yang",
+        "given": "M"
+      },
+      {
+        "family": "Cao",
+        "given": "L"
+      },
+      {
+        "family": "Zhou",
+        "given": "C"
+      },
+      {
+        "family": "Sun",
+        "given": "R"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude multicentrique publiée dans *Frontiers in Endocrinology* (indexée Déc. 2026, IF 3,9, Open Access PMC13912557) incluant **204 patients** opérés par **vertébroplastie percutanée (PVP)** pour une OVCF thoraco-lombaire mono-étagée dans deux centres (cohorte d'entraînement *n* = 135 ; **cohorte de validation externe *n* = 69**). Les auteurs ont extrait 1 288 variables radiomiques par incidence sur les radiographies préopératoires de face et de profil, comparé 6 algorithmes de machine learning et construit un nomogramme combiné (signature radiomique + facteurs cliniques). En **validation externe**, le modèle combiné a atteint une **AUC de 0,945** (précision 91,3 %, sensibilité 90,9 %, spécificité 91,5 %), surpassant largement la radiomique seule (AUC **0,727** ; *p* = 0,004). Toutefois, de manière transparente, sa discrimination ne différait pas significativement du **modèle clinique seul (AUC 0,935 ; *p* = 0,496)**.\n\n[ABSTRACT EN] To develop and externally validate a multicenter machine learning model integrating multi-view X-ray radiomics with clinical factors for preoperative prediction of bone cement leakage in thoracolumbar osteoporotic vertebral compression fractures (OVCF). We retrospectively enrolled 204 patients with single-level thoracolumbar OVCF who underwent percutaneous vertebroplasty at two centers (training cohort: n = 135; external validation cohort: n=69). Radiomic features were extracted from preoperative anteroposterior and lateral radiographs (1,288 per view). After reproducibility filtering and LASSO selection, six machine learning algorithms were compared with five-fold cross-validation. A combined nomogram integrating the AP-lateral radiomics signature with independent clinical predictors was constructed using logistic regression. The combined model achieved the highest external-validation AUC of 0.945, with accuracy 0.913, sensitivity 0.909, and specificity 0.915, significantly outperforming the imaging-only model (AUC 0.727; P = 0.004); its discrimination did not, however, differ significantly from that of the clinical model alone (AUC 0.935; P = 0.496). Calibration and decision curve analysis supported its clinical utility. The multi-view X-ray radiomics-based combined model demonstrates promising performance in predicting bone cement leakage risk in thoracolumbar OVCF, which may facilitate preoperative risk stratification and inform individualized surgical planning; its incremental value over clinical predictors alone was not statistically significant and remains to be established."
+  },
+  {
     "id": "pmid-43144188",
     "type": "article-journal",
     "title": "S53P4 Bioactive Glass Reconstruction of a Pediatric Distal Fibular Aneurysmal Bone Cyst Following Progression after Initial Doxycycline Sclerotherapy: A Case Report",
