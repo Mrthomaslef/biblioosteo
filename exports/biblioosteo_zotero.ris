@@ -2316,6 +2316,29 @@ KW  - Analgésie
 ER  - 
 
 TY  - JOUR
+TI  - Pain-relieving efficacy of minimally invasive thermal nerve targeting techniques - Thermal, cooled, and pulsed radiofrequency ablations in knee osteoarthritis: A systematic review and meta-analysis of randomized controlled trials
+AU  - Lin BH
+AU  - Lee NW
+AU  - Chang WW
+AU  - Zain SM
+AU  - Tam KW
+AU  - Loh EW
+JO  - Journal of orthopaedic science : official journal of the Japanese Orthopaedic Association
+PY  - 2026
+SP  - S0949-2658(26)00372-6
+DO  - 10.1016/j.jos.2026.12.003
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Revue systématique et méta-analyse de **15 essais contrôlés randomisés (ECR)** publiée dans *Journal of Orthopaedic Science* (Déc. 2026, IF 1,8) comparant l'efficacité antalgique des **ablations par radiofréquence thermique (TRFA) / refroidie (CRFA)** et de la **radiofréquence pulsée non thermique (PRFA)** dans la gonarthrose symptomatique, avec analyse stratifiée par stade radiographique de **Kellgren-Lawrence (K/L)** et suivi longitudinal jusqu'à **6 mois**. Les techniques **TRFA/CRFA** réduisaient significativement la douleur par rapport aux contrôles à chaque échéance (**SMD < 1 mois : -1,82** ; **1 mois : -1,07** ; **3 mois : -2,26** ; **6 mois : -3,00**, toutes significatives). À l'inverse, la **PRFA** n'offrait aucun bénéfice significatif avant 1 mois (SMD -0,10), un effet modeste entre 1 et 3 mois (SMD **-0,66** puis **-0,47**) et une tendance non significative à 6 mois (SMD -0,47, IC 95 % -1,14 à 0,19). En analyse de sous-groupes, **TRFA/CRFA** surclassait significativement la PRFA à < 1 mois, 3 mois et 6 mois, avec un effet majoré à 3 mois dans les gonarthroses avancées **K/L III–IV** vs K/L I–III. | Points clés : Méta-analyse de 15 essais contrôlés randomisés (Journal of Orthopaedic Science, Déc. 2026, IF 1,8) comparant RF thermique/refroidie (TRFA/CRFA) vs RF pulsée (PRFA) dans la gonarthrose. ; Efficacité antalgique majeure et durable de TRFA/CRFA jusqu'à 6 mois (SMD < 1 mois -1,82 ; 1 mois -1,07 ; 3 mois -2,26 ; 6 mois -3,00), nettement supérieure à la PRFA (non significative à < 1 mois et à 6 mois). ; À 3 mois, l'amplitude d'effet de TRFA/CRFA est supérieure dans les gonarthroses sévères Kellgren-Lawrence III–IV par rapport aux grades I–III. | Pratique Cochin : Synthèse de haut niveau de preuve (15 ECR) directement applicable à nos **radiofréquences des nerfs géniculés pour gonarthrose à Cochin (`rf_genic`)** : confirme la nette supériorité antalgique et la durabilité à 6 mois des ablations **thermique (TRFA) et refroidie (CRFA)** par rapport à la RF pulsée (PRFA), en particulier dans les gonarthroses sévères **Kellgren-Lawrence III–IV**. || [ABSTRACT ORIGINAL - EN] Introduction The minimally thermal invasive nerve targeting technique - radiofrequency ablation which includes thermal RFA (TRFA) and cooled RFA (CRFA), and the non-thermal pulsed electrical stimulations - pulsed RFA (PRFA), have been widely used for managing knee osteoarthritis (KOA). We evaluated the pain-relieving efficacy of TRFA/CRFA and PRFA in KOA across different Kellgren-Lawrence (K/L) grades in randomized controlled trials (RCTs) with follow-up data. Methods We searched the electronic databases for relevant publications. Standard mean difference (SMD) and 95% confidence interval were used to estimate the effect size. Results We obtained 15 RCTs. TRFA/CRFA significantly reduced subjective pain compared with controls across follow-ups (SMD at 2 statistics revealed significant differences between the TRFA/CRFA and PRFA subgroups at Conclusion TRFA/CRFA is generally more effective than PRFA in relieving pain in KOA. We recommend an evidence-based shared decision-making process to help proper choose.
+N1  - PMID: 43251403 | PMCID:  | Catégorie: Douleur & Neurolyse : Morton, Géniculés, Intercostaux & Clunéal
+UR  - https://pubmed.ncbi.nlm.nih.gov/43251403/
+KW  - Radiofréquence géniculée
+KW  - RF refroidie
+KW  - RF pulsée
+KW  - Gonarthrose
+KW  - Méta-analyse ECR
+KW  - Douleur articulaire
+ER  - 
+
+TY  - JOUR
 TI  - Spine tumor ablation: hot, cold or non-thermal? A French perspective
 AU  - Stacoffe N
 AU  - Chalamet B

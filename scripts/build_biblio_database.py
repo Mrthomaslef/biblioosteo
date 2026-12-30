@@ -7014,6 +7014,22 @@ CURATED_DATA = {
             "Résultat méthodologique clé : pas de supériorité statistique démontrée par rapport au modèle clinique seul (AUC 0,935 ; p = 0,496)."
         ],
         "tags": ["Vertébroplastie", "Fuite de ciment", "Radiomique", "Machine learning", "OVCF", "Cimentoplastie"]
+    },
+    "43251403": {
+        "category_id": "pain_cryoneurolysis",
+        "title_fr": "Radiofréquence thermique, refroidie et pulsée dans la gonarthrose : méta-analyse de 15 essais contrôlés randomisés selon les grades Kellgren-Lawrence (supériorité soutenue des RF thermique/refroidie jusqu'à 6 mois — *J Orthop Sci*)",
+        "modality": "Radiofréquence des Nerfs Géniculés (Thermique, Refroidie vs Pulsée) — Gonarthrose Symptomatique",
+        "intervention_type": "Revue Systématique & Méta-Analyse de 15 Essais Contrôlés Randomisés (*J Orthop Sci*, IF 1,8)",
+        "cochin_link": "Synthèse de haut niveau de preuve (15 ECR) directement applicable à nos **radiofréquences des nerfs géniculés pour gonarthrose à Cochin (`rf_genic`)** : confirme la nette supériorité antalgique et la durabilité à 6 mois des ablations **thermique (TRFA) et refroidie (CRFA)** par rapport à la RF pulsée (PRFA), en particulier dans les gonarthroses sévères **Kellgren-Lawrence III–IV**.",
+        "summary_fr_short": "Revue systématique et méta-analyse de **15 essais contrôlés randomisés (ECR)** publiée dans *Journal of Orthopaedic Science* (Déc. 2026, IF 1,8) comparant l'efficacité antalgique des **ablations par radiofréquence thermique (TRFA) / refroidie (CRFA)** et de la **radiofréquence pulsée non thermique (PRFA)** dans la gonarthrose symptomatique, avec analyse stratifiée par stade radiographique de **Kellgren-Lawrence (K/L)** et suivi longitudinal jusqu'à **6 mois**. Les techniques **TRFA/CRFA** réduisaient significativement la douleur par rapport aux contrôles à chaque échéance (**SMD < 1 mois : -1,82** ; **1 mois : -1,07** ; **3 mois : -2,26** ; **6 mois : -3,00**, toutes significatives). À l'inverse, la **PRFA** n'offrait aucun bénéfice significatif avant 1 mois (SMD -0,10), un effet modeste entre 1 et 3 mois (SMD **-0,66** puis **-0,47**) et une tendance non significative à 6 mois (SMD -0,47, IC 95 % -1,14 à 0,19). En analyse de sous-groupes, **TRFA/CRFA** surclassait significativement la PRFA à < 1 mois, 3 mois et 6 mois, avec un effet majoré à 3 mois dans les gonarthroses avancées **K/L III–IV** vs K/L I–III.",
+        "summary_fr_detailed": "En pratique interventionnelle de la douleur articulaire du genou, le choix entre neurolyse thermique (RF conventionnelle 80 °C ou refroidie générant une lésion sphérique plus étendue couvrant les variations anatomiques des branches géniculées) et neuromodulation pulsée (42 °C, sans neurolyse) reste débattu. Cette méta-analyse exclusivement fondée sur des ECR valide la supériorité d'amplitude et de persistance à 6 mois des modalités ablatives thermiques/refroidies — notamment en cas d'arthrose avancée K/L III–IV (indication privilégiée des patients non opérables ou en attente de prothèse), tout en soulignant le rôle potentiel de l'IMC sur la réponse précoce.",
+        "protocol_fr": "Radiofréquence des Nerfs Géniculés dans la Gonarthrose (Cochin — `rf_genic`) : (1) **Choix de la modalité** : privilégier la **RF thermique conventionnelle (TRFA) ou refroidie (CRFA)** plutôt que la RF pulsée pour obtenir une réduction douloureuse marquée et durable jusqu'à 6 mois (SMD -3,00 vs tendance non significative en PRFA) • (2) **Sélection des patients** : bénéfice maximal démontré dans les gonarthroses avancées **Kellgren-Lawrence III–IV** après bloc test anesthésique positif (`test_anesth`) • (3) **Décision partagée** : intégrer le stade radiographique, l'IMC et les attentes de durabilité lors de la consultation pré-procédure.",
+        "key_points_fr": [
+            "Méta-analyse de 15 essais contrôlés randomisés (Journal of Orthopaedic Science, Déc. 2026, IF 1,8) comparant RF thermique/refroidie (TRFA/CRFA) vs RF pulsée (PRFA) dans la gonarthrose.",
+            "Efficacité antalgique majeure et durable de TRFA/CRFA jusqu'à 6 mois (SMD < 1 mois -1,82 ; 1 mois -1,07 ; 3 mois -2,26 ; 6 mois -3,00), nettement supérieure à la PRFA (non significative à < 1 mois et à 6 mois).",
+            "À 3 mois, l'amplitude d'effet de TRFA/CRFA est supérieure dans les gonarthroses sévères Kellgren-Lawrence III–IV par rapport aux grades I–III."
+        ],
+        "tags": ["Radiofréquence géniculée", "RF refroidie", "RF pulsée", "Gonarthrose", "Méta-analyse ECR", "Douleur articulaire"]
     }
 }
 
@@ -7263,6 +7279,8 @@ JOURNAL_IMPACT_FACTORS = {
     "ota international": (1.7, "OTA Int"),
     "frontiers in endocrinology": (3.9, "Front Endocrinol (Lausanne)"),
     "clinical interventions in aging": (3.6, "Clin Interv Aging"),
+    "journal of orthopaedic science : official journal of the japanese orthopaedic association": (1.8, "J Orthop Sci"),
+    "journal of orthopaedic science": (1.8, "J Orthop Sci"),
     "neurochirurgie": (1.8, "Neurochirurgie"),
     "neuro-chirurgie": (1.8, "Neurochirurgie"),
     "journal of robotic surgery": (2.2, "J Robot Surg"),
