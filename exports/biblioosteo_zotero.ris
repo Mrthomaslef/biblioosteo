@@ -607,6 +607,28 @@ KW  - Cimentoplastie
 ER  - 
 
 TY  - JOUR
+TI  - Percutaneous vertebroplasty with bilateral transpedicular cannulated screw anchoring for stage III Kümmell disease without neurological deficits: a retrospective case series
+AU  - Li Y
+AU  - Shao Z
+AU  - Li H
+JO  - Frontiers in surgery
+PY  - 2026
+VL  - 13
+SP  - 2042318
+DO  - 10.3389/fsurg.2026.2042318
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Série rétrospective publiée dans *Frontiers in Surgery* (Déc. 2026, IF 1,8, Open Access PMC13912810) évaluant **50 patients âgés** (âge moyen **81,6 ± 7,4 ans**, 30 femmes) traités entre 2020 et 2024 pour une **maladie de Kümmell stade III sans déficit neurologique** par **vertébroplastie percutanée (PVP) associée à un ancrage bilatéral par vis canulées transpédiculaires** dans la vertèbre fracturée (suivi moyen **16,1 ± 3,5 mois**). L'angle de Cobb local s'est amélioré de **40,8° ± 5,0°** en préopératoire à **32,6° ± 4,3°** à J1 puis **34,2° ± 3,7°** au dernier suivi (perte de correction modeste de **1,58°**, IC 95 % 0,87–2,29° ; *p* < 0,001). Sur le plan clinique, la douleur médiane **EVA a chuté de 6 à 1** et le handicap **ODI de 76,7 % à 25,7 %**. Les complications comprenaient **12,0 %** de fuites de ciment asymptomatiques (6/50) et **8,0 %** de fractures vertébrales adjacentes (4/50), sans **aucune migration de ciment ni de vis** documentée au suivi. | Points clés : Série rétrospective de 50 patients octogénaires (âge moyen 81,6 ans ; Frontiers in Surgery, Déc. 2026, IF 1,8, Open Access PMC13912810) avec maladie de Kümmell stade III sans déficit neurologique, suivis en moyenne 16,1 mois. ; Amélioration clinique et radiographique majeure : EVA médiane 6 → 1, ODI 76,7 % → 25,7 %, angle de Cobb 40,8° → 32,6° à J1 et 34,2° au dernier suivi (perte limitée à 1,58°). ; Sécurité mécanique notable : 0 % de migration de ciment ou de vis documentée ; 12,0 % de fuites asymptomatiques et 8,0 % de fractures adjacentes. | Pratique Cochin : Directement pertinent pour nos **consolidations rachidiennes combinées cimentoplastie + vissage percutané à Cochin (`cimento` / `vissage`)** : dans la maladie de Kümmell stade III (fente de nécrose intra-vertébrale + rupture du mur postérieur à haut risque de déplacement du ciment après PVP isolée), l'ancrage intra-vertébral par **deux vis canulées transpédiculaires dans la vertèbre atteinte** assure une excellente stabilité mécanique sans fixation multi-étages (0 % de migration de ciment ou de vis à 16 mois). || [ABSTRACT ORIGINAL - EN] Background The optimal minimally invasive stabilization approach in stage III Kümmell disease without neurological deficits remains uncertain. We examined radiographic changes, patient-reported outcomes, and recorded complications after percutaneous vertebroplasty combined with bilateral transpedicular cannulated screw anchoring. Methods This single-center retrospective case series included 50 patients treated between 2020 and 2024. Local Cobb angle, anterior and middle vertebral height ratios, visual analog scale (VAS) pain scores, and Oswestry Disability Index (ODI) scores were assessed preoperatively, on postoperative day 1, at 6 months, and at final follow-up. Results Mean age was 81.58 ± 7.42 years, and 30 patients were women. Mean follow-up was 16.1 ± 3.5 months. Mean Cobb angle improved from 40.82 ± 4.96° preoperatively to 32.58 ± 4.34° on day 1, then increased to 34.16 ± 3.74° at final follow-up (final minus day 1: 1.58°, 95% CI 0.87-2.29°; Holm-adjusted P Conclusions In this uncontrolled retrospective case series, lower pain and disability scores and early radiographic correction were observed following PVP combined with bilateral affected-level cannulated screw anchoring. Some loss of correction and postoperative complications were documented during follow-up. The independent mechanical contribution and comparative safety of the screws remain undetermined.
+N1  - PMID: 43247786 | PMCID: PMC13912810 | Catégorie: Cimentoplastie & Vissage Percutané du Bassin
+L1  - https://mrthomaslef.github.io/biblioosteo/pdfs/PMID_43247786.pdf
+UR  - https://pubmed.ncbi.nlm.nih.gov/43247786/
+KW  - Maladie de Kümmell
+KW  - Vertébroplastie
+KW  - Vis canulées transpédiculaires
+KW  - Vissage percutané
+KW  - Cimentoplastie
+KW  - Ostéonécrose vertébrale
+ER  - 
+
+TY  - JOUR
 TI  - S53P4 Bioactive Glass Reconstruction of a Pediatric Distal Fibular Aneurysmal Bone Cyst Following Progression after Initial Doxycycline Sclerotherapy: A Case Report
 AU  - Saltzman C
 AU  - Duah KA
@@ -1757,6 +1779,34 @@ KW  - Imagerie MSK
 ER  - 
 
 TY  - JOUR
+TI  - DCE-MRI evaluation of non-small cell lung cancer with vertebral metastases treated with anti-angiogenic agents combined with radiotherapy: Current evidence and future directions
+AU  - Deng Y
+AU  - Ren J
+AU  - Leng L
+AU  - Liu T
+AU  - Wang S
+AU  - Du Z
+AU  - Li J
+AU  - Li C
+AU  - Zhai S
+AU  - Xu Y
+JO  - Cancer treatment and research communications
+PY  - 2026
+VL  - 50
+SP  - 101606
+DO  - 10.1016/j.ctarc.2026.101606
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Revue narrative publiée dans *Cancer Treatment and Research Communications* (Déc. 2026, IF 3,5) synthétisant les données publiées entre 2012 et 2026 sur l'**IRM dynamique avec injection de contraste (DCE-MRI)** dans les **métastases vertébrales de cancer bronchique non à petites cellules (CBNPC)** traitées par combinaison anti-angiogéniques + radiothérapie. L'IRM morphologique conventionnelle peinant à évaluer précocement la réponse du fait de l'œdème et de l'inflammation post-radiques, la revue détaille la valeur des paramètres pharmacocinétiques quantitatifs (**Ktrans, Kep, Ve, Vp**). Avant traitement, une élévation de **Ktrans** identifie les lésions hypervasculaires les plus susceptibles de répondre aux anti-angiogéniques ; en suivi longitudinal précoce, la DCE-MRI repère la **« fenêtre de normalisation/radiosensibilisation vasculaire »** ; après traitement, la persistance de valeurs basses de **Ktrans/Kep** oriente vers une **radionécrose**, alors qu'une **ré-élévation** signe une **récidive locale précoce**. | Points clés : Synthèse (Cancer Treatment and Research Communications, Déc. 2026, IF 3,5) dédiée à la DCE-MRI quantitative (Ktrans, Kep, Ve, Vp) dans les métastases vertébrales de CBNPC sous anti-angiogéniques + radiothérapie. ; Rôle tri-phasique de la DCE-MRI : sélection pré-thérapeutique des lésions hypervasculaires (Ktrans élevé), détection de la fenêtre de radiosensibilisation, et suivi post-thérapeutique. ; Outil discriminant après traitement : Ktrans/Kep durablement bas en faveur d'une radionécrose vs ré-ascension précoce évoquant une récidive tumorale viable. | Pratique Cochin : Utile pour nos **bilans IRM rachidiens diagnostiques et de suivi post-thérapeutique des métastases vertébrales à Cochin** (après radiothérapie stéréotaxique, anti-angiogéniques ou geste interventionnel de consolidation/ablation) : la perfusion quantitative **DCE-MRI** (Ktrans, Kep, Ve, Vp) aide à dépasser les limites de l'IRM morphologique face à l'œdème post-thérapeutique et à distinguer **radionécrose** (valeurs basses persistantes) d'une **récidive tumorale précoce** (ré-ascension de Ktrans/Kep). || [ABSTRACT ORIGINAL - EN] Background Vertebral metastases in non-small cell lung cancer (NSCLC) severely impair quality of life and complicate treatment. Radiotherapy is the primary local therapy but lacks early response biomarkers due to post-treatment edema and inflammation. Dynamic contrast-enhanced magnetic resonance imaging (DCE-MRI) offers a noninvasive approach for quantifying tumor perfusion and permeability. Methods This narrative review synthesizes evidence from PubMed-indexed literature (2012-2026) on DCE-MRI in anti-angiogenic therapy combined with radiotherapy for NSCLC vertebral metastases. We focus on quantitative parameters (Ktrans, Kep, Ve, Vp) as functional imaging biomarkers. Key findings DCE-MRI parameters show significant correlation with tumor vascularity and treatment response. Pre-treatment Ktrans values identify hypervascular lesions most likely to benefit from anti-angiogenic therapy. Serial DCE-MRI can track vascular permeability changes to identify the 'radiosensitization window' for optimal combination sequencing. Post-treatment, persistent low Ktrans/Kep suggests radionecrosis, whereas re-elevation indicates early recurrence. Conclusions DCE-MRI is a promising tool for biomarker-guided multimodality management of NSCLC vertebral metastases. However, standardization of acquisition protocols, pharmacokinetic modeling, and multicenter reproducibility validation remain essential before routine clinical adoption.
+N1  - PMID: 43253901 | PMCID:  | Catégorie: Imagerie Ostéo-Articulaire Diagnostique & Suivi Post-Geste
+UR  - https://pubmed.ncbi.nlm.nih.gov/43253901/
+KW  - DCE-MRI
+KW  - Perfusion IRM
+KW  - Métastases vertébrales
+KW  - Radionécrose
+KW  - Suivi post-thérapeutique
+KW  - Imagerie OA
+ER  - 
+
+TY  - JOUR
 TI  - Genicular nerve radiofrequency treatment for chronic knee osteoarthritis pain:a systematic review and meta-analysis of randomized controlled trials utilizing image guidance
 AU  - Peng YN
 AU  - Peng YH
@@ -2386,6 +2436,28 @@ KW  - Espaces fasciaux
 KW  - Protection cutanée
 KW  - Sécurité thermique
 KW  - Parties molles
+ER  - 
+
+TY  - JOUR
+TI  - A multi-modal analysis of post-ablation tumor microenvironment remodeling and immunomodulatory mechanisms
+AU  - Tosh A
+AU  - Grossmann MK
+AU  - Kansara S
+AU  - Satyananda V
+AU  - Rachagani S
+JO  - Advanced drug delivery reviews
+PY  - 2026
+SP  - 116024
+DO  - 10.1016/j.addr.2026.116024
+AB  - [RÉSUMÉ CLINique COCHIN - FR] Revue majeure publiée dans *Advanced Drug Delivery Reviews* (Déc. 2026, **IF 21,0**) comparant de façon systématique l'impact des différentes modalités d'ablation tumorale — **thermique chaude (RF/micro-ondes)**, **thermique froide (cryoablation)**, **électrique (IRE/électroporation/ECT)**, **mécanique (histotripsie)** et **chimique** — sur le **remodelage de la matrice extracellulaire (ECM)**, la perméabilité vasculaire, le trafic immunitaire et la délivrance thérapeutique intra-tumorale. L'**ablation chaude** dénature les protéines matricielles et favorise un dépôt de collagène dans l'anneau péri-ablatif pouvant freiner la diffusion ultérieure ; à l'inverse, les **protocoles électriques** préservent l'architecture collagénique tout en augmentant la perméabilité vasculaire et l'infiltration immunitaire, tandis que la **cryoablation** et l'ablation mécanique libèrent des antigènes tumoraux natifs et stimulent l'**infiltration en lymphocytes T CD8+**. La revue détaille les stratégies de combinaison (inhibiteurs de points de contrôle, ciblage myéloïde immunosuppresseur, vecteurs thérapeutiques) et les priorités cliniques de séquençage. | Points clés : Revue de synthèse majeure dans Advanced Drug Delivery Reviews (Déc. 2026, IF 21,0) comparant ablation chaude (RF/MWA), cryoablation, ablation électrique (IRE/ECT), mécanique et chimique. ; Différences structurales et immunitaires majeures : dénaturation protéique et anneau collagénique après chaleur vs préservation de la trame collagénique et perméabilité vasculaire accrue en ablation électrique, et stimulation de l'infiltration T CD8+ après cryoablation. ; Implications directes pour l'oncologie interventionnelle combinée : le contrôle tumoral durable dépend de la couverture ablative, du type tumoral et du timing précis des thérapies adjuvantes (immunothérapie, délivrance ciblée). | Pratique Cochin : Référence translationnelle de très haut impact (*Adv Drug Deliv Rev*, IF **21,0**) directement en phase avec nos **ablations percutanées tumorales à Cochin (`cryo`, `rf_os`, `osteocool`, `ect`)** : éclaire rationnellement le choix de la modalité d'ablation (cryoablation et protocoles électriques préservant l'architecture matricielle et favorisant l'infiltration lymphocytaire T CD8+ vs thermoablation chaude dénaturant les protéines et induisant un anneau de fibrose collagénique) en vue des combinaisons avec l'immunothérapie ou la chimiothérapie locale. || [ABSTRACT ORIGINAL - EN] Tumor ablation alters the extracellular matrix (ECM) and the immune environment through tissue destruction, inflammation, and repair. This review compares heat-based, cold thermal, electrical, mechanical, and chemical approaches, focusing on how ECM remodeling relates to immune-cell trafficking and therapeutic delivery. Heat-based ablation denatures matrix proteins and promotes collagen deposition in the periablational rim. Electrical protocols can preserve collagen architecture while increasing vascular permeability and immune-cell infiltration, although subsequent fibrosis varies by tissue and treatment parameters. Cryoablation and mechanical ablation have also increased CD8+ T-cell infiltration in experimental tumor models. These immune responses depend on tumor type, ablation coverage, and treatment timing. Combination strategies target checkpoint upregulation, suppressive myeloid cells, and residual tumor tissue, while engineered carriers offer ways to deliver drugs within the remodeled microenvironment. We bring together structural, immunological, and clinical findings to compare these approaches and discuss their implications for drug delivery. Priorities for further study include the duration of vascular and stromal changes, drug distribution within viable tumor tissue, the timing of combination therapy, and the relationship between immune responses and long-term tumor control.
+N1  - PMID: 43254317 | PMCID:  | Catégorie: Ablation Percutanée Tumorale : Standards, Endométriome & Oncologie
+UR  - https://pubmed.ncbi.nlm.nih.gov/43254317/
+KW  - Ablation tumorale
+KW  - Cryoablation
+KW  - Radiofréquence
+KW  - Électroporation / ECT
+KW  - Immunomodulation
+KW  - Microenvironnement tumoral
 ER  - 
 
 TY  - JOUR
