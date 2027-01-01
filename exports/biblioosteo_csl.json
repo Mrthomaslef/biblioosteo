@@ -1,5 +1,170 @@
 [
   {
+    "id": "pmid-43131138",
+    "type": "article-journal",
+    "title": "Adductor Muscle Complex Sports Injuries: Imaging and Clinical Features, Mechanisms of Injury, and Anatomic Distribution",
+    "container-title": "Radiographics : a review publication of the Radiological Society of North America, Inc",
+    "volume": "47",
+    "issue": "1",
+    "page": "e260011",
+    "DOI": "10.1148/rg.260011",
+    "PMID": "43131138",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43131138/",
+    "author": [
+      {
+        "family": "Marrero",
+        "given": "AM"
+      },
+      {
+        "family": "Napoli",
+        "given": "A"
+      },
+      {
+        "family": "Cedola",
+        "given": "N"
+      },
+      {
+        "family": "Trueba",
+        "given": "RH"
+      },
+      {
+        "family": "Neville",
+        "given": "MF"
+      },
+      {
+        "family": "Pascual",
+        "given": "TA"
+      },
+      {
+        "family": "Vélez",
+        "given": "CM"
+      },
+      {
+        "family": "Isern-Kebschull",
+        "given": "J"
+      },
+      {
+        "family": "Rabino",
+        "given": "MA"
+      },
+      {
+        "family": "Eivers",
+        "given": "PA"
+      },
+      {
+        "family": "Cobeñas",
+        "given": "RL"
+      },
+      {
+        "family": "Mazza",
+        "given": "LA"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2027
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Revue de référence publiée dans *RadioGraphics* (Janv. 2027, **IF 5,2**) consacrée à l'**imagerie échographique et IRM des lésions sportives du complexe des adducteurs** (long adducteur, court adducteur, grand adducteur, gracile et pectiné), cause majeure de douleur inguinale chez l'athlète (notamment au football, lors d'une abduction forcée de hanche sur contraction excentrique). Le **long adducteur** est de loin le muscle le plus fréquemment touché, devant le court et le grand adducteur, tandis que les atteintes du gracile et du pectiné restent rares. L'article démontre la complémentarité de l'**échographie** (accessibilité, étude dynamique, guidage éventuel) et de l'**IRM** (cartographie exhaustive des lésions profondes, de l'aponévrose symphysaire et des lésions associées), et précise les paramètres déterminants pour la rééducation et le **délai de retour au sport** : **longueur de la lésion**, **degré d'atteinte du tissu conjonctif/tendon central** et **localisation anatomique** (avulsion tendineuse proximale vs jonction myotendineuse).\n\n[ABSTRACT EN] The adductor muscle complex is composed of the adductor longus (AL), adductor brevis (AB), adductor magnus (AM), gracilis (Gr), and pectineus (Pe) muscles. Its primary function is to adduct the lower limb toward the body midline, and it plays a critical role during rapid directional changes and kicking maneuvers. A typical injury mechanism involves forced hip abduction during an active eccentric contraction of the adductors, which is most often encountered in soccer. Injuries of the adductor muscle complex are a major source of athletic groin pain, with the AL being the most commonly affected muscle. Lesions of the AB and AM are less frequent, whereas injuries involving the Gr and Pe are rare. US and MRI are essential and complementary imaging modalities for the diagnosis, management, and prognostic assessment of adductor muscle injuries. Injury features such as lesion length, degree of connective tissue involvement, and tear location strongly influence clinical evolution, rehabilitation strategies, and return-to-play decisions. In this article, the authors outline the clinical features, mechanisms of injury, and anatomic distribution of adductor muscle complex injuries seen at US and MRI and emphasize the imaging characteristics that are important for guiding treatment approaches and reducing the risk of recurrence. © RSNA, 2026."
+  },
+  {
+    "id": "pmid-42226485",
+    "type": "article-journal",
+    "title": "Photon-counting CT in Anterior Cervical Discectomy and Fusion: Improved Metal Artifact Reduction and Impact on Bone Fusion Assessment",
+    "container-title": "Investigative radiology",
+    "volume": "62",
+    "issue": "1",
+    "page": "30-41",
+    "DOI": "10.1097/rli.0000000000001298",
+    "PMID": "42226485",
+    "PMCID": "PMC13833053",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42226485/",
+    "author": [
+      {
+        "family": "Abel",
+        "given": "F"
+      },
+      {
+        "family": "Curti",
+        "given": "M"
+      },
+      {
+        "family": "Marth",
+        "given": "T"
+      },
+      {
+        "family": "Marcus",
+        "given": "RP"
+      },
+      {
+        "family": "Farshad",
+        "given": "M"
+      },
+      {
+        "family": "Sutter",
+        "given": "R"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2027
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Étude clinique publiée dans *Investigative Radiology* (Janv. 2027, **IF 7,9**, Open Access `PMC13833053`) évaluant le **scanner à comptage photonique avec filtration étain (PCD-CT)** chez **44 patients** suivis après **arthrodèse cervicale antérieure (ACDF)** (23 cages PEEK-tantale, 21 cages en titane), avec relecture indépendante par 3 radiologues ostéo-articulaires (accord κ = 0,62–0,94) comparant 4 reconstructions : polychromatique standard (**T3D**), **T3D + iMAR**, mono-énergétique virtuel à 120 keV (**VMI 120**) et combinée (**VMI 120 + iMAR**). La reconstruction **VMI 120 + iMAR** a obtenu la meilleure réduction quantitative des artefacts métalliques (artefacts hypodenses réduits de **-362,5 à -38 UH** et hyperdenses de **218,5 à 83,5 UH**, *p* < 0,001, effet maximal sur les cages titane) et amélioré la netteté de l'interface os-métal (*p* ≤ 0,01). En revanche, l'évaluation de la **fusion osseuse intra- et extra-greffe** était paradoxalement **meilleure sur les images T3D standard** (médiane 3–4 vs 2–3 en VMI 120 + iMAR, *p* ≤ 0,01) car l'**iMAR** induisait des **artefacts secondaires fréquents** : **pseudo-ostéolyse (20,5–38,6 %)** mimant une pseudarthrose et **artefacts en zone blanche (50–56,8 %, plus fréquents à 140 kVp)** mimant un faux pont osseux.\n\n[ABSTRACT EN] Objective To evaluate the impact of tin-filtered photon-counting detector (PCD) computed tomography (CT) in combination with high-energy virtual monoenergetic imaging (VMI) and iterative metal artifact reduction (iMAR) on metal artifact reduction, image quality, and assessment of intragraft and extragraft bone fusion, in patients after anterior cervical discectomy and fusion (ACDF). Materials and methods Patients who underwent ACDF and postoperative tin-filtered PCD-CT between 2023 and 2026 were retrospectively analyzed. Metal artifacts were quantitatively and qualitatively assessed in standard polychromatic (T3D), iMAR (T3D iMAR ), VMI at 120 keV (VMI 120 ), and combined VMI 120 + iMAR (VMI 120+iMAR ) reconstructions. Quantitative analysis included measurement of hypodense and hyperdense artifact attenuation and corrected noise. Three musculoskeletal radiologists independently scored 5 imaging features on 4-point Likert scales and assessed the presence of secondary artifacts. Subgroup analyses were performed for polyetheretherketone (PEEK)-tantalum versus titanium cages and for 140 versus 100 kVp acquisitions. Results Forty-four patients (23 with PEEK-tantalum cages, 21 with titanium cages) were included. VMI 120+iMAR achieved the strongest metal artifact reduction with hypodense artifacts from -362.5 Hounsfield Units (HU) to -38 HU and hyperdense artifacts from 218.5 to 83.5 HU, as well as significant noise improvements compared with T3D (all P Conclusions Tin-filtered PCD-CT with VMI 120+iMAR offers the most effective metal artifact reduction after ACDF and improves bone-metal interface conspicuity, particularly near titanium cages, followed by T3D iMAR . However, these advanced reconstructions may impair diagnostic accuracy for bone fusion assessment due to reconstruction-induced artifacts. iMAR-based reconstructions introduced pseudo-osteolysis that may simulate pseudoarthrosis, as well as white zone artifacts that may mimic false bony bridging in a material-dependent and kVp-dependent manner. Therefore, a reconstruction-specific approach is recommended for the clinical evaluation of ACDF patients, balancing metal artifact reduction against diagnostic reliability for bone fusion."
+  },
+  {
+    "id": "pmid-43259239",
+    "type": "article-journal",
+    "title": "Long-term effectiveness of cooled radiofrequency ablation for chronic knee osteoarthritis pain: an open-label 12-month extension and crossover analysis following a double-blind randomized controlled trial",
+    "container-title": "The Korean journal of pain",
+    "volume": "40",
+    "issue": "1",
+    "page": "124-133",
+    "DOI": "10.3344/kjp.26313",
+    "PMID": "43259239",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43259239/",
+    "author": [
+      {
+        "family": "Kwon",
+        "given": "HJ"
+      },
+      {
+        "family": "Kim",
+        "given": "CS"
+      },
+      {
+        "family": "Kim",
+        "given": "EH"
+      },
+      {
+        "family": "Park",
+        "given": "JS"
+      },
+      {
+        "family": "Shin",
+        "given": "JW"
+      },
+      {
+        "family": "Choi",
+        "given": "SS"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2027
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Extension à 12 mois et analyse crossover publiée dans *The Korean Journal of Pain* (Janv. 2027, **IF 4,2**) faisant suite à un **essai contrôlé randomisé en double aveugle contre sham** évaluant la **radiofréquence refroidie (cooled RFA) des nerfs géniculés** dans la **gonarthrose chronique douloureuse**. Sur 40 patients randomisés, 35 ont reçu l'intervention assignée (17 RF refroidie, 18 sham), 15 patients du bras RF refroidie disposaient d'un suivi complet à **12 mois** et 7 patients du bras sham ont bénéficié d'un **crossover vers la RF refroidie à 6 mois**. Dans le bras RF refroidie, le taux de répondeurs (réduction NRS ≥ 50 % ou ≥ 4 points) atteignait **76,5 % à 1, 3 et 6 mois** et se maintenait à **41,2 % (IC 95 % 18,4–67,1 %) à 12 mois**, avec amélioration significative de la douleur NRS (*p* < 0,001) et de la fonction WOMAC (*p* = 0,001) sur l'ensemble du suivi (sans réduction significative du score médicamenteux MQS III, *p* = 0,641). Après crossover, la NRS médiane diminuait de **4,0 à 2,0, 2,5 et 3,0** à 1, 3 et 6 mois, avec **0 % d'événement indésirable grave**.\n\n[ABSTRACT EN] Background Cooled radiofrequency ablation (RFA) of the genicular nerves has demonstrated short- to medium-term efficacy for chronic knee osteoarthritis (OA) pain in a previous sham-controlled study. This study evaluated 12-month outcomes and outcomes after crossover from sham to cooled RFA. Methods Outcomes included pain intensity (numerical rating scale [NRS]), responder rates (≥ 50% or ≥ 4-point NRS reduction), WOMAC scores, medication use (Medication Quantification Scale III [MQS III]), and patient satisfaction. Cooled RFA outcomes at baseline and 1, 3, 6, and 12 months were analyzed using linear mixed-effects models. Crossover outcomes were analyzed descriptively. Results Of 40 patients randomized (20 per group), 35 received their assigned intervention and were analyzed (17 cooled RFA, 18 sham). Twelve-month data were available for 15 cooled RFA patients. Seven sham patients crossed over at 6 months. Responder rates after cooled RFA were 76.5% at 1, 3, and 6 months and 41.2% (95% confidence interval, 18.4-67.1) at 12 months. NRS and WOMAC scores improved over time ( P P = 0.001, respectively), whereas MQS did not change significantly ( P = 0.641). After crossover, median NRS decreased from 4.0 to 2.0, 2.5, and 3.0 at 1, 3, and 6 months, respectively. Medication use decreased, whereas WOMAC improved at 1 month but worsened by 6 months (29.0 before crossover vs. 35.5). No serious adverse events occurred. Conclusions Among patients with chronic knee OA originally randomized to cooled RFA, pain relief with maintained or improving functional outcomes was observed for up to 12 months."
+  },
+  {
     "id": "pmid-43186721",
     "type": "article-journal",
     "title": "Percutaneous cryoablation for local recurrence of surgically treated giant cell tumors of bone: a retrospective case series",
@@ -1345,6 +1510,53 @@
       ]
     },
     "abstract": "[SYNTHÈSE FR] Cas clinique Open Access publié dans *Journal of Orthopaedic Case Reports* (déc. 2026, IF 0,8, PMC13839453) rapportant un **kyste osseux anévrismal (KOA) volumineux de la métaphyse fibulaire distale (3,6 × 7,3 × 2,8 cm)** chez une enfant de 11 ans ayant présenté une **progression douloureuse et radiographique après une première sclérothérapie percutanée à la doxycycline** sous fluoroscopie. Une prise en charge de rattrapage combinant **biopsie/curetage intralésionnel, adjonction intracavitaire de mousse de doxycycline et comblement par verre bioactif S53P4** a permis à **32 mois** une guérison complète sans douleur, une stabilité préservée de la cheville, une ostéo-intégration progressive et **aucune récidive radiographique**.\n\n[ABSTRACT EN] Introduction Aneurysmal bone cysts (ABCs) are benign but locally aggressive osteolytic lesions that predominantly affect children and young adults. Although percutaneous doxycycline sclerotherapy can provide excellent outcomes while avoiding surgery, persistent or progressive lesions may require surgical treatment. Reconstruction of large osseous defects in skeletally immature patients remains challenging, particularly in the distal fibula, where preservation of anatomy and ankle stability is important. Case report We report the case of an 11-year-old girl who presented with left ankle pain and swelling after a twisting injury. Radiographs demonstrated a markedly expansile lucent lesion of the distal fibular metaphysis measuring approximately 3.6 × 7.3 × 2.8 cm without pathologic fracture. Magnetic resonance imaging findings were consistent with an ABC. The patient initially underwent fluoroscopy-guided percutaneous doxycycline sclerotherapy. Despite treatment, she experienced persistent pain and radiographic progression of the lesion. At 12 years of age, she underwent open biopsy, intralesional curettage, adjunctive intracavitary doxycycline foam application, and reconstruction of the osseous defect using S53P4 (53% SiO 2 , 23% Na 2 O, 20% CaO, and 4% P 2 O 2 by weight) bioactive glass. Permanent histopathologic examination confirmed an ABC without malignancy. At 32 months post-operatively, the patient remained pain-free with a symmetric gait, preserved ankle function, progressive graft incorporation, and no radiographic evidence of recurrence. Conclusion This case demonstrates successful salvage of a large pediatric distal fibular ABC following progression after initial percutaneous doxycycline sclerotherapy. Intralesional curettage with adjunctive doxycycline foam and S53P4 bioactive glass reconstruction preserved distal fibular anatomy and ankle stability while providing favorable clinical and radiographic outcomes."
+  },
+  {
+    "id": "pmid-43262029",
+    "type": "article-journal",
+    "title": "Percutaneous decompression, sclerotherapy and bone marrow concentrate injection for aneurysmal bone cysts: a retrospective case series",
+    "container-title": "Acta orthopaedica Belgica",
+    "volume": "92",
+    "issue": "4",
+    "page": "",
+    "DOI": "10.52628/92.4.15793",
+    "PMID": "43262029",
+    "PMCID": "",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43262029/",
+    "author": [
+      {
+        "family": "Andreani",
+        "given": "L"
+      },
+      {
+        "family": "Ipponi",
+        "given": "E"
+      },
+      {
+        "family": "Gentili",
+        "given": "F"
+      },
+      {
+        "family": "Cordoni",
+        "given": "M"
+      },
+      {
+        "family": "D'Arienzo",
+        "given": "A"
+      },
+      {
+        "family": "Parchi",
+        "given": "PD"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "[SYNTHÈSE FR] Série rétrospective publiée dans *Acta Orthopaedica Belgica* (Déc. 2026, IF 0,7) portant sur **60 patients** présentant un **kyste osseux anévrysmal (KOA) confirmé histologiquement**, traités entre 2016 et 2024 par un protocole percutané sous guidage radioscopique associant : (1) **décompression intralésionnelle** par trocarts, (2) brossage/sclérothérapie combinant **lauromacrogol (polidocanol)**, acide ascorbique et acétate de méthylprednisolone, puis (3) **injection de concentré de moelle osseuse autologue** dans la cavité kystique (jusqu'à **3 séances** si ostéolyse persistante au suivi précoce). Six mois après la dernière séance, selon la **classification de Neer modifiée**, **56/60 patients (93,3 %)** présentaient une guérison osseuse satisfaisante — **16 Neer type I** (lacune résiduelle < 1 cm) et **40 Neer type II** (lacune < 50 % du diamètre avec épaisseur corticale adéquate) — contre seulement **4 patients (6,7 %) en Neer type III** (maladie kystique persistante). **Aucune complication peropératoire** n'est survenue ; deux fractures humérales au suivi ont consolidé sous traitement orthopédique.\n\n[ABSTRACT EN] Background and study aims Aneurysmal bone cysts (ABCs) are benign but locally expansive bone lesions that may cause deformity, weaken bone, and lead to pathological fractures. Although curettage is the standard treatment for most cases, deep lesions or those occurring in skeletally immature patients may benefit from less aggressive approaches. Materials and methods We retrospectively reviewed 60 patients with histologically confirmed ABCs, treated at our institution between 2016 and 2024. All underwent a percutaneous procedure consisting of X-ray-guided intralesional decompression using trocars, followed by brushing with lauromacrogol, ascorbic acid, and methylprednisolone acetate, and then injection of autologous bone marrow concentrate into the cavity. The procedure was repeated up to three times when early follow-up radiographs showed progressive osteolysis. Radiographs obtained before surgery and six months after the final procedure were compared using the modified Neer classification. Complications were recorded. Results No intraoperative complications occurred. Two humeral fractures occurred during follow-up; both were managed conservatively and healed. At six months after the final procedure, 40 patients showed modified Neer type II healing, with a residual radiolucent area below 50% of the lesion diameter and adequate cortical thickness; 16 achieved Neer type I healing, with a residual radiolucent area below 1 cm; and 4 showed Neer type III behavior, indicating persistent cystic disease. Conclusions Percutaneous decompression combined with sclerotherapy and bone marrow concentrate injection appears to be a promising treatment for ABCs particularly in skeletally immature patients. In most cases, it improves the quality and quantity of healed bone, controls disease progression, and may facilitate later curettage when needed."
   },
   {
     "id": "pmid-43151813",
